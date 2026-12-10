@@ -1,8 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://bqyh4hoyi3i4b"]
+[gd_scene format=3 uid="uid://bqyh4hoyi3i4b"]
 
 [ext_resource type="Script" uid="uid://mjn0igg7pgn0" path="res://addons/PCKManager/assets/DLCFilesItem/dlc_file_item.gd" id="1_vae2m"]
 
-[node name="DLCFileItem" type="HBoxContainer"]
+[sub_resource type="DPITexture" id="DPITexture_vae2m"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"#ff5d5d\" d=\"M2 1v8.586l1.293-1.293a1 1 0 0 1 1.414 0L7 10.587l2.293-2.293a1 1 0 0 1 1.414 0L13 10.586l1-1V6H9V1H2zm8 0v4h4zm-6 9.414-2 2V15h12v-2.586l-.293.293a1 1 0 0 1-1.414 0L10 10.414l-2.293 2.293a1 1 0 0 1-1.414 0L4 10.414z\"/></svg>
+"
+
+[node name="DLCFileItem" type="HBoxContainer" unique_id=598742834]
 anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 31.0
@@ -10,25 +14,26 @@ grow_horizontal = 2
 size_flags_horizontal = 3
 script = ExtResource("1_vae2m")
 
-[node name="Logo" type="TextureRect" parent="."]
+[node name="Logo" type="TextureRect" parent="." unique_id=529822341]
 layout_mode = 2
+texture = SubResource("DPITexture_vae2m")
 expand_mode = 3
 
-[node name="Title" type="Label" parent="."]
+[node name="Title" type="Label" parent="." unique_id=1350067279]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=434321611]
 layout_mode = 2
 text = " → "
 
-[node name="Path" type="LineEdit" parent="."]
+[node name="Path" type="LineEdit" parent="." unique_id=1689093130]
 layout_mode = 2
 size_flags_horizontal = 3
 alignment = 2
 flat = true
 
-[node name="Extension" type="Label" parent="."]
+[node name="Extension" type="Label" parent="." unique_id=979381646]
 visible = false
 layout_mode = 2
 text = ".pck"

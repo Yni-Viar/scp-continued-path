@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://hs2kf7tpq7pc"]
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://hs2kf7tpq7pc"]
 
 [ext_resource type="Script" uid="uid://dl2oay33sw2ih" path="res://InventorySystem/Items/Item.gd" id="1_w7wd4"]
 [ext_resource type="Texture2D" uid="uid://byqplyhpo1kau" path="res://InventorySystem/Items/Res/beaker.png" id="2_f8xt8"]

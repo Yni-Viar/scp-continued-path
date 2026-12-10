@@ -7,7 +7,6 @@
 [ext_resource type="Material" uid="uid://cn06h7ro4lomm" path="res://Assets/Materials/ResearchZone/Redux/Ventilation.tres" id="4_d7qgd"]
 [ext_resource type="Material" uid="uid://emi0dvvkx1lb" path="res://Assets/Materials/ResearchZone/Redux/Ventilation_Wall.tres" id="5_gxdct"]
 [ext_resource type="Script" uid="uid://cht8u13ej0wfa" path="res://Scripts/RoomMesh.gd" id="5_jv1w2"]
-[ext_resource type="LightmapGIData" uid="uid://dwqnthjohw2rm" path="res://Assets/Rooms/room2c/Lm/room2c_redux.lmbake" id="6_nnfbq"]
 [ext_resource type="PackedScene" uid="uid://p7fq70bvncja" path="res://Assets/ExternalModels/hanging_light_rz.tscn" id="7_0mti2"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="8_gxdct"]
 [ext_resource type="PackedScene" uid="uid://c88xvl7f3pq8b" path="res://Assets/OriginalModels/FireExtinguisher.tscn" id="8_lmknj"]
@@ -165,9 +164,11 @@ blend_shape_mode = 0
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4f3ew"]
 data = PackedVector3Array(7.3931, -2.1251, -3.9956, -4.0036, 5.1302, 7.4113, 7.3938, 5.1305, -3.9956, 7.3931, -2.1251, -3.9956, -4.0036, -2.1302, 7.4113, -4.0036, 5.1302, 7.4113, 3.9901, 5.1302, 7.3974, 7.3971, -2.1302, 4.0137, 7.3971, 5.1302, 4.0137, 3.9901, 5.1302, 7.3974, 3.9901, -2.1302, 7.3974, 7.3971, -2.1302, 4.0137, 7.3971, -2.1302, 4.0137, 10.2404, 5.1302, 4.0137, 7.3971, 5.1302, 4.0137, 7.3971, -2.1302, 4.0137, 10.2404, -2.1302, 4.0137, 10.2404, 5.1302, 4.0137, 7.3938, 5.1305, -3.9956, 10.2363, -2.1251, -3.9956, 7.3931, -2.1251, -3.9956, 7.3938, 5.1305, -3.9956, 10.237, 5.1305, -3.9956, 10.2363, -2.1251, -3.9956, -4.0036, -2.1302, 7.4113, -4.0036, 5.1302, 10.2356, -4.0036, 5.1302, 7.4113, -4.0036, -2.1302, 7.4113, -4.0036, -2.1302, 10.2356, -4.0036, 5.1302, 10.2356, 3.9901, 5.1302, 7.3974, 3.9901, -2.1302, 10.2215, 3.9901, -2.1302, 7.3974, 3.9901, 5.1302, 7.3974, 3.9901, 5.1302, 10.2215, 3.9901, -2.1302, 10.2215, 7.3971, 5.1302, 4.0137, 10.237, 5.1305, -3.9956, 7.3938, 5.1305, -3.9956, 7.3971, 5.1302, 4.0137, 10.2404, 5.1302, 4.0137, 10.237, 5.1305, -3.9956, 7.3971, 5.1302, 4.0137, 7.3938, 5.1305, -3.9956, -4.0036, 5.1302, 7.4113, 7.3971, 5.1302, 4.0137, -4.0036, 5.1302, 7.4113, 3.9901, 5.1302, 7.3974, -4.0036, 5.1302, 7.4113, 3.9901, 5.1302, 10.2215, 3.9901, 5.1302, 7.3974, -4.0036, 5.1302, 7.4113, -4.0036, 5.1302, 10.2356, 3.9901, 5.1302, 10.2215, -4.0036, -2.1302, 7.4113, 7.3971, -2.1302, 4.0137, 3.9901, -2.1302, 7.3974, -4.0036, -2.1302, 7.4113, 7.3931, -2.1251, -3.9956, 7.3971, -2.1302, 4.0137, 7.3931, -2.1251, -3.9956, 10.2404, -2.1302, 4.0137, 7.3971, -2.1302, 4.0137, 7.3931, -2.1251, -3.9956, 10.2363, -2.1251, -3.9956, 10.2404, -2.1302, 4.0137, 3.9901, -2.1302, 7.3974, -4.0036, -2.1302, 10.2356, -4.0036, -2.1302, 7.4113, 3.9901, -2.1302, 7.3974, 3.9901, -2.1302, 10.2215, -4.0036, -2.1302, 10.2356)
 
-[node name="room2c" type="StaticBody3D" unique_id=1497712622]
+[node name="room2c" type="StaticBody3D" unique_id=1497712622 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_0mti2")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cube")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://dwqnthjohw2rm"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1738683373]
 navigation_mesh = SubResource("NavigationMesh_o7u4x")
@@ -175,7 +176,6 @@ navigation_mesh = SubResource("NavigationMesh_o7u4x")
 [node name="Cube" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=1879488029]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.860662, 0)
 mesh = SubResource("ArrayMesh_0wd6j")
-skeleton = NodePath("")
 script = ExtResource("5_jv1w2")
 scp_649_floor_index = 2
 
@@ -183,7 +183,6 @@ scp_649_floor_index = 2
 transform = Transform3D(-0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, -0.707107, 5.346052, -1.24981, -2.4220922)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_d7qgd")
-skeleton = NodePath("")
 
 [node name="Props" type="Node3D" parent="NavigationRegion3D" unique_id=1465289436]
 
@@ -214,11 +213,10 @@ interior = true
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=1643293198 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 2.0
+directional = true
+specular_intensity = 1.0
 interior = true
 texel_scale = 0.5
-light_data = ExtResource("6_nnfbq")
 
 [node name="Seasonal" type="Node3D" parent="." unique_id=1194783462]
 

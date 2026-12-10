@@ -92,56 +92,52 @@ size = Vector3(4.4626465, 0.19535828, 1.510498)
 [sub_resource type="BoxShape3D" id="BoxShape3D_vhaq8"]
 size = Vector3(4.0195313, 0.19535828, 1.510498)
 
-[node name="3D_shelf_3" type="StaticBody3D"]
+[node name="3D_shelf_3" type="StaticBody3D" unique_id=166572060]
 
-[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="."]
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=644822044]
 height = 4.25
 vertices = PackedVector3Array(2.2383149, 0, -0.77323604, 2.245734, 0, 0.79212314, -2.2292264, 0, 0.78380316, -2.2347398, 0, -0.75993454)
 affect_navigation_mesh = true
 
-[node name="Industrial Shelving" type="Node3D" parent="."]
+[node name="Industrial Shelving" type="Node3D" parent="." unique_id=1035284576]
 transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 0, 0, 0)
 
-[node name="industrial_shelving_01_001" type="MeshInstance3D" parent="Industrial Shelving"]
+[node name="industrial_shelving_01_001" type="MeshInstance3D" parent="Industrial Shelving" unique_id=1993581832]
 lod_bias = 0.25
 mesh = SubResource("ArrayMesh_yu5f0")
-skeleton = NodePath("")
 
-[node name="industrial_shelving_01_002" type="MeshInstance3D" parent="Industrial Shelving"]
+[node name="industrial_shelving_01_002" type="MeshInstance3D" parent="Industrial Shelving" unique_id=612372880]
 lod_bias = 0.25
 mesh = SubResource("ArrayMesh_a4a73")
-skeleton = NodePath("")
 
-[node name="industrial_shelving_01_003" type="MeshInstance3D" parent="Industrial Shelving"]
+[node name="industrial_shelving_01_003" type="MeshInstance3D" parent="Industrial Shelving" unique_id=1056736121]
 lod_bias = 0.25
 mesh = SubResource("ArrayMesh_ciwjo")
-skeleton = NodePath("")
 
-[node name="industrial_shelving_01_004" type="MeshInstance3D" parent="Industrial Shelving"]
+[node name="industrial_shelving_01_004" type="MeshInstance3D" parent="Industrial Shelving" unique_id=839707643]
 lod_bias = 0.25
 mesh = SubResource("ArrayMesh_2yphh")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=545697761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008422852, 3.904152, 0.010620117)
 shape = SubResource("BoxShape3D_dldag")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=122354383]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008422852, 2.7045102, 0.010620117)
 shape = SubResource("BoxShape3D_dldag")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=327493286]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008422852, 1.5048683, 0.010620117)
 shape = SubResource("BoxShape3D_dldag")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=116484074]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008422852, 0.28691125, 0.010620117)
 shape = SubResource("BoxShape3D_dldag")
 
-[node name="CollisionShape3D5" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=1799736832]
 transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -2.1710792, 2.0067587, 0.010620117)
 shape = SubResource("BoxShape3D_vhaq8")
 
-[node name="CollisionShape3D6" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="." unique_id=495589132]
 transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 2.1879249, 2.0067587, 0.010620117)
 shape = SubResource("BoxShape3D_vhaq8")

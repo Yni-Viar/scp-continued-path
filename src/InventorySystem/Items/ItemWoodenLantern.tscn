@@ -189,34 +189,31 @@ shadow_mesh = SubResource("ArrayMesh_8tap6")
 [sub_resource type="BoxShape3D" id="BoxShape3D_tms6n"]
 size = Vector3(0.335693, 0.807159, 0.340088)
 
-[node name="wooden_lantern" type="RigidBody3D" groups=["Item"]]
+[node name="wooden_lantern" type="RigidBody3D" unique_id=302613251 groups=["Item"]]
 collision_layer = 8
 script = ExtResource("1_pwn81")
 item_id = 1
 
-[node name="wooden_lantern_01" type="MeshInstance3D" parent="."]
+[node name="wooden_lantern_01" type="MeshInstance3D" parent="." unique_id=73386217]
 transform = Transform3D(4.07547e-08, 3.56289e-15, -0.932358, 8.15094e-08, -0.932358, 0, -0.932358, -8.15094e-08, -4.07547e-08, 0.0235077, 0.512817, 0.0220485)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_6ydux")
-skeleton = NodePath("")
 
-[node name="wooden_lantern_01_door" type="MeshInstance3D" parent="."]
+[node name="wooden_lantern_01_door" type="MeshInstance3D" parent="." unique_id=2075711056]
 transform = Transform3D(4.07547e-08, 3.56289e-15, -0.932358, 8.15094e-08, -0.932358, 0, -0.932358, -8.15094e-08, -4.07547e-08, -0.0595763, 0.354405, -0.0362372)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_3cp7m")
-skeleton = NodePath("")
 
-[node name="wooden_lantern_01_handle" type="MeshInstance3D" parent="."]
+[node name="wooden_lantern_01_handle" type="MeshInstance3D" parent="." unique_id=814891830]
 transform = Transform3D(4.07547e-08, 3.56289e-15, -0.932358, 8.15094e-08, -0.932358, 0, -0.932358, -8.15094e-08, -4.07547e-08, 0.0234574, 0.185161, 0.021996)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_q0cku")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=165907448]
 transform = Transform3D(2.69624e-08, 2.35712e-15, -0.616827, 5.39247e-08, -0.616827, 0, -0.616827, -5.39247e-08, -2.69624e-08, 0.0251981, 0.274059, 0.0241266)
 shape = SubResource("BoxShape3D_tms6n")
 
-[node name="Flicker" type="OmniLight3D" parent="."]
+[node name="Flicker" type="OmniLight3D" parent="." unique_id=155753303]
 transform = Transform3D(4.37114e-08, 3.82137e-15, -1, 8.74228e-08, -1, 0, -1, -8.74228e-08, -4.37114e-08, 0.0244479, 0.314351, 0.0225596)
 light_color = Color(0.963687, 0.624732, 3.85046e-07, 1)
 light_bake_mode = 0

@@ -5,6 +5,16 @@
 [node name="Puppet" type="Node3D" unique_id=1674538391 groups=["Scp2845", "SinglePuppet"]]
 script = ExtResource("1_5jdip")
 scp_2845_j_model = "uid://ciwb88mhq8tr2"
+scp_2845_j_doe_model = "uid://gqfnosy1f7s2"
+always_spawn_seeds = Dictionary[String, int]({
+"freaky_rgb": 2,
+"goth": 2,
+"hi-tech": 1,
+"tree": 1,
+"vixiexx": 2,
+"yni viar": 0,
+"yniviar": 1
+})
 single_type_per_group = true
 single_type_group_name = "Scp2845"
 available_puppets = Dictionary[String, int]({

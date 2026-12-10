@@ -56,4 +56,3 @@ shadow_mesh = SubResource("ArrayMesh_iduur")
 
 [node name="keys_key4_link1_keys_mat_keys1_0_002" type="MeshInstance3D" parent="." unique_id=1754641607]
 mesh = SubResource("ArrayMesh_4vr1m")
-skeleton = NodePath("")

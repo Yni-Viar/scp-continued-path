@@ -34,20 +34,18 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="Light" type="Node3D"]
+[node name="Light" type="Node3D" unique_id=57158582]
 script = ExtResource("1_emytc")
 
-[node name="Cube_176" type="MeshInstance3D" parent="."]
+[node name="Cube_176" type="MeshInstance3D" parent="." unique_id=501212522]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = ExtResource("2_atu3r")
-skeleton = NodePath("")
 
-[node name="Cube_177" type="MeshInstance3D" parent="."]
+[node name="Cube_177" type="MeshInstance3D" parent="." unique_id=92503193]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.07808643, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_2a6tq")
-skeleton = NodePath("")
 
-[node name="SpotLight3D" type="SpotLight3D" parent="."]
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=978506606]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
 visible = false
 light_energy = 4.0

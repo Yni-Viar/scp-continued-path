@@ -31,6 +31,7 @@ enum Renderer {OPENGL, RD_MOBILE, RD_FORWARD_PLUS}
 	"photomode": [InputMethod.KB, KEY_P],
 	"move_forward": [InputMethod.KB, KEY_W],
 	"move_backward": [InputMethod.KB, KEY_S],
+	"take_screenshot": [InputMethod.KB, KEY_F12]
 }
 ## SSAO
 @export var ssao: bool = false

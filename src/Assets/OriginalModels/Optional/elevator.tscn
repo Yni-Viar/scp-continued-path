@@ -242,7 +242,6 @@ navigation_mesh = SubResource("NavigationMesh_6f61q")
 [node name="Cube_001" type="MeshInstance3D" parent="AnimatableBody3D/NavigationRegion3D" unique_id=1043932833]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_5plar")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="AnimatableBody3D" unique_id=1524385940]
 shape = SubResource("ConcavePolygonShape3D_40j2t")
@@ -268,7 +267,6 @@ transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 lod_bias = 0.75
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_6sixt")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="AnimatableBody3D/industrial_wall_lamp" unique_id=1380685511]
 transform = Transform3D(1, 0, 0, 0, -1, -8.742279e-08, 0, 8.742279e-08, -1, 0, 1.3006201e-08, 0.29754734)
@@ -330,6 +328,8 @@ libraries/ = SubResource("AnimationLibrary_5plar")
 quality = 0
 bounces = 1
 bounce_indirect_energy = 2.0
+directional = true
+specular_intensity = 1.0
 interior = true
 texel_scale = 0.25
 light_data = ExtResource("7_olfai")

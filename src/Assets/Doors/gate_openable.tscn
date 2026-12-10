@@ -46,7 +46,6 @@ script = ExtResource("1_bv63q")
 [node name="Frame" type="MeshInstance3D" parent="." unique_id=1950546726]
 visibility_range_end = 64.0
 mesh = ExtResource("2_rwa2w")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Frame" unique_id=1005604427]
 
@@ -57,7 +56,6 @@ shape = SubResource("ConcavePolygonShape3D_v3yu4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003067013, 0, 0)
 visibility_range_end = 64.0
 mesh = ExtResource("3_bv63q")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_001" unique_id=1154822549]
 

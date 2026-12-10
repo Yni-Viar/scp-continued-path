@@ -55,12 +55,10 @@ script = ExtResource("1_tr1py")
 [node name="Cube_176" type="MeshInstance3D" parent="." unique_id=323951360]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = ExtResource("2_r3168")
-skeleton = NodePath("")
 
 [node name="Cube_177" type="MeshInstance3D" parent="." unique_id=1791008697]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.19999999, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_ytsya")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=2044767586]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)

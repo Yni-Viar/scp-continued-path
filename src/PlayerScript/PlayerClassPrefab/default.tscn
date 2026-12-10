@@ -1,13 +1,13 @@
-[gd_scene load_steps=3 format=3 uid="uid://bqoqnyepfa104"]
+[gd_scene format=3 uid="uid://bqoqnyepfa104"]
 
 [ext_resource type="Script" uid="uid://balciuvitprqm" path="res://PlayerScript/PlayerClassScript/BasePuppetScript.gd" id="1_ojpak"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_lnmrj"]
 radius = 0.375
 
-[node name="default" type="Node3D"]
+[node name="default" type="Node3D" unique_id=716323137]
 script = ExtResource("1_ojpak")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=205524537]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0034276, 0)
 mesh = SubResource("CapsuleMesh_lnmrj")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=4 uid="uid://c6colwusu4hxv"]
+[gd_scene format=4 uid="uid://c6colwusu4hxv"]
 
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_hil2r"]
 [ext_resource type="Texture2D" uid="uid://bvjrqhug00ygt" path="res://Assets/OriginalModels/FoodBox/FoodBox_Plastic017A_2K-PNG_Roughness.png" id="1_paofa"]
@@ -104,22 +104,20 @@ shadow_mesh = SubResource("ArrayMesh_7iq7w")
 [sub_resource type="BoxShape3D" id="BoxShape3D_paofa"]
 size = Vector3(0.64834595, 0.5107727, 0.62722397)
 
-[node name="FoodBox" type="RigidBody3D" groups=["Item"]]
+[node name="FoodBox" type="RigidBody3D" unique_id=1229065876 groups=["Item"]]
 collision_layer = 8
 script = ExtResource("1_hil2r")
 item_id = 21
 
-[node name="Mesh" type="Node3D" parent="."]
+[node name="Mesh" type="Node3D" parent="." unique_id=486208482]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 
-[node name="Cube" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube" type="MeshInstance3D" parent="Mesh" unique_id=1179789212]
 mesh = SubResource("ArrayMesh_58kyp")
-skeleton = NodePath("")
 
-[node name="Cube_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_001" type="MeshInstance3D" parent="Mesh" unique_id=2099528407]
 mesh = SubResource("ArrayMesh_vvk04")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1910699342]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0002593994, -4.5776367e-05, 0.0008029938)
 shape = SubResource("BoxShape3D_paofa")

@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cfe4lp6xd817w"]
+
+[ext_resource type="Texture2D" uid="uid://bvjnkfmguj1gw" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/YniDeer_Object_10_base.png" id="1_aw15j"]
+[ext_resource type="Texture2D" uid="uid://c0r2ox5hbqhcs" path="res://Assets/ExternalModels/Deer_CCBY/Body_normal.png" id="2_uxfbv"]
+
+[resource]
+resource_name = "Body"
+cull_mode = 2
+albedo_texture = ExtResource("1_aw15j")
+roughness = 0.6
+emission_enabled = true
+emission_texture = ExtResource("1_aw15j")
+normal_enabled = true
+normal_texture = ExtResource("2_uxfbv")
+metadata/_gltf_primary_texture_coord = 0

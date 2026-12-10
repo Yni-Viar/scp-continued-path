@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=4 uid="uid://c88xvl7f3pq8b"]
+[gd_scene format=4 uid="uid://c88xvl7f3pq8b"]
 
 [ext_resource type="Texture2D" uid="uid://c7rhq4fcnj212" path="res://Assets/OriginalModels/FireExtinguisher/FireExtinguisher_FireExtinguisher_base.png" id="1_61pls"]
 [ext_resource type="Texture2D" uid="uid://vtxuvxt4s7g6" path="res://Assets/OriginalModels/FireExtinguisher/FireExtinguisher_FireExtinguisher_metal-FireExtinguisher_rough.png" id="2_r7j80"]
@@ -30,9 +30,8 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="FireExtinguisher" type="Node3D"]
+[node name="FireExtinguisher" type="Node3D" unique_id=2110724978]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1451211845]
 lod_bias = 0.125
 mesh = SubResource("ArrayMesh_8dvn6")
-skeleton = NodePath("")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=4 uid="uid://gwvgf40ovyi1"]
+[gd_scene format=4 uid="uid://gwvgf40ovyi1"]
 
 [ext_resource type="Texture2D" uid="uid://bjt7nn1tc22tc" path="res://Assets/Materials/TextureLibraries/AmbientCG_CC0/Plastic012A_2K-PNG_Color.png" id="1_k1qsw"]
 [ext_resource type="Texture2D" uid="uid://bvpg4ob2hwehi" path="res://Assets/Materials/TextureLibraries/AmbientCG_CC0/Plastic012A_2K-PNG_NormalGL.png" id="2_vimgy"]
@@ -40,9 +40,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_s1qjp")
 
-[node name="Scp938Cage" type="Node3D"]
+[node name="Scp938Cage" type="Node3D" unique_id=1694748804]
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=298942610]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_bi31u")
-skeleton = NodePath("")

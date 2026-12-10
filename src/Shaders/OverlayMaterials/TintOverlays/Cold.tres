@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://cjngsev1fqdgw"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cjngsev1fqdgw"]
 
 [ext_resource type="Shader" uid="uid://d24wera2yb2tv" path="res://Shaders/Tint3DShader/tint.gdshader" id="1_s64w5"]
 [ext_resource type="Texture2D" uid="uid://cr0oagcm5dgan" path="res://Assets/HUD/cold_overlay.png" id="2_s64w5"]

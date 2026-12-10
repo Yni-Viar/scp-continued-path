@@ -73,10 +73,9 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_h7eat")
 
-[node name="nitro" type="Node3D"]
+[node name="nitro" type="Node3D" unique_id=1644461546]
 
-[node name="Circle_002" type="MeshInstance3D" parent="."]
+[node name="Circle_002" type="MeshInstance3D" parent="." unique_id=160009647]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0.14538294, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_0f0v8")
-skeleton = NodePath("")

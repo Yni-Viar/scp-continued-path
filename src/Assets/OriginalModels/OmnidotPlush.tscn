@@ -1,4 +1,4 @@
-[gd_scene load_steps=18 format=4 uid="uid://bk7tgbs0pdha4"]
+[gd_scene format=4 uid="uid://bk7tgbs0pdha4"]
 
 [ext_resource type="Texture2D" uid="uid://bjce4y6xcy1ak" path="res://Assets/OriginalModels/OmnidotPlush/Omnidot_Cylinder_base.png" id="1_pe8nm"]
 [ext_resource type="Texture2D" uid="uid://v2m0e14nq2my" path="res://Assets/OriginalModels/OmnidotPlush/Omnidot_Cylinder_rough.png" id="2_5bq47"]
@@ -167,34 +167,30 @@ shadow_mesh = SubResource("ArrayMesh_i61l7")
 [sub_resource type="SphereShape3D" id="SphereShape3D_5bq47"]
 radius = 0.101789
 
-[node name="OmnidotplushV2" type="RigidBody3D"]
+[node name="OmnidotplushV2" type="RigidBody3D" unique_id=525632055]
 collision_layer = 8
 freeze = true
 
-[node name="Cylinder" type="MeshInstance3D" parent="."]
+[node name="Cylinder" type="MeshInstance3D" parent="." unique_id=1843712159]
 transform = Transform3D(0.100122, 0, 0, 0, 0.100122, 0, 0, 0, 0.100122, 0.00648898, -0.0141233, -0.001058)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_ehloj")
-skeleton = NodePath("")
 
-[node name="Cylinder_001" type="MeshInstance3D" parent="."]
+[node name="Cylinder_001" type="MeshInstance3D" parent="." unique_id=721275902]
 transform = Transform3D(0.0198044, 0.097526, -0.010992, -0.0981095, 0.0199678, 0.000398517, 0.00258037, 0.0106922, 0.0995156, 0.0972452, 0.049069, 0.0289411)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_4udjf")
-skeleton = NodePath("")
 
-[node name="Cylinder_002" type="MeshInstance3D" parent="."]
+[node name="Cylinder_002" type="MeshInstance3D" parent="." unique_id=1072274054]
 transform = Transform3D(0.0137435, 0.099072, 0.00449478, -0.0991726, 0.0137522, 0.000115514, -0.000503079, -0.00446804, 0.100021, 0.0990867, 0.049069, -0.0233762)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_3psrn")
-skeleton = NodePath("")
 
-[node name="Cylinder_004" type="MeshInstance3D" parent="."]
+[node name="Cylinder_004" type="MeshInstance3D" parent="." unique_id=1982980583]
 transform = Transform3D(0.0528807, 0.0850175, 0, -0.0850175, 0.0528807, 0, 0, 0, 0.100122, 0.0861748, 0.0897528, 0.00679953)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_3theo")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=508714689]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00689764, 0.0659796, 0)
 shape = SubResource("SphereShape3D_5bq47")

@@ -11,7 +11,6 @@
 [ext_resource type="AudioStream" uid="uid://mc1e2jgu4g34" path="res://Sounds/Generic/9508__petenice__splash.ogg" id="12_p6e27"]
 [ext_resource type="PackedScene" uid="uid://cqhhycwdvhaq6" path="res://Assets/ExternalModels/hanging_light.tscn" id="13_lfmvw"]
 [ext_resource type="Material" uid="uid://drmghtc6gtff8" path="res://Assets/Materials/WaterfallMaterial.tres" id="14_drm2v"]
-[ext_resource type="LightmapGIData" uid="uid://brgo6g7kslogv" path="res://Assets/Rooms/room1/Lite/Lm/mt_cont1_812.lmbake" id="15_se668"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="16_le8uv"]
 [ext_resource type="Shader" uid="uid://b2smunw6gw5ds" path="res://Shaders/Water2Shader/water_shader.gdshader" id="17_5xtp6"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="17_vl7ip"]
@@ -334,7 +333,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.
 [node name="Cube" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=361495137]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81052, 0)
 mesh = SubResource("ArrayMesh_v5pfr")
-skeleton = NodePath("")
 script = ExtResource("12_b1yng")
 scp_649_floor_index = 2
 
@@ -403,7 +401,6 @@ quality = 0
 bounces = 1
 bounce_indirect_energy = 2.0
 texel_scale = 0.13
-light_data = ExtResource("15_se668")
 
 [node name="ReflectionProbe" type="ReflectionProbe" parent="." unique_id=544699979 groups=["ReflectionProbe"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.271851, -4.82813, -6.26819)

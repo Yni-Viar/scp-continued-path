@@ -64,18 +64,17 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_i4iqf")
 
-[node name="Scp005" type="RigidBody3D" groups=["ImportantItem", "Item"]]
+[node name="Scp005" type="RigidBody3D" unique_id=242403498 groups=["ImportantItem", "Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_e8qxq")
 item_id = 18
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1112363860]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0040283203, -0.04248047)
 shape = SubResource("BoxShape3D_h2rj6")
 
-[node name="keys_key4_link1_keys_mat_keys1_0_001" type="MeshInstance3D" parent="."]
+[node name="keys_key4_link1_keys_mat_keys1_0_001" type="MeshInstance3D" parent="." unique_id=1891585963]
 transform = Transform3D(1.63, 0, 0, 0, 1.63, 0, 0, 0, 1.63, 0.0039137006, 0, -0.043609835)
 mesh = SubResource("ArrayMesh_ntay2")
-skeleton = NodePath("")

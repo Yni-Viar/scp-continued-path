@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://b7bqrcgpr32l3"]
+[gd_scene format=3 uid="uid://b7bqrcgpr32l3"]
 
 [ext_resource type="Script" uid="uid://l7knlfignhqc" path="res://Scripts/Scps/Scp791.gd" id="1_5qidp"]
 [ext_resource type="Shader" uid="uid://b2smunw6gw5ds" path="res://Shaders/Water2Shader/water_shader.gdshader" id="1_jau36"]
@@ -43,15 +43,15 @@ material = SubResource("ShaderMaterial_qxboj")
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_rjwgw"]
 
-[node name="Scp791" type="StaticBody3D"]
+[node name="Scp791" type="StaticBody3D" unique_id=662297051]
 collision_layer = 9
 collision_mask = 9
 script = ExtResource("1_5qidp")
 has_sound = null
 sound_path = null
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1462281953]
 mesh = SubResource("SphereMesh_aioko")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2010807973]
 shape = SubResource("SphereShape3D_rjwgw")

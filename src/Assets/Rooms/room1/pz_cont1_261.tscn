@@ -15,7 +15,6 @@
 [ext_resource type="PackedScene" uid="uid://nccdmmocoap4" path="res://Assets/ExternalModels/laptop.tscn" id="10_iy2tl"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="10_pjy0a"]
 [ext_resource type="PackedScene" uid="uid://bnekaaeua7gso" path="res://Assets/OriginalModels/christmas_lights.tscn" id="11_vqxeq"]
-[ext_resource type="LightmapGIData" uid="uid://dvulrbhblh6xx" path="res://Assets/Rooms/room1/Lm/pz_cont1.lmbake" id="12_1rwye"]
 [ext_resource type="PackedScene" uid="uid://c88xvl7f3pq8b" path="res://Assets/OriginalModels/FireExtinguisher.tscn" id="12_632ns"]
 [ext_resource type="PackedScene" uid="uid://cjmvqohuuhvtc" path="res://Assets/OriginalModels/chair.tscn" id="16_jer5b"]
 [ext_resource type="PackedScene" uid="uid://dwqxbf6cfdrxb" path="res://Assets/OriginalModels/OmnidotPlushProp.tscn" id="18_iy2tl"]
@@ -83,9 +82,11 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="pz_room1" type="StaticBody3D" unique_id=1001136696]
+[node name="pz_room1" type="StaticBody3D" unique_id=1001136696 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_0ygwg")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/PZ_HallwayI")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://dvulrbhblh6xx"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1240085217]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.2257438, 0)
@@ -160,7 +161,6 @@ affect_navigation_mesh = true
 [node name="PZ_HallwayI" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=1849335330]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.2257438, 0)
 mesh = SubResource("ArrayMesh_iy2tl")
-skeleton = NodePath("")
 script = ExtResource("5_1rwye")
 scp_649_floor_index = 1
 
@@ -169,11 +169,10 @@ visible = false
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=1192432895 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 1.5
+directional = true
+specular_intensity = 1.0
 interior = true
 texel_scale = 0.5
-light_data = ExtResource("12_1rwye")
 
 [node name="ReflectionProbe" type="ReflectionProbe" parent="." unique_id=1025466667 groups=["ReflectionProbe"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.048534155, 2.274747, 0.057264924)

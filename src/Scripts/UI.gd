@@ -7,6 +7,8 @@ var exiting: bool = false
 var current_elevator: ElevatorSystem = null
 var input_amount: Dictionary[int, Vector2] = {}
 var dragged: bool = false
+var touchscreen_photomode_toggle_key: bool = false
+
 
 var task_with_timer_labels: Dictionary[Label, Timer] = {}
 
@@ -49,6 +51,7 @@ func _input(event: InputEvent) -> void:
 		$Back.visible = !$Back.visible
 		$CurrentTime.visible = !$CurrentTime.visible
 		$FPSCounter.visible = !$FPSCounter.visible
+		get_tree().root.get_node("Game/StaticPlayer").photo_mode = !get_tree().root.get_node("Game/StaticPlayer").photo_mode
 	if event.is_action_pressed("ui_cancel"):
 		_on_back_pressed()
 
@@ -129,7 +132,11 @@ func _on_playing_area_gui_input(event: InputEvent) -> void:
 					if dragged:
 						dragged = false
 					else:
-						get_tree().root.get_node("Game/StaticPlayer").interact("Point")
+						if get_tree().root.get_node("Game/StaticPlayer").photo_mode:
+							touchscreen_photomode_toggle_key = !touchscreen_photomode_toggle_key
+							get_tree().root.get_node("Game/StaticPlayer/Freecam/FreeCamera3D")._w = touchscreen_photomode_toggle_key
+						else:
+							get_tree().root.get_node("Game/StaticPlayer").interact("Point")
 # BEGIN https://github.com/godotengine/godot-demo-projects/blob/master/mobile/multitouch_cubes/GestureArea.gd
 # Copyright (c) 2014-present Godot Engine contributors.
 # Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
@@ -182,3 +189,7 @@ func _on_elevator_button_pressed() -> void:
 
 func _on_switch_camera_button_pressed() -> void:
 	get_tree().root.get_node("Game/StaticPlayer").toggle_switcher()
+
+
+func _on_photo_button_pressed() -> void:
+	get_tree().root.get_node("Game/StaticPlayer").photo_mode = !get_tree().root.get_node("Game/StaticPlayer").photo_mode

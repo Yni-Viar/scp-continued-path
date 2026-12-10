@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=4 format=3 uid="uid://de2va2wbsvopy"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://de2va2wbsvopy"]
 
 [ext_resource type="Texture2D" uid="uid://ttw8c15u0if6" path="res://Assets/Materials/Optional/Elevator/Metal009_2K-PNG_Color.png" id="1_467bd"]
 [ext_resource type="Texture2D" uid="uid://c7v1ma1sf0n5h" path="res://Assets/Materials/Optional/Elevator/Metal009_2K-PNG_NormalGL.png" id="2_3r677"]

@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=4 uid="uid://b68acriovgnad"]
+[gd_scene format=4 uid="uid://b68acriovgnad"]
 
 [ext_resource type="Texture2D" uid="uid://dadyyxtuwee82" path="res://Assets/OriginalModels/Box018/Scp018Box_Scp018Plastic.png" id="1_jtwy3"]
 [ext_resource type="Script" uid="uid://vcvd1l8o4ldo" path="res://Scripts/Triggers/Scp018Trigger.gd" id="2_f02o7"]
@@ -57,29 +57,27 @@ blend_shape_mode = 0
 [sub_resource type="BoxShape3D" id="BoxShape3D_xtegl"]
 size = Vector3(3, 3, 3)
 
-[node name="Scp018Box" type="StaticBody3D"]
+[node name="Scp018Box" type="StaticBody3D" unique_id=181451868]
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1297886513]
 transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, 0.99999994, 0, -0.99999994, -3.5762787e-07, 0, 0, 0)
 mesh = SubResource("ArrayMesh_fa8rp")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=535505294]
 transform = Transform3D(1, 0, 0, 0, -3.5762787e-07, 0.99999994, 0, -0.99999994, -3.5762787e-07, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_po4bh")
 
-[node name="Cube_001" type="MeshInstance3D" parent="."]
+[node name="Cube_001" type="MeshInstance3D" parent="." unique_id=913822202]
 mesh = SubResource("ArrayMesh_suef0")
-skeleton = NodePath("")
 
-[node name="018Trigger" type="Area3D" parent="."]
+[node name="018Trigger" type="Area3D" parent="." unique_id=1928121]
 collision_layer = 9
 script = ExtResource("2_f02o7")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="018Trigger"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="018Trigger" unique_id=2029344584]
 shape = SubResource("BoxShape3D_xtegl")
 
-[node name="Scp018" parent="." instance=ExtResource("3_8xqrv")]
+[node name="Scp018" parent="." unique_id=1200454744 instance=ExtResource("3_8xqrv")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16367766, -0.39044952, -0.13875838)
 activated = false
 

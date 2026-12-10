@@ -60,17 +60,16 @@ shadow_mesh = SubResource("ArrayMesh_ywt5q")
 [sub_resource type="BoxShape3D" id="BoxShape3D_yk3qq"]
 size = Vector3(0.19519, 1, 0.239624)
 
-[node name="disarmer" type="RigidBody3D" groups=["Item"]]
+[node name="disarmer" type="RigidBody3D" unique_id=896596115 groups=["Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=591028913]
 transform = Transform3D(0.188, 0, 0, 0, 0.188, 0, 0, 0, 0.188, 0, 0.324097, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_oyj04")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1482684377]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0043335, 0, 0.00445557)
 shape = SubResource("BoxShape3D_yk3qq")

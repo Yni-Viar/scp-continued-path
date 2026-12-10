@@ -294,6 +294,13 @@ text = "MOVE_BACKWARD"
 [node name="MBButton" type="Button" parent="ScrollContainer/SettingsUI/GridContainer" unique_id=991105052]
 layout_mode = 2
 
+[node name="PLabel" type="Label" parent="ScrollContainer/SettingsUI/GridContainer" unique_id=151049988]
+layout_mode = 2
+text = "MOVE_BACKWARD"
+
+[node name="PButton" type="Button" parent="ScrollContainer/SettingsUI/GridContainer" unique_id=1393615592]
+layout_mode = 2
+
 [node name="PluginsLabel" type="Label" parent="ScrollContainer/SettingsUI" unique_id=1465147850]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4_mjqtt")
@@ -343,6 +350,7 @@ text = "PLUGIN_DELETE"
 [connection signal="pressed" from="ScrollContainer/SettingsUI/GridContainer/PMButton" to="ScrollContainer/SettingsUI/GridContainer" method="_on_pm_button_pressed"]
 [connection signal="pressed" from="ScrollContainer/SettingsUI/GridContainer/MFButton" to="ScrollContainer/SettingsUI/GridContainer" method="_on_mf_button_pressed"]
 [connection signal="pressed" from="ScrollContainer/SettingsUI/GridContainer/MBButton" to="ScrollContainer/SettingsUI/GridContainer" method="_on_mb_button_pressed"]
+[connection signal="pressed" from="ScrollContainer/SettingsUI/GridContainer/PButton" to="ScrollContainer/SettingsUI/GridContainer" method="_on_p_button_pressed"]
 [connection signal="item_selected" from="ScrollContainer/SettingsUI/InstalledPlugins" to="ScrollContainer/SettingsUI/InstalledPlugins" method="_on_item_selected"]
 [connection signal="pressed" from="ScrollContainer/SettingsUI/PluginInstallButton" to="ScrollContainer/SettingsUI/InstalledPlugins" method="_on_plugin_install_button_pressed"]
 [connection signal="pressed" from="ScrollContainer/SettingsUI/PluginDeleteButton" to="ScrollContainer/SettingsUI/InstalledPlugins" method="_on_plugin_delete_button_pressed"]

@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="PuppetClass" format=3 uid="uid://cl01eax4rhfw1"]
 
 [ext_resource type="PackedScene" uid="uid://ddgqnvvovv5m" path="res://PlayerScript/PlayerClassPrefab/Scp2845.tscn" id="1_bfhqp"]
-[ext_resource type="PackedScene" uid="uid://khgaevi8d33y" path="res://PlayerScript/PlayerClassRagdoll/Scp.tscn" id="2_crh17"]
+[ext_resource type="PackedScene" uid="uid://s7bdyfkomnc2" path="res://PlayerScript/PlayerClassRagdoll/God.tscn" id="2_bfhqp"]
 [ext_resource type="Script" uid="uid://d08svv1nclb1r" path="res://PlayerScript/PlayerClassResources/PuppetResource.gd" id="3_beav4"]
 
 [resource]
@@ -22,6 +22,6 @@ wandering_system = 1
 health = Array[float]([16777216.0])
 enable_avoidance = false
 puppet_navigation_layers = 17
-ragdoll_prefab = ExtResource("2_crh17")
+ragdoll_prefab = ExtResource("2_bfhqp")
 can_ride = false
 immortal = true

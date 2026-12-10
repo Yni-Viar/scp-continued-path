@@ -117,11 +117,9 @@ transform = Transform3D(0.375, 0, 0, 0, 0.375, 0, 0, 0, 0.375, 0, 0, 0)
 
 [node name="Glass" type="MeshInstance3D" parent="Mesh" unique_id=330841135]
 mesh = SubResource("ArrayMesh_njife")
-skeleton = NodePath("")
 
 [node name="Bottom" type="MeshInstance3D" parent="Mesh" unique_id=496095596]
 mesh = SubResource("ArrayMesh_wdlgg")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=74876677]
 shape = SubResource("SphereShape3D_budk4")

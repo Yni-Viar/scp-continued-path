@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=4 uid="uid://81u64yfs2trj"]
+[gd_scene format=4 uid="uid://81u64yfs2trj"]
 
 [ext_resource type="Script" uid="uid://5e6exenq1ehs" path="res://Scripts/Light.gd" id="1_t03an"]
 [ext_resource type="Texture2D" uid="uid://dy8wd5af816w8" path="res://Assets/OriginalModels/StreetLamp/StreetLamp_Pillar_base.png" id="1_uwnd8"]
@@ -107,30 +107,27 @@ blend_shape_mode = 0
 height = 7.6569824
 radius = 0.30273438
 
-[node name="StreetLamp" type="Node3D"]
+[node name="StreetLamp" type="Node3D" unique_id=416448568]
 script = ExtResource("1_t03an")
 
-[node name="Mesh" type="Node3D" parent="."]
+[node name="Mesh" type="Node3D" parent="." unique_id=1253144586]
 transform = Transform3D(0.625, 0, 0, 0, 0.625, 0, 0, 0, 0.625, 0, 0.6234379, 0)
 
-[node name="Pillar" type="MeshInstance3D" parent="Mesh"]
+[node name="Pillar" type="MeshInstance3D" parent="Mesh" unique_id=1981998172]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_dcf4x")
-skeleton = NodePath("")
 
-[node name="Cap" type="MeshInstance3D" parent="Mesh"]
+[node name="Cap" type="MeshInstance3D" parent="Mesh" unique_id=369084416]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10.418364, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_ptpmg")
-skeleton = NodePath("")
 
-[node name="Lamp" type="MeshInstance3D" parent="Mesh"]
+[node name="Lamp" type="MeshInstance3D" parent="Mesh" unique_id=1101282142]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6750195, 12.264445, 0.0011415556)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_jt5nu")
-skeleton = NodePath("")
 
-[node name="SpotLight3D" type="SpotLight3D" parent="."]
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=181060752]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.9133542, 8.051537, 0)
 visible = false
 light_energy = 16.0
@@ -140,12 +137,12 @@ distance_fade_begin = 24.0
 spot_range = 18.452003
 spot_angle = 64.68749
 
-[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="."]
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=1066482774]
 height = 5.85
 vertices = PackedVector3Array(0.104932725, 0, -0.2955409, 0.29112238, 0, -0.19481534, 0.3369066, 0, 0.00053126283, 0.26670402, 0, 0.21113922, -0.0018973909, 0, 0.3393354, -0.24608058, 0, 0.24166213, -0.3315447, 0, -0.0025210986, -0.22166234, 0, -0.26501802, -0.011054333, 0, -0.33827296)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=414599252]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1026166654]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7567139, 0)
 shape = SubResource("CylinderShape3D_uwnd8")

@@ -1,9 +1,12 @@
-[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://cghjsdm6328ko"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cghjsdm6328ko"]
 
 [ext_resource type="Texture2D" uid="uid://fb8x0h0jaryo" path="res://Assets/Materials/TextureLibraries/AmbientCG_CC0/Tiles133A_2K-PNG_Color.png" id="1_jxwjq"]
+[ext_resource type="Texture2D" uid="uid://cqbi2vn65it5a" path="res://Assets/Materials/TextureLibraries/AmbientCG_CC0/Tiles133A_2K-PNG_NormalGL.png" id="2_jakg4"]
 [ext_resource type="Texture2D" uid="uid://dp2t336v0l81e" path="res://Assets/Materials/TextureLibraries/AmbientCG_CC0/Tiles133A_2K-PNG_Roughness.png" id="3_j1bss"]
 
 [resource]
 resource_name = "Floor"
 albedo_texture = ExtResource("1_jxwjq")
 roughness_texture = ExtResource("3_j1bss")
+normal_enabled = true
+normal_texture = ExtResource("2_jakg4")

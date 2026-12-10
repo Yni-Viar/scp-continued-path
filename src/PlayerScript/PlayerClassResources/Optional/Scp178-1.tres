@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="PuppetClass" load_steps=4 format=3 uid="uid://bje8viunfnsxq"]
+[gd_resource type="Resource" script_class="PuppetClass" format=3 uid="uid://bje8viunfnsxq"]
 
 [ext_resource type="PackedScene" uid="uid://bb5i1c58f5kyw" path="res://PlayerScript/PlayerClassPrefab/Optional/Scp178-1.tscn" id="1_23y5m"]
 [ext_resource type="PackedScene" uid="uid://djohnqatfc8ec" path="res://PlayerScript/PlayerClassRagdoll/Default.tscn" id="2_1sfac"]

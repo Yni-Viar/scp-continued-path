@@ -10,7 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://nccdmmocoap4" path="res://Assets/ExternalModels/laptop.tscn" id="7_bej4u"]
 [ext_resource type="PackedScene" uid="uid://bebaqlty0xyn" path="res://Assets/ExternalModels/shelf.tscn" id="8_betov"]
 [ext_resource type="FontFile" uid="uid://c5notad62nmgy" path="res://Assets/Fonts/SansNormalcy/Normalcy-v0.1.7.otf" id="9_kaihc"]
-[ext_resource type="LightmapGIData" uid="uid://mvi4dv2nwpfi" path="res://Assets/Rooms/sublevels/Lm/subl_cont_939.lmbake" id="10_eyuk1"]
 [ext_resource type="Script" uid="uid://0m4wujb78m0e" path="res://Scripts/Triggers/Scp939TaskTrigger.gd" id="11_l8pqd"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="12_shbfv"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="13_1vaoa"]
@@ -95,9 +94,11 @@ data = PackedVector3Array(-19.109999, 6.3743, -1.4082999, -19.109999, 5.4469, 0.
 [sub_resource type="BoxShape3D" id="BoxShape3D_dakdg"]
 size = Vector3(42.175354, 10.090698, 51.79059)
 
-[node name="subl_cont939" type="StaticBody3D" unique_id=903727008]
+[node name="subl_cont939" type="StaticBody3D" unique_id=903727008 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_uxwn0")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cube_003")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://mvi4dv2nwpfi"
 
 [node name="ReflectionProbe" type="ReflectionProbe" parent="." unique_id=1523512698 groups=["ReflectionProbe"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007019043, 4.645158, 6.509674)
@@ -112,7 +113,6 @@ navigation_mesh = SubResource("NavigationMesh_0mqw4")
 transform = Transform3D(1.7881393e-07, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 1.7881393e-07, 0.07, 0.17536032, 17.711905)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_523bw")
-skeleton = NodePath("")
 script = ExtResource("5_0mqw4")
 scp_649_floor_index = 1
 
@@ -250,11 +250,10 @@ transform = Transform3D(1.7881393e-07, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 1
 shape = SubResource("ConcavePolygonShape3D_wwgxo")
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=646326299 groups=["Lightmap"]]
-bounces = 1
-bounce_indirect_energy = 2.0
+directional = true
+specular_intensity = 1.0
 interior = true
-texel_scale = 0.25
-light_data = ExtResource("10_eyuk1")
+texel_scale = 0.5
 
 [node name="entityspawn" type="Marker3D" parent="." unique_id=616195411 groups=["Scp939Spawn"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.816523, 0.4907267, -4.2552695)

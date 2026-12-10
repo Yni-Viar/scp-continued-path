@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=4 uid="uid://bwam1h1au10qe"]
+[gd_scene format=4 uid="uid://bwam1h1au10qe"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1hsky"]
 resource_name = "Material"
@@ -27,12 +27,11 @@ blend_shape_mode = 0
 [sub_resource type="BoxShape3D" id="BoxShape3D_20aul"]
 size = Vector3(1.2817993, 3.133545, 1.3216553)
 
-[node name="FridgeSimple" type="StaticBody3D"]
+[node name="FridgeSimple" type="StaticBody3D" unique_id=1867135274]
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1401983460]
 mesh = SubResource("ArrayMesh_sqvho")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1426373475]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00015258789, 0.0040283203, -0.015930176)
 shape = SubResource("BoxShape3D_20aul")

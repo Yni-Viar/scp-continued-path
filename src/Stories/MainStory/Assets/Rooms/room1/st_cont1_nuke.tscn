@@ -25,7 +25,6 @@
 [ext_resource type="Texture2D" uid="uid://c1qll8x62ooo8" path="res://Assets/Materials/TextureLibraries/PopPopIcard_CCBYSA3/Optional/FloorGrateMetalSiding_unbake_Metallic-FloorGrateMetalSiding_unb.png" id="28_ib2m8"]
 [ext_resource type="Texture2D" uid="uid://dnxvwipldupd7" path="res://Assets/Materials/TextureLibraries/PopPopIcard_CCBYSA3/Optional/FloorGrateMetalSiding_unbake_Normal.png" id="29_q8t0u"]
 [ext_resource type="Script" uid="uid://cht8u13ej0wfa" path="res://Scripts/RoomMesh.gd" id="30_7i2gl"]
-[ext_resource type="LightmapGIData" uid="uid://dcv8bulga8y1i" path="res://Assets/Rooms/room1/Optional/Lm/st_cont1_nuke.lmbake" id="31_7af04"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="32_wfmro"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="33_gykbu"]
 [ext_resource type="PackedScene" uid="uid://bnekaaeua7gso" path="res://Assets/OriginalModels/christmas_lights.tscn" id="34_bq7wq"]
@@ -779,9 +778,11 @@ blend_shape_mode = 0
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_1fsby"]
 data = PackedVector3Array(-0.76519996, 3.2122998, 7.85, -0.76519996, 0, 7.6714997, -0.76519996, 0, 7.85, -0.76519996, 3.2122998, 7.85, -0.76519996, 3.2122998, 7.6714997, -0.76519996, 0, 7.6714997, 1.2348, 0, 7.6714997, 1.2348, 3.2122998, 7.85, 1.2348, 0, 7.85, 1.2348, 0, 7.6714997, 1.2348, 3.2122998, 7.6714997, 1.2348, 3.2122998, 7.85, -0.76519996, 0, 7.6714997, 1.2348, 0, 7.85, -0.76519996, 0, 7.85, -0.76519996, 0, 7.6714997, 1.2348, 0, 7.6714997, 1.2348, 0, 7.85, 1.2348, 3.2122998, 7.85, -0.76519996, 3.2122998, 7.6714997, -0.76519996, 3.2122998, 7.85, 1.2348, 3.2122998, 7.85, 1.2348, 3.2122998, 7.6714997, -0.76519996, 3.2122998, 7.6714997, -0.76519996, 3.2122, 7.85, 1.9462999, 3.4766, 7.85, 1.2348, 3.2122, 7.85, 1.9462999, 3.4766, 7.85, 0.429, 4.0959, 7.85, 1.3270999, 4.0959, 7.85, 1.9462999, 3.4766, 7.85, 0.2356, 4.0959, 7.85, 0.429, 4.0959, 7.85, 1.9462999, 3.4766, 7.85, -1.3073, 3.646, 7.85, 0.2356, 4.0959, 7.85, 0.2356, 4.0959, 7.85, -1.3073, 3.646, 7.85, -0.85749996, 4.0959, 7.85, -1.3073, 3.646, 7.85, 1.9462999, 3.4766, 7.85, -0.76519996, 3.2122, 7.85, -0.76519996, 3.2122, 7.85, -1.4758999, 3.4775, 7.85, -1.3073, 3.646, 7.85, 1.9625, 3.4603999, 7.85, 1.2348, 3.2122, 7.85, 1.9462999, 3.4766, 7.85, -0.76519996, 3.2122, 7.85, -1.4921, 3.4612, 7.85, -1.4758999, 3.4775, 7.85, 1.9625, 3.4603999, 7.85, 1.2348, 0, 7.85, 1.2348, 3.2122, 7.85, -0.76519996, 0, 7.85, -1.4921, 3.4612, 7.85, -0.76519996, 3.2122, 7.85, 1.2348, 0, 7.85, -1.5401, -0.0104, 7.85, -0.76519996, 0, 7.85, -0.76519996, 0, 7.85, -1.5401, -0.0104, 7.85, -1.4921, 3.4612, 7.85, -1.5401, -0.0104, 7.85, 1.2348, 0, 7.85, 2.0097, -0.0104, 7.85, 2.0097, -0.0104, 7.85, 1.2348, 0, 7.85, 1.9625, 3.4603999, 7.85, -1.4921, 3.4612, 7.85, -1.5401, -0.0104, 7.85, -1.5401, 1.2231, 7.85, -1.4921, 3.4612, 7.85, -1.5401, 1.2231, 7.85, -1.5401, 1.2355, 7.85, -1.4921, 3.4612, 7.85, -1.5401, 1.2355, 7.85, -1.5401, 3.4132, 7.85, 2.0097, -0.0104, 7.85, 1.9625, 3.4603999, 7.85, 2.0097, 1.2248, 7.85, 2.0097, 1.2248, 7.85, 1.9625, 3.4603999, 7.85, 2.0097, 1.2372, 7.85, 2.0097, 1.2372, 7.85, 1.9625, 3.4603999, 7.85, 2.0097, 3.4132, 7.85, 1.2348, 3.2122, 7.6714997, 1.9625, 3.4603999, 7.6714997, 1.9462999, 3.4766, 7.6714997, 0.429, 4.0959, 7.6714997, 1.2348, 3.2122, 7.6714997, 1.9462999, 3.4766, 7.6714997, 0.429, 4.0959, 7.6714997, 1.9462999, 3.4766, 7.6714997, 1.3270999, 4.0959, 7.6714997, 1.2348, 0, 7.6714997, 1.9625, 3.4603999, 7.6714997, 1.2348, 3.2122, 7.6714997, 0.429, 4.0959, 7.6714997, -1.3073, 3.646, 7.6714997, 1.2348, 3.2122, 7.6714997, 1.2348, 3.2122, 7.6714997, -1.3073, 3.646, 7.6714997, -0.76519996, 3.2122, 7.6714997, -1.3073, 3.646, 7.6714997, 0.429, 4.0959, 7.6714997, 0.2356, 4.0959, 7.6714997, -1.3073, 3.646, 7.6714997, 0.2356, 4.0959, 7.6714997, -0.85749996, 4.0959, 7.6714997, -1.3073, 3.646, 7.6714997, -0.76519996, 0, 7.6714997, -0.76519996, 3.2122, 7.6714997, -1.4758999, 3.4775, 7.6714997, -0.76519996, 0, 7.6714997, -1.3073, 3.646, 7.6714997, -1.4921, 3.4612, 7.6714997, -0.76519996, 0, 7.6714997, -1.4758999, 3.4775, 7.6714997, 1.2348, 0, 7.6714997, 2.0097, 1.2248, 7.6714997, 1.9625, 3.4603999, 7.6714997, 1.9625, 3.4603999, 7.6714997, 2.0097, 1.2248, 7.6714997, 2.0097, 1.2372, 7.6714997, 1.9625, 3.4603999, 7.6714997, 2.0097, 1.2372, 7.6714997, 2.0097, 3.4132, 7.6714997, 1.2348, 0, 7.6714997, 2.0097, -0.0104, 7.6714997, 2.0097, 1.2248, 7.6714997, -0.76519996, 0, 7.6714997, 2.0097, -0.0104, 7.6714997, 1.2348, 0, 7.6714997, -0.76519996, 0, 7.6714997, -1.5401, -0.0104, 7.6714997, 2.0097, -0.0104, 7.6714997, -0.76519996, 0, 7.6714997, -1.5401, 1.2231, 7.6714997, -1.5401, -0.0104, 7.6714997, -1.5401, 1.2231, 7.6714997, -0.76519996, 0, 7.6714997, -1.5401, 1.2355, 7.6714997, -1.5401, 1.2355, 7.6714997, -0.76519996, 0, 7.6714997, -1.4921, 3.4612, 7.6714997, -1.5401, 1.2355, 7.6714997, -1.4921, 3.4612, 7.6714997, -1.5401, 3.4132, 7.6714997, 2.0097, 3.4132, 7.85, 2.0097, 1.2372, 7.6714997, 2.0097, 1.2372, 7.85, 2.0097, 3.4132, 7.85, 2.0097, 3.4132, 7.6714997, 2.0097, 1.2372, 7.6714997, 2.0097, 1.2372, 7.85, 2.0097, 1.2372, 7.6714997, 2.0097, 1.2248, 7.6714997, 2.0097, 1.2372, 7.85, 2.0097, 1.2248, 7.6714997, 2.0097, 1.2248, 7.85, 2.0097, 1.2248, 7.85, 2.0097, 1.2248, 7.6714997, 2.0097, -0.0104, 7.6714997, 2.0097, 1.2248, 7.85, 2.0097, -0.0104, 7.6714997, 2.0097, -0.0104, 7.85, -1.4758999, 3.4775, 7.85, -1.3073, 3.646, 7.6714997, -1.3073, 3.646, 7.85, -1.4758999, 3.4775, 7.85, -1.4758999, 3.4775, 7.6714997, -1.3073, 3.646, 7.6714997, -1.4921, 3.4612, 7.85, -1.4758999, 3.4775, 7.6714997, -1.4758999, 3.4775, 7.85, -1.4921, 3.4612, 7.85, -1.4921, 3.4612, 7.6714997, -1.4758999, 3.4775, 7.6714997, -1.5401, 3.4132, 7.85, -1.4921, 3.4612, 7.6714997, -1.4921, 3.4612, 7.85, -1.5401, 3.4132, 7.85, -1.5401, 3.4132, 7.6714997, -1.4921, 3.4612, 7.6714997, 1.9625, 3.4603999, 7.85, 2.0097, 3.4132, 7.6714997, 2.0097, 3.4132, 7.85, 1.9625, 3.4603999, 7.85, 1.9625, 3.4603999, 7.6714997, 2.0097, 3.4132, 7.6714997, 2.0097, -0.0104, 7.85, -1.5401, -0.0104, 7.6714997, -1.5401, -0.0104, 7.85, 2.0097, -0.0104, 7.85, 2.0097, -0.0104, 7.6714997, -1.5401, -0.0104, 7.6714997, -1.5401, 1.2355, 7.85, -1.5401, 3.4132, 7.6714997, -1.5401, 3.4132, 7.85, -1.5401, 1.2355, 7.85, -1.5401, 1.2355, 7.6714997, -1.5401, 3.4132, 7.6714997, -1.5401, 1.2231, 7.85, -1.5401, 1.2355, 7.6714997, -1.5401, 1.2355, 7.85, -1.5401, 1.2231, 7.85, -1.5401, 1.2231, 7.6714997, -1.5401, 1.2355, 7.6714997, -1.5401, -0.0104, 7.85, -1.5401, 1.2231, 7.6714997, -1.5401, 1.2231, 7.85, -1.5401, -0.0104, 7.85, -1.5401, -0.0104, 7.6714997, -1.5401, 1.2231, 7.6714997, 1.9462999, 3.4766, 7.85, 1.9625, 3.4603999, 7.6714997, 1.9625, 3.4603999, 7.85, 1.9462999, 3.4766, 7.85, 1.9462999, 3.4766, 7.6714997, 1.9625, 3.4603999, 7.6714997, 1.3270999, 4.0959, 7.85, 1.9462999, 3.4766, 7.6714997, 1.9462999, 3.4766, 7.85, 1.3270999, 4.0959, 7.85, 1.3270999, 4.0959, 7.6714997, 1.9462999, 3.4766, 7.6714997, 0.2356, 4.0959, 7.85, 0.429, 4.0959, 7.6714997, 0.429, 4.0959, 7.85, 0.429, 4.0959, 7.85, 0.429, 4.0959, 7.6714997, 1.3270999, 4.0959, 7.6714997, 0.429, 4.0959, 7.85, 1.3270999, 4.0959, 7.6714997, 1.3270999, 4.0959, 7.85, 0.2356, 4.0959, 7.85, 0.2356, 4.0959, 7.6714997, 0.429, 4.0959, 7.6714997, -0.85749996, 4.0959, 7.85, 0.2356, 4.0959, 7.6714997, 0.2356, 4.0959, 7.85, -0.85749996, 4.0959, 7.85, -0.85749996, 4.0959, 7.6714997, 0.2356, 4.0959, 7.6714997, -1.3073, 3.646, 7.85, -0.85749996, 4.0959, 7.6714997, -0.85749996, 4.0959, 7.85, -1.3073, 3.646, 7.85, -1.3073, 3.646, 7.6714997, -0.85749996, 4.0959, 7.6714997)
 
-[node name="st_room1" type="StaticBody3D" unique_id=1258622294 groups=["st_cont1_nuke"]]
+[node name="st_room1" type="StaticBody3D" unique_id=1258622294 node_paths=PackedStringArray("lightmap_gi") groups=["st_cont1_nuke"]]
 script = ExtResource("1_eghve")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/NukeRoom/New_HCZ_Tesla_Straight_006")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://dcv8bulga8y1i"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=24417254]
 navigation_mesh = SubResource("NavigationMesh_6571d")
@@ -791,61 +792,47 @@ transform = Transform3D(1.3746, 0, 0, 0, 1.3746, 0, 0, 0, 1.3746, -0.34, -1.2245
 
 [node name="Cube_007" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=2094838883]
 mesh = SubResource("ArrayMesh_26ufm")
-skeleton = NodePath("")
 
 [node name="Cube_031" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=919928067]
 mesh = SubResource("ArrayMesh_naiad")
-skeleton = NodePath("")
 
 [node name="Cube_032" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=1538423902]
 mesh = SubResource("ArrayMesh_4q22d")
-skeleton = NodePath("")
 
 [node name="Cube_034" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=1859422975]
 mesh = SubResource("ArrayMesh_xr8hi")
-skeleton = NodePath("")
 
 [node name="Cube_037" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=88593225]
 mesh = SubResource("ArrayMesh_ceo2b")
-skeleton = NodePath("")
 
 [node name="Cube_039" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=1918389992]
 mesh = SubResource("ArrayMesh_1uf3u")
-skeleton = NodePath("")
 
 [node name="Cube_040" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=1348681029]
 mesh = SubResource("ArrayMesh_a51u8")
-skeleton = NodePath("")
 
 [node name="Cube_041" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=978225551]
 mesh = SubResource("ArrayMesh_ysgwb")
-skeleton = NodePath("")
 
 [node name="Cube_043" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=282902456]
 mesh = SubResource("ArrayMesh_j8q8s")
-skeleton = NodePath("")
 
 [node name="Cube_045" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=244799596]
 mesh = SubResource("ArrayMesh_keur8")
-skeleton = NodePath("")
 
 [node name="Cylinder" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=682889813]
 mesh = SubResource("ArrayMesh_jvwof")
-skeleton = NodePath("")
 
 [node name="New_HCZ_3way_001" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=1226624033]
 mesh = SubResource("ArrayMesh_tajs6")
-skeleton = NodePath("")
 
 [node name="New_HCZ_Tesla_Straight_006" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=561832480]
 mesh = SubResource("ArrayMesh_a2hfh")
-skeleton = NodePath("")
 script = ExtResource("30_7i2gl")
 scp_649_floor_index = 0
 
 [node name="RCables" type="MeshInstance3D" parent="NavigationRegion3D/NukeRoom" unique_id=85829464]
 mesh = SubResource("ArrayMesh_1fsby")
-skeleton = NodePath("")
 
 [node name="Props" type="Node3D" parent="NavigationRegion3D" unique_id=1598613272]
 transform = Transform3D(1.374, 0, 0, 0, 1.374, 0, 0, 0, 1.374, -0.34, 0, -3.6299849)
@@ -857,12 +844,10 @@ script = ExtResource("2_orbkm")
 [node name="Cube_176" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light" unique_id=1332175187]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = ExtResource("3_igny7")
-skeleton = NodePath("")
 
 [node name="Cube_177" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light" unique_id=1443637663]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.028675457, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_kcmb3")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="NavigationRegion3D/Props/Light" unique_id=798263793]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
@@ -878,12 +863,10 @@ script = ExtResource("2_orbkm")
 [node name="Cube_176" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light5" unique_id=2094103548]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = ExtResource("3_igny7")
-skeleton = NodePath("")
 
 [node name="Cube_177" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light5" unique_id=102978999]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.028675457, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_kcmb3")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="NavigationRegion3D/Props/Light5" unique_id=764456431]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
@@ -899,12 +882,10 @@ script = ExtResource("2_orbkm")
 [node name="Cube_176" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light2" unique_id=692545488]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = ExtResource("3_igny7")
-skeleton = NodePath("")
 
 [node name="Cube_177" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light2" unique_id=1504217911]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.028675457, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_kcmb3")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="NavigationRegion3D/Props/Light2" unique_id=262452867]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
@@ -920,12 +901,10 @@ script = ExtResource("2_orbkm")
 [node name="Cube_176" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light4" unique_id=265776503]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = ExtResource("3_igny7")
-skeleton = NodePath("")
 
 [node name="Cube_177" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light4" unique_id=205644248]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.06697216, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_kcmb3")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="NavigationRegion3D/Props/Light4" unique_id=989679762]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
@@ -1010,7 +989,7 @@ transform = Transform3D(8.742278e-08, 4.3711392e-08, -1, -0.985281, 0.17094289, 
 transform = Transform3D(-7.247847e-08, 4.2424613e-08, 1, -0.97127146, -0.23797451, -6.0300295e-08, 0.23797451, -0.97127146, 5.8453836e-08, 11.9072695, 4.10226, -9.311189)
 
 [node name="AreaLight31" parent="NavigationRegion3D/Props" unique_id=180267946 instance=ExtResource("6_4q22d")]
-transform = Transform3D(0.020720068, 0.98003083, -0.19776338, -0.9994482, 0.02543983, 0.02135487, 0.025959479, 0.1972117, 0.9800171, -4.6009016, 6.4915915, -0.9247327)
+transform = Transform3D(-0.005214186, 0.98896164, -0.14808139, -0.99997634, -0.0058209454, -0.0036641557, -0.0044857026, 0.14805868, 0.9889687, -4.600082, 6.4915915, -0.93844557)
 
 [node name="AreaLight34" parent="NavigationRegion3D/Props" unique_id=853300740 instance=ExtResource("6_4q22d")]
 transform = Transform3D(0.028380454, 0.9881051, 0.15113863, -0.9995918, 0.02854349, 0.0010909141, -0.0032361113, -0.15110804, 0.98851186, 4.856736, 6.4915915, -0.9363396)
@@ -1055,8 +1034,9 @@ visible = false
 quality = 0
 bounces = 1
 bounce_indirect_energy = 1.5
+directional = true
+specular_intensity = 1.0
 texel_scale = 0.25
-light_data = ExtResource("31_7af04")
 
 [node name="Seasonal" type="Node3D" parent="." unique_id=225477339]
 
@@ -1098,7 +1078,6 @@ required_keycards = Array[int]([-2584])
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003, 1.612, 0)
 visibility_range_end = 64.0
 mesh = ExtResource("36_ceo2b")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="HCZDoor/Cube_001" unique_id=44767399]
 
@@ -1110,7 +1089,6 @@ shape = SubResource("BoxShape3D_ysgwb")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003, 1.612, 0)
 visibility_range_end = 64.0
 mesh = ExtResource("37_1uf3u")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="HCZDoor/Cube_002" unique_id=414978193]
 
@@ -1121,7 +1099,6 @@ shape = SubResource("BoxShape3D_ysgwb")
 [node name="Cube_003" type="MeshInstance3D" parent="HCZDoor" unique_id=2011089253]
 visibility_range_end = 64.0
 mesh = ExtResource("38_a51u8")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="HCZDoor/Cube_003" unique_id=194114357]
 
@@ -1153,12 +1130,10 @@ transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
 [node name="Cube" type="MeshInstance3D" parent="Lever/Mesh" unique_id=1760533897]
 mesh = SubResource("ArrayMesh_83liy")
-skeleton = NodePath("")
 
 [node name="Cylinder" type="MeshInstance3D" parent="Lever/Mesh" unique_id=509750483]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0, -0.46, -0.16999999)
 mesh = SubResource("ArrayMesh_b1tov")
-skeleton = NodePath("")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Lever" unique_id=685906881]
 libraries/ = SubResource("AnimationLibrary_0gifj")
@@ -1235,7 +1210,6 @@ shape = SubResource("ConcavePolygonShape3D_a2hfh")
 [node name="Cube_001" type="MeshInstance3D" parent="." unique_id=713813404]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.235, -1.231, 2.389)
 mesh = SubResource("ArrayMesh_orbkm")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D15" type="CollisionShape3D" parent="." unique_id=1501079577]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.235, -1.231, 2.389)

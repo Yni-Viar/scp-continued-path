@@ -6,8 +6,17 @@ class_name SurfaceZone
 @export var current_season: Settings.Season
 @export var daytime_change: bool = false
 
+@export_group("LightmapGI system")
+@export var lightmap_gi: LightmapGI
+@export_file("*.lmbake") var lightmap_texture: String = ""
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	if Settings.setting_res.lighting == SettingsResource.Lighting.LIGHTMAP && !OS.has_feature("Lite"):
+		if lightmap_gi != null:
+			if lightmap_gi.light_data != null:
+				Console.print_warning("Lightmap is shown on start! This make Web builds impossible!")
+			lightmap_gi.light_data = load(lightmap_texture)
 	if Settings.current_season == 5:
 		var material: ShaderMaterial = load("res://Shaders/SnowShader/snow.tres")
 		if get_node_or_null("NavigationRegion3D/Cube_030") != null:

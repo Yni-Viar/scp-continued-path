@@ -13,7 +13,6 @@ script = ExtResource("1_o452s")
 [node name="Scp079" type="MeshInstance3D" parent="." unique_id=66128560]
 transform = Transform3D(-3.2015917, -1.4217921e-15, -0.33604217, -1.4688868e-08, 3.2191799, 1.3994601e-07, 0.33604214, 1.407148e-07, -3.201592, 0, 0, 0)
 mesh = ExtResource("2_t7ldc")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=457884066]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014953613, 0.31270197, 0.014831543)

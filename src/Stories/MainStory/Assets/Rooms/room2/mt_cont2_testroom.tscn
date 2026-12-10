@@ -12,7 +12,6 @@
 [ext_resource type="Material" uid="uid://dwateuv2cf27" path="res://Assets/Materials/MaintenanceTunnels/Floor.tres" id="10_y0u3y"]
 [ext_resource type="Material" uid="uid://sx7vi58vu84" path="res://Assets/Materials/MaintenanceTunnels/Tunnels.tres" id="11_0qxsb"]
 [ext_resource type="Script" uid="uid://cht8u13ej0wfa" path="res://Scripts/RoomMesh.gd" id="13_tf7d4"]
-[ext_resource type="LightmapGIData" uid="uid://c1lgeo74jbswj" path="res://Assets/Rooms/room2/Lm/mt_cont2_testroom.lmbake" id="14_8bug2"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="15_lcm67"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="16_hufoq"]
 [ext_resource type="PackedScene" uid="uid://bnekaaeua7gso" path="res://Assets/OriginalModels/christmas_lights.tscn" id="17_8mlew"]
@@ -82,9 +81,11 @@ data = PackedVector3Array(3.1624, 5.3381, 6.2674, 3.3623998, 3.5814, 6.2674, 3.1
 [sub_resource type="BoxShape3D" id="BoxShape3D_ntbkr"]
 size = Vector3(5.0913086, 5.3526, 14.611755)
 
-[node name="cont2_testroom" type="StaticBody3D" unique_id=1929259011 groups=["mt_testroom"]]
+[node name="cont2_testroom" type="StaticBody3D" unique_id=1929259011 node_paths=PackedStringArray("lightmap_gi") groups=["mt_testroom"]]
 script = ExtResource("1_dsphb")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cylinder")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://c1lgeo74jbswj"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1620114038]
 navigation_mesh = SubResource("NavigationMesh_swyoh")
@@ -143,7 +144,6 @@ avoidance_enabled = false
 [node name="Cylinder" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=441378108]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.27, 0)
 mesh = SubResource("ArrayMesh_6uotv")
-skeleton = NodePath("")
 script = ExtResource("13_tf7d4")
 scp_649_floor_index = 1
 
@@ -167,7 +167,6 @@ bounces = 1
 bounce_indirect_energy = 1.5
 directional = true
 texel_scale = 0.25
-light_data = ExtResource("14_8bug2")
 
 [node name="DebugLights" type="Node3D" parent="." unique_id=332524242]
 

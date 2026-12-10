@@ -97,14 +97,16 @@ More gestures you can see in the in-game settings.
 |🟡SCP-2075|✅, > 10.6.0|❌|❓ Supports control of the player|
 |🟢SCP-2306|✅, > 8.1.0|✅, > 8.1.0|📃 Task only/repairs SCP-5270|
 |🟢SCP-2471\*|✅, > 8.0.0|✅, > 8.0.0|✅ Full|
-|🔵SCP-2845\*|❓, > 10.3.0|❓, > 10.3.0|❓ Their containment procedures are too bad written - using own fantasy. **Available only in Casual mode!**|
-|🔵SCP-2845-J\*|🎃🍁❓, > 10.6.0|🎃🍁❓, > 10.6.0|❌ It is another identity of SCP-2845, who learned about joke article, and tried to pretend that creature 🙂. **Available only in Casual mode!**|
+|🔵SCP-2845\*|🧑❓, > 10.3.0|🧑❓, > 10.3.0|❓ Their containment procedures are too bad written - using own fantasy. **Available only in Casual mode!**|
+|🔵SCP-2845-J\*|🧑❓, > 10.6.0|🧑❓, > 10.6.0|❌ It is another identity of SCP-2845, who learned about joke article, and tried to pretend that creature 🙂. **Available only in Casual mode!**|
 |🟢SCP-5270|✅, > 8.1.0|✅, > 8.1.0|❓ Implemented only one event out of three|
 
 > SCP-649 always spawns in December, in other seasons it never spawns
 
-> In Autumn, 16/32 spawn chance of SCP-2845 will spawn SCP-2845-J and 3/32 chance - regular SCP-2845. In other cases, the SCP will be despawned.
-> In other seasons, SCP-2845-J never spawns, and SCP-2845 chance will spawn with 3/32 chance.
+> 24/32 spawn chance of SCP-2845 will spawn SCP-2845-J and 3/32 chance - regular SCP-2845. In other cases, the SCP will be despawned.
+
+> Also, when entering specific `name`, SCP-2845 or SCP-2845-J will always spawn with specific skin, and will follow you.
+> In that case, when SCP-2845 is following you, you can activate the XK event by clicking Them.
 
 > SCP-023 critical state happens in 25% chance.
 

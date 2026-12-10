@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=4 uid="uid://di1hlxhpxb34t"]
+[gd_scene format=4 uid="uid://di1hlxhpxb34t"]
 
 [ext_resource type="Texture2D" uid="uid://1qd402unqyjm" path="res://Assets/OriginalModels/LowPolyDocument/doc.png" id="1_17af0"]
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_dy215"]
@@ -54,19 +54,18 @@ shadow_mesh = SubResource("ArrayMesh_2uhs1")
 [sub_resource type="BoxShape3D" id="BoxShape3D_hugkd"]
 size = Vector3(0.363037, 0.0301514, 0.533447)
 
-[node name="doc" type="RigidBody3D" groups=["ImportantItem", "Item"]]
+[node name="doc" type="RigidBody3D" unique_id=1898554830 groups=["ImportantItem", "Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_dy215")
 item_id = 8
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1062145040]
 transform = Transform3D(0.349784, 0, 0, 0, 0.349784, 0, 0, 0, 0.349784, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_qr6x8")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1965953947]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00354004, 6.10352e-05, 0.00231934)
 shape = SubResource("BoxShape3D_hugkd")

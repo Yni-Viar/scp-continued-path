@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=4 uid="uid://c8trus7ofr2xs"]
+[gd_scene format=4 uid="uid://c8trus7ofr2xs"]
 
 [ext_resource type="Script" uid="uid://c7x8jm7kgh7ie" path="res://PlayerScript/PlayerClassScript/Outfits/GenericOutfits.gd" id="2_nthbr"]
 [ext_resource type="Material" uid="uid://osaixqx57tie" path="res://Assets/Materials/Classes/Regular/Scp650.tres" id="3_ixvm1"]
@@ -1460,12 +1460,12 @@ _data = {
 &"Pose 9": SubResource("Animation_l75y8")
 }
 
-[node name="Puppet" type="Node3D"]
+[node name="Puppet" type="Node3D" unique_id=544728741]
 
-[node name="Armature" type="Node3D" parent="."]
+[node name="Armature" type="Node3D" parent="." unique_id=911013323]
 transform = Transform3D(-0.875, 0, -1.3212133e-07, 0, 0.875, 0, 1.3212133e-07, 0, -0.875, -0.0754576, 0.235804, 0)
 
-[node name="Skeleton3D" type="Skeleton3D" parent="Armature"]
+[node name="Skeleton3D" type="Skeleton3D" parent="Armature" unique_id=815480028]
 bones/0/name = "mixamorig_Hips"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 1.67638e-08, 2.04891e-08, 1.67638e-08, -1, 1.12341e-07, 2.04891e-08, -1.12341e-07, -1, -0.0902007, 1.30495, -0.0599013)
@@ -1473,6 +1473,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(-0.0902007, 1.30495, -0.0599013)
 bones/0/rotation = Quaternion(1, 8.3819e-09, 1.02446e-08, -5.61704e-08)
 bones/0/scale = Vector3(1, 1, 1)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "mixamorig_Spine"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 4.54932e-08, 1.9086e-08, 4.71734e-08, -0.99499, -0.0999796, 1.44416e-08, 0.0999771, -0.995015, 1.58325e-08, -0.12885, 4.18421e-08)
@@ -1480,6 +1481,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(1.58325e-08, -0.12885, 4.18421e-08)
 bones/1/rotation = Quaternion(0.998747, 2.31957e-08, 8.39231e-09, 0.0500513)
 bones/1/scale = Vector3(1, 1, 1.00002)
+bones/1/skin_scale = Vector3(1, 1, 1)
 bones/2/name = "mixamorig_Spine1"
 bones/2/parent = 1
 bones/2/rest = Transform3D(1, 4.70224e-09, -8.03187e-09, -5.07665e-09, 0.998882, -0.0472707, 7.80062e-09, 0.0472707, 0.998882, 2.17115e-08, 0.144004, 2.28738e-09)
@@ -1487,6 +1489,7 @@ bones/2/enabled = true
 bones/2/position = Vector3(2.17115e-08, 0.144004, 2.28738e-09)
 bones/2/rotation = Quaternion(0.023642, -3.95923e-09, -2.44541e-09, 0.99972)
 bones/2/scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
 bones/3/name = "mixamorig_Spine2"
 bones/3/parent = 2
 bones/3/rest = Transform3D(1, -2.65427e-08, -1.67638e-08, 2.65427e-08, 1, 7.4273e-08, 1.67638e-08, -7.4273e-08, 1, -6.2515e-08, 0.167701, -3.60888e-08)
@@ -1494,6 +1497,7 @@ bones/3/enabled = true
 bones/3/position = Vector3(-6.2515e-08, 0.167701, -3.60888e-08)
 bones/3/rotation = Quaternion(-3.71365e-08, -8.3819e-09, 1.32713e-08, 1)
 bones/3/scale = Vector3(1, 1, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
 bones/4/name = "mixamorig_Neck"
 bones/4/parent = 3
 bones/4/rest = Transform3D(1, -2.2034e-08, 1.35832e-08, 2.26695e-08, 0.998813, -0.0487063, -1.24939e-08, 0.0487063, 0.998813, 1.88593e-08, 0.181455, 5.1744e-08)
@@ -1501,6 +1505,7 @@ bones/4/enabled = true
 bones/4/position = Vector3(1.88593e-08, 0.181455, 5.1744e-08)
 bones/4/rotation = Quaternion(0.0243604, 6.52119e-09, 1.11792e-08, 0.999703)
 bones/4/scale = Vector3(1, 1, 1)
+bones/4/skin_scale = Vector3(1, 1, 1)
 bones/5/name = "mixamorig_Head"
 bones/5/parent = 4
 bones/5/rest = Transform3D(1, 3.02691e-08, 2.03307e-09, -2.74729e-08, 0.931974, -0.362526, -1.28681e-08, 0.362526, 0.931974, -6.66134e-16, 0.0922115, -8.33931e-08)
@@ -1508,6 +1513,7 @@ bones/5/enabled = true
 bones/5/position = Vector3(-6.66134e-16, 0.0922115, -8.33931e-08)
 bones/5/rotation = Quaternion(0.184426, 3.79031e-09, -1.46874e-08, 0.982846)
 bones/5/scale = Vector3(1, 1, 1)
+bones/5/skin_scale = Vector3(1, 1, 1)
 bones/6/name = "mixamorig_LeftShoulder"
 bones/6/parent = 3
 bones/6/rest = Transform3D(0.0737546, 0.943412, -0.323317, -0.0306649, -0.321901, -0.946277, -0.996805, 0.0797068, 0.00518799, 0.071418, 0.161271, -0.00106781)
@@ -1515,6 +1521,7 @@ bones/6/enabled = true
 bones/6/position = Vector3(0.071418, 0.161271, -0.00106781)
 bones/6/rotation = Quaternion(0.58959, 0.387026, -0.559762, 0.435041)
 bones/6/scale = Vector3(1, 1, 1)
+bones/6/skin_scale = Vector3(1, 1, 1)
 bones/7/name = "mixamorig_LeftArm"
 bones/7/parent = 6
 bones/7/rest = Transform3D(0.970269, 0.241365, 0.0178983, -0.113987, 0.52095, -0.845942, -0.213505, 0.818751, 0.532974, 5.08851e-08, 0.183833, 3.13154e-07)
@@ -1522,6 +1529,7 @@ bones/7/enabled = true
 bones/7/position = Vector3(5.08851e-08, 0.183833, 3.13154e-07)
 bones/7/rotation = Quaternion(0.478629, 0.0665325, -0.10217, 0.869511)
 bones/7/scale = Vector3(1, 1, 1)
+bones/7/skin_scale = Vector3(1, 1, 1)
 bones/8/name = "mixamorig_LeftForeArm"
 bones/8/parent = 7
 bones/8/rest = Transform3D(0.940779, -0.333314, 0.061946, 0.338444, 0.934026, -0.114239, -0.0197818, 0.128439, 0.99152, -1.05491e-07, 0.472284, -7.69956e-09)
@@ -1529,6 +1537,7 @@ bones/8/enabled = true
 bones/8/position = Vector3(-1.05491e-07, 0.472284, -7.69956e-09)
 bones/8/rotation = Quaternion(0.0617094, 0.0207822, 0.170818, 0.983149)
 bones/8/scale = Vector3(1, 1, 1)
+bones/8/skin_scale = Vector3(1, 1, 1)
 bones/9/name = "mixamorig_RightShoulder"
 bones/9/parent = 3
 bones/9/rest = Transform3D(0.0663971, -0.940674, 0.332751, 0.0538692, -0.329621, -0.942575, 0.996338, 0.0805093, 0.0287875, -0.0714677, 0.162856, -0.0013875)
@@ -1536,6 +1545,7 @@ bones/9/enabled = true
 bones/9/position = Vector3(-0.0714677, 0.162856, -0.0013875)
 bones/9/rotation = Quaternion(0.584643, -0.379208, 0.568334, 0.437482)
 bones/9/scale = Vector3(1, 1, 1)
+bones/9/skin_scale = Vector3(1, 1, 1)
 bones/10/name = "mixamorig_RightArm"
 bones/10/parent = 9
 bones/10/rest = Transform3D(0.965528, -0.258803, -0.0278808, 0.117225, 0.527951, -0.841146, 0.232411, 0.808882, 0.540089, -8.36003e-08, 0.184315, 6.70984e-08)
@@ -1543,6 +1553,7 @@ bones/10/enabled = true
 bones/10/position = Vector3(-8.36003e-08, 0.184315, 6.70984e-08)
 bones/10/rotation = Quaternion(0.473679, -0.0747229, 0.107948, 0.870857)
 bones/10/scale = Vector3(1, 1, 1)
+bones/10/skin_scale = Vector3(1, 1, 1)
 bones/11/name = "mixamorig_RightForeArm"
 bones/11/parent = 10
 bones/11/rest = Transform3D(0.942759, 0.327778, -0.0613846, -0.33291, 0.935802, -0.115957, 0.0194356, 0.129755, 0.991356, -6.0563e-08, 0.472092, 8.86869e-08)
@@ -1550,6 +1561,7 @@ bones/11/enabled = true
 bones/11/position = Vector3(-6.0563e-08, 0.472092, 8.86869e-08)
 bones/11/rotation = Quaternion(0.0624519, -0.0205418, -0.167925, 0.983605)
 bones/11/scale = Vector3(1, 1, 1)
+bones/11/skin_scale = Vector3(1, 1, 1)
 bones/12/name = "mixamorig_LeftUpLeg"
 bones/12/parent = 0
 bones/12/rest = Transform3D(-0.999649, 0.0267103, 2.74892e-05, 0.0266614, 0.99787, -0.0595531, -0.00161806, -0.0595289, -0.998262, 0.110174, 0.0697319, 1.39422e-06)
@@ -1557,6 +1569,7 @@ bones/12/enabled = true
 bones/12/position = Vector3(0.110174, 0.0697319, 1.39422e-06)
 bones/12/rotation = Quaternion(0.01335, 0.999467, -0.0297858, 0.000411604)
 bones/12/scale = Vector3(1.00001, 1, 1.00004)
+bones/12/skin_scale = Vector3(1, 1, 1)
 bones/13/name = "mixamorig_LeftLeg"
 bones/13/parent = 12
 bones/13/rest = Transform3D(0.999181, 0.0402634, 0.00412036, -0.0404736, 0.993902, 0.102575, 3.47828e-05, -0.102658, 0.994717, -4.82879e-08, 0.695889, 2.52192e-08)
@@ -1564,6 +1577,7 @@ bones/13/enabled = true
 bones/13/position = Vector3(-4.82879e-08, 0.695889, 2.52192e-08)
 bones/13/rotation = Quaternion(-0.0513866, 0.00102295, -0.0202151, 0.998474)
 bones/13/scale = Vector3(1, 1, 1)
+bones/13/skin_scale = Vector3(1, 1, 1)
 bones/14/name = "mixamorig_LeftFoot"
 bones/14/parent = 13
 bones/14/rest = Transform3D(0.984083, -0.15024, -0.0949158, 0.0278691, 0.657967, -0.752532, 0.175511, 0.737908, 0.651681, -1.13683e-08, 0.631736, -5.53343e-09)
@@ -1571,6 +1585,7 @@ bones/14/enabled = true
 bones/14/position = Vector3(-1.13683e-08, 0.631736, -5.53343e-09)
 bones/14/rotation = Quaternion(0.41062, -0.0745034, 0.0490694, 0.907432)
 bones/14/scale = Vector3(1, 1, 1)
+bones/14/skin_scale = Vector3(1, 1, 1)
 bones/15/name = "mixamorig_LeftToeBase"
 bones/15/parent = 14
 bones/15/rest = Transform3D(0.987197, 0.0734503, -0.141585, -0.150724, 0.720015, -0.677393, 0.0521884, 0.690061, 0.721867, 1.54151e-08, 0.165208, -1.6309e-08)
@@ -1578,6 +1593,7 @@ bones/15/enabled = true
 bones/15/position = Vector3(1.54151e-08, 0.165208, -1.6309e-08)
 bones/15/rotation = Quaternion(0.369227, -0.0523209, -0.0605294, 0.925889)
 bones/15/scale = Vector3(1, 1, 1)
+bones/15/skin_scale = Vector3(1, 1, 1)
 bones/16/name = "mixamorig_RightUpLeg"
 bones/16/parent = 0
 bones/16/rest = Transform3D(-0.999643, -0.0267063, -4.83713e-06, -0.0266535, 0.997663, -0.0627987, 0.00168197, -0.0627763, -0.998018, -0.110174, 0.0697319, -0.000458722)
@@ -1585,6 +1601,7 @@ bones/16/enabled = true
 bones/16/position = Vector3(-0.110174, 0.0697319, -0.000458722)
 bones/16/rotation = Quaternion(-0.0133478, 0.999417, -0.0314123, -0.000421949)
 bones/16/scale = Vector3(0.999999, 0.999993, 0.999992)
+bones/16/skin_scale = Vector3(1, 1, 1)
 bones/17/name = "mixamorig_RightLeg"
 bones/17/parent = 16
 bones/17/rest = Transform3D(0.999181, -0.0402332, -0.00447165, 0.040481, 0.993061, 0.110412, -1.60397e-06, -0.110502, 0.993876, -1.22123e-07, 0.696028, -1.82879e-08)
@@ -1592,6 +1609,7 @@ bones/17/enabled = true
 bones/17/position = Vector3(-1.22123e-07, 0.696028, -1.82879e-08)
 bones/17/rotation = Quaternion(-0.0553247, -0.00111946, 0.0202137, 0.998263)
 bones/17/scale = Vector3(1, 1, 1)
+bones/17/skin_scale = Vector3(1, 1, 1)
 bones/18/name = "mixamorig_RightFoot"
 bones/18/parent = 17
 bones/18/rest = Transform3D(0.984657, 0.14855, 0.0915572, -0.0265365, 0.646056, -0.762829, -0.172469, 0.748695, 0.640086, 1.03613e-08, 0.63187, -3.97279e-08)
@@ -1599,6 +1617,7 @@ bones/18/enabled = true
 bones/18/position = Vector3(1.03613e-08, 0.63187, -3.97279e-08)
 bones/18/rotation = Quaternion(0.417886, 0.0729946, -0.0484057, 0.904267)
 bones/18/scale = Vector3(1, 1, 1)
+bones/18/skin_scale = Vector3(1, 1, 1)
 bones/19/name = "mixamorig_RightToeBase"
 bones/19/parent = 18
 bones/19/rest = Transform3D(0.987649, -0.0714668, 0.139434, 0.14722, 0.727859, -0.669737, -0.0536245, 0.681992, 0.729391, -6.32291e-08, 0.167173, 9.73602e-08)
@@ -1606,15 +1625,15 @@ bones/19/enabled = true
 bones/19/position = Vector3(-6.32291e-08, 0.167173, 9.73602e-08)
 bones/19/rotation = Quaternion(0.364143, 0.0520081, 0.0589122, 0.928022)
 bones/19/scale = Vector3(1, 1, 1)
+bones/19/skin_scale = Vector3(1, 1, 1)
 
-[node name="650" type="MeshInstance3D" parent="Armature/Skeleton3D"]
+[node name="650" type="MeshInstance3D" parent="Armature/Skeleton3D" unique_id=2044571362]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_6b0v7")
 skin = SubResource("Skin_y06pg")
+skeleton = NodePath("..")
 script = ExtResource("2_nthbr")
 christmas_material = Array[Material]([ExtResource("3_tvgi8")])
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_wsgxr")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1753187895]
+libraries/ = SubResource("AnimationLibrary_wsgxr")

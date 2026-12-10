@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://cfs0kmujbldpu"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cfs0kmujbldpu"]
 
 [ext_resource type="Shader" uid="uid://crydejvxtf5rf" path="res://Shaders/Scp023EyeShader/simpleglowshader.gdshader" id="1_wl47i"]
 

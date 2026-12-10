@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=4 uid="uid://cxavw2cnspqkh"]
+[gd_scene format=4 uid="uid://cxavw2cnspqkh"]
 
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_1v408"]
 [ext_resource type="Texture2D" uid="uid://cflrr8yuq2qhl" path="res://Assets/OriginalModels/Scp005/Scp005_Scp005_base.png" id="2_w7x4y"]
@@ -62,18 +62,17 @@ shadow_mesh = SubResource("ArrayMesh_uakm1")
 [sub_resource type="BoxShape3D" id="BoxShape3D_h2rj6"]
 size = Vector3(0.048828125, 0.026611328, 0.15917969)
 
-[node name="Scp005" type="RigidBody3D" groups=["ImportantItem", "Item"]]
+[node name="Scp005" type="RigidBody3D" unique_id=1449210790 groups=["ImportantItem", "Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_1v408")
 item_id = 15
 
-[node name="Cylinder" type="MeshInstance3D" parent="."]
+[node name="Cylinder" type="MeshInstance3D" parent="." unique_id=1916765982]
 transform = Transform3D(0.031, 0, 0, 0, -1.3550531e-09, -0.031, 0, 0.031, -1.3550531e-09, 0, 0, 0.005641997)
 mesh = SubResource("ArrayMesh_rv6av")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2007616907]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0040283203, -0.04248047)
 shape = SubResource("BoxShape3D_h2rj6")

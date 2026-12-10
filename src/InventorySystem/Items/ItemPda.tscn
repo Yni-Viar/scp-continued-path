@@ -67,13 +67,11 @@ collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_0cbie")
-item_id = 0
 
 [node name="PDA" type="MeshInstance3D" parent="." unique_id=302828185]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.117031, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_8o0j3")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1088504235]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00942993, 0.00646973, 0.000732422)

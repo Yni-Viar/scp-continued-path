@@ -83,7 +83,8 @@ func _on_credits_pressed() -> void:
 func play():
 	Settings.loader("res://Scenes/Game.tscn", {
 		"map_seed": hash($HBoxContainer/Seed.text) if !$HBoxContainer/Seed.text.is_empty() else -1,
-		"map_seed_name": $HBoxContainer/Seed.text if !$HBoxContainer/Seed.text.is_empty() else "random"
+		"map_seed_name": $HBoxContainer/Seed.text if !$HBoxContainer/Seed.text.is_empty() else "random",
+		"player_name": $HBoxContainer/Code.text.to_lower()
 	})
 
 

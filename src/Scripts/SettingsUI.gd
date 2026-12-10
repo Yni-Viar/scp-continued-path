@@ -26,6 +26,7 @@ func _ready() -> void:
 		$Tonemapper.set_item_disabled(2, true)
 		$Tonemapper.set_item_disabled(3, true)
 		$Tonemapper.set_item_disabled(4, true)
+		$Lighting.set_item_disabled(1, true)
 		$Renderer.set_item_disabled(1, true)
 		$Renderer.set_item_disabled(2, true)
 		$Renderer.hide()

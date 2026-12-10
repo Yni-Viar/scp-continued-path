@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=4 uid="uid://baytx1gft7sbp"]
+[gd_scene format=4 uid="uid://baytx1gft7sbp"]
 
 [ext_resource type="Texture2D" uid="uid://r565qw72aar6" path="res://Assets/Materials/TextureLibraries/SLMaterials_CCBYSA4/box_sl.png" id="1_kb6a5"]
 
@@ -27,13 +27,12 @@ blend_shape_mode = 0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_tmf2e"]
 
-[node name="box" type="StaticBody3D"]
+[node name="box" type="StaticBody3D" unique_id=100277161]
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1704062214]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_g6or1")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=976777994]
 shape = SubResource("BoxShape3D_tmf2e")

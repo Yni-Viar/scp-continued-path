@@ -1,0 +1,31 @@
+[remap]
+
+importer="2d_array_texture"
+type="CompressedTexture2DArray"
+uid="uid://bcwtvbtd5w66j"
+path.bptc="res://.godot/imported/mt_room1.exr-b03a8092c448f2337e69f9fe9d398c9d.bptc.ctexarray"
+path.astc="res://.godot/imported/mt_room1.exr-b03a8092c448f2337e69f9fe9d398c9d.astc.ctexarray"
+metadata={
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
+}
+
+[deps]
+
+source_file="res://Assets/Rooms/room1/Optional/Lm/mt_room1.exr"
+dest_files=["res://.godot/imported/mt_room1.exr-b03a8092c448f2337e69f9fe9d398c9d.bptc.ctexarray", "res://.godot/imported/mt_room1.exr-b03a8092c448f2337e69f9fe9d398c9d.astc.ctexarray"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/high_quality_mode=0
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/channel_pack=1
+mipmaps/generate=false
+mipmaps/limit=-1
+slices/horizontal=1
+slices/vertical=4

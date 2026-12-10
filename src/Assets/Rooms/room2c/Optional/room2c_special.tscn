@@ -8,7 +8,6 @@
 [ext_resource type="Script" uid="uid://cht8u13ej0wfa" path="res://Scripts/RoomMesh.gd" id="5_ceb16"]
 [ext_resource type="Material" uid="uid://emi0dvvkx1lb" path="res://Assets/Materials/ResearchZone/Redux/Ventilation_Wall.tres" id="5_knu6h"]
 [ext_resource type="PackedScene" uid="uid://p7fq70bvncja" path="res://Assets/ExternalModels/hanging_light_rz.tscn" id="5_tsku5"]
-[ext_resource type="LightmapGIData" uid="uid://di8iii0836774" path="res://Assets/Rooms/room2c/Optional/Lm/room2c_special.lmbake" id="6_knu6h"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="8_5augc"]
 [ext_resource type="PackedScene" uid="uid://c88xvl7f3pq8b" path="res://Assets/OriginalModels/FireExtinguisher.tscn" id="8_bm7kj"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="9_tsku5"]
@@ -200,9 +199,11 @@ blend_shape_mode = 0
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_knu6h"]
 data = PackedVector3Array(-4.0037, 5.1302, 10.2356, -4.0037, -2.1302, 7.4113, -4.0037, -2.1302, 10.2356, -4.0037, 5.1302, 10.2356, -4.0037, 5.1302, 7.4113, -4.0037, -2.1302, 7.4113, 3.99, -2.1302, 10.2215, 3.99, 5.1302, 7.3974, 3.99, 5.1302, 10.2215, 3.99, -2.1302, 10.2215, 3.99, -2.1302, 7.3974, 3.99, 5.1302, 7.3974, 7.3933, 5.1305, -5.7512, 7.3931, -2.1251, -3.9958, 7.3928, -2.1251, -5.7512, 7.3933, 5.1305, -5.7512, 7.3938, 5.1305, -3.9958, 7.3931, -2.1251, -3.9958, 7.3972, -2.1302, 4.0136, 5.6936, 5.1302, 5.7056, 5.6936, -2.1302, 5.7056, 7.3972, -2.1302, 4.0136, 7.3972, 5.1302, 4.0136, 5.6936, 5.1302, 5.7056, 5.6936, -2.1302, 5.7056, 5.6936, 5.1302, 5.7056, 3.99, 5.1302, 7.3974, 5.6936, -2.1302, 5.7056, 3.99, 5.1302, 7.3974, 3.99, -2.1302, 7.3974, 10.2404, 5.1302, 4.0136, 7.3972, -2.1302, 4.0136, 10.2404, -2.1302, 4.0136, 10.2404, 5.1302, 4.0136, 7.3972, 5.1302, 4.0136, 7.3972, -2.1302, 4.0136, 10.2363, -2.1251, -3.9958, 7.3938, 5.1305, -3.9958, 10.2371, 5.1305, -3.9958, 10.2363, -2.1251, -3.9958, 7.3931, -2.1251, -3.9958, 7.3938, 5.1305, -3.9958, -5.5641, -2.1302, 7.4115, -4.0037, 5.1302, 7.4113, -5.5641, 5.1302, 7.4115, -5.5641, -2.1302, 7.4115, -4.0037, -2.1302, 7.4113, -4.0037, 5.1302, 7.4113, 5.6936, 5.1302, 5.7056, -4.0038, 5.1302, 7.4113, 3.9901, 5.1302, 7.3974, 3.9901, 5.1302, 10.2215, 3.9901, 5.1302, 7.3974, -4.0038, 5.1302, 7.4113, 3.9901, 5.1302, 10.2215, -4.0038, 5.1302, 7.4113, -4.0038, 5.1302, 10.2356, 5.6936, 5.1302, 5.7056, -4.005, 5.1304, -3.9921, -4.0038, 5.1302, 7.4113, -5.5642, 5.1303, 7.4115, -4.0038, 5.1302, 7.4113, -4.005, 5.1304, -3.9921, -5.5642, 5.1303, 7.4115, -4.005, 5.1304, -3.9921, -5.5654, 5.1304, -3.9919, -5.5657, 5.1304, -5.7476, -5.5654, 5.1304, -3.9919, -4.005, 5.1304, -3.9921, 7.3971, 5.1302, 4.0136, -4.005, 5.1304, -3.9921, 5.6936, 5.1302, 5.7056, -5.5657, 5.1304, -5.7476, -4.005, 5.1304, -3.9921, -4.0054, 5.1304, -5.7478, -4.0054, 5.1304, -5.7478, -4.005, 5.1304, -3.9921, 7.3937, 5.1305, -3.9958, 7.3971, 5.1302, 4.0136, 7.3937, 5.1305, -3.9958, -4.005, 5.1304, -3.9921, -4.0054, 5.1304, -5.7478, 7.3937, 5.1305, -3.9958, 7.3935, 5.1305, -5.7512, 10.2371, 5.1305, -3.9958, 7.3937, 5.1305, -3.9958, 7.3971, 5.1302, 4.0136, 10.2371, 5.1305, -3.9958, 7.3971, 5.1302, 4.0136, 10.2404, 5.1302, 4.0136, 7.3927, -2.1251, -5.7512, -4.0052, -2.1277, -3.9921, -4.0057, -2.1277, -5.7478, 7.3927, -2.1251, -5.7512, 7.3932, -2.1251, -3.9958, -4.0052, -2.1277, -3.9921, -5.5657, -2.1276, -3.9919, -4.0038, -2.1302, 7.4113, -5.5641, -2.1302, 7.4115, -5.5657, -2.1276, -3.9919, -4.0052, -2.1277, -3.9921, -4.0038, -2.1302, 7.4113, -4.0038, -2.1302, 7.4113, -4.0052, -2.1277, -3.9921, 5.6935, -2.1302, 5.7056, 10.2404, -2.1302, 4.0136, 7.3932, -2.1251, -3.9958, 10.2363, -2.1251, -3.9958, 10.2404, -2.1302, 4.0136, 7.397, -2.1302, 4.0136, 7.3932, -2.1251, -3.9958, -4.0057, -2.1277, -5.7478, -5.5657, -2.1276, -3.9919, -5.566, -2.1276, -5.7476, -4.0057, -2.1277, -5.7478, -4.0052, -2.1277, -3.9921, -5.5657, -2.1276, -3.9919, -4.0052, -2.1277, -3.9921, 7.397, -2.1302, 4.0136, 5.6935, -2.1302, 5.7056, -4.0052, -2.1277, -3.9921, 7.3932, -2.1251, -3.9958, 7.397, -2.1302, 4.0136, -4.0038, -2.1302, 10.2356, 3.99, -2.1302, 7.3974, 3.99, -2.1302, 10.2215, -4.0038, -2.1302, 10.2356, -4.0038, -2.1302, 7.4113, 3.99, -2.1302, 7.3974, -4.0038, -2.1302, 7.4113, 5.6935, -2.1302, 5.7056, 3.99, -2.1302, 7.3974)
 
-[node name="room2c" type="StaticBody3D" unique_id=2074584387]
+[node name="room2c" type="StaticBody3D" unique_id=2074584387 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_tsku5")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cube")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://di8iii0836774"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=52035009]
 navigation_mesh = SubResource("NavigationMesh_o7u4x")
@@ -210,7 +211,6 @@ navigation_mesh = SubResource("NavigationMesh_o7u4x")
 [node name="Cube" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=598076313]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.860662, 0)
 mesh = SubResource("ArrayMesh_74ork")
-skeleton = NodePath("")
 script = ExtResource("5_ceb16")
 scp_649_floor_index = 2
 
@@ -218,7 +218,6 @@ scp_649_floor_index = 2
 transform = Transform3D(-1.19209e-07, 0, 1, 0, 1, 0, -1, 0, -1.19209e-07, 4.8166237, -1.24115, -5.91178)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_5k2e4")
-skeleton = NodePath("")
 
 [node name="Props" type="Node3D" parent="NavigationRegion3D" unique_id=1949769673]
 
@@ -255,11 +254,10 @@ interior = true
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=1763462452 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 2.0
+directional = true
+specular_intensity = 1.0
 interior = true
 texel_scale = 0.5
-light_data = ExtResource("6_knu6h")
 
 [node name="Seasonal" type="Node3D" parent="." unique_id=2016775253]
 

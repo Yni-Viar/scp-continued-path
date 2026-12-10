@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://cwpppcdavkgcq"]
+[gd_scene format=3 uid="uid://cwpppcdavkgcq"]
 
 [ext_resource type="Script" uid="uid://b5g4s0cp611vc" path="res://addons/dialogue_nodes/editor/variableItem.gd" id="1_o70cd"]
 [ext_resource type="Texture2D" uid="uid://dmqyuf4427yvx" path="res://addons/dialogue_nodes/icons/String.svg" id="2_7c0mf"]
@@ -7,46 +7,42 @@
 [ext_resource type="Texture2D" uid="uid://dlx1ii3oc506a" path="res://addons/dialogue_nodes/icons/float.svg" id="4_xgufq"]
 [ext_resource type="Texture2D" uid="uid://bvx0t8yu4vne8" path="res://addons/dialogue_nodes/icons/bool.svg" id="5_fyv4x"]
 
-[node name="Variable0" type="HBoxContainer"]
+[node name="Variable0" type="HBoxContainer" unique_id=81229344]
 offset_right = 320.0
 offset_bottom = 40.0
 script = ExtResource("1_o70cd")
 
-[node name="Name" type="LineEdit" parent="."]
+[node name="Name" type="LineEdit" parent="." unique_id=1491395950]
 layout_mode = 2
 size_flags_horizontal = 3
 placeholder_text = "Variable Name"
 
-[node name="Type" type="OptionButton" parent="."]
+[node name="Type" type="OptionButton" parent="." unique_id=1369675285]
 layout_mode = 2
-item_count = 4
 selected = 0
-popup/item_0/text = ""
+item_count = 4
 popup/item_0/icon = ExtResource("2_7c0mf")
 popup/item_0/id = 4
-popup/item_1/text = ""
 popup/item_1/icon = ExtResource("3_o0u21")
 popup/item_1/id = 2
-popup/item_2/text = ""
 popup/item_2/icon = ExtResource("4_xgufq")
 popup/item_2/id = 3
-popup/item_3/text = ""
 popup/item_3/icon = ExtResource("5_fyv4x")
 popup/item_3/id = 1
 
-[node name="StringValue" type="LineEdit" parent="."]
+[node name="StringValue" type="LineEdit" parent="." unique_id=1760520463]
 layout_mode = 2
 size_flags_horizontal = 3
 placeholder_text = "Value"
 
-[node name="IntValue" type="SpinBox" parent="."]
+[node name="IntValue" type="SpinBox" parent="." unique_id=2109628097]
 visible = false
 layout_mode = 2
 size_flags_horizontal = 3
 allow_greater = true
 allow_lesser = true
 
-[node name="FloatValue" type="SpinBox" parent="."]
+[node name="FloatValue" type="SpinBox" parent="." unique_id=1431851896]
 visible = false
 layout_mode = 2
 size_flags_horizontal = 3
@@ -54,11 +50,11 @@ step = 0.01
 allow_greater = true
 allow_lesser = true
 
-[node name="BoolValue" type="CheckBox" parent="."]
+[node name="BoolValue" type="CheckBox" parent="." unique_id=358458939]
 visible = false
 layout_mode = 2
 
-[node name="DeleteButton" type="Button" parent="."]
+[node name="DeleteButton" type="Button" parent="." unique_id=1468860228]
 layout_mode = 2
 icon = ExtResource("2_uy2mf")
 

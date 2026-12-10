@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="MapGenRoom" load_steps=5 format=3 uid="uid://da43aoalrw56x"]
+[gd_resource type="Resource" script_class="MapGenRoom" format=3 uid="uid://da43aoalrw56x"]
 
 [ext_resource type="Texture2D" uid="uid://bdohqm7yw00if" path="res://Assets/HUD/room2_90.png" id="1_a4n4q"]
 [ext_resource type="Script" uid="uid://b15b7mhits7ot" path="res://MapGen/MapGenRoom.gd" id="1_c5ju4"]
@@ -14,5 +14,3 @@ icon_90_degrees = ExtResource("2_vv4w2")
 icon_180_degrees = ExtResource("1_a4n4q")
 icon_270_degrees = ExtResource("2_vv4w2")
 spawn_chance = 100.0
-door_type = -1
-guaranteed_spawn = false

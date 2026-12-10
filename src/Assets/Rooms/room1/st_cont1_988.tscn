@@ -8,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://dlmncinh6f2q7" path="res://Assets/Materials/TextureLibraries/EchoesMaterials_CCBYSA3/HCZ_Wall_Trimming_Normal.png" id="6_c8ajm"]
 [ext_resource type="PackedScene" uid="uid://cogri7pfu6a1e" path="res://Assets/ExternalModels/box.tscn" id="7_uq83l"]
 [ext_resource type="PackedScene" uid="uid://c4b3u0mx3bmb" path="res://Assets/ExternalModels/industrial_wall_lamp_maintenance.tscn" id="8_pxx7a"]
-[ext_resource type="LightmapGIData" uid="uid://c76wslsq27gly" path="res://Assets/Rooms/room1/Lm/st_room1.lmbake" id="9_n6nvh"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="10_02i5q"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="11_pog6g"]
 [ext_resource type="PackedScene" uid="uid://bnekaaeua7gso" path="res://Assets/OriginalModels/christmas_lights.tscn" id="12_dxgw3"]
@@ -207,9 +206,11 @@ text = "988"
 font = ExtResource("15_ntmn3")
 depth = 0.01
 
-[node name="st_room1" type="StaticBody3D" unique_id=1258622294]
+[node name="st_room1" type="StaticBody3D" unique_id=1258622294 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_17460")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/HC_room1_Yni_Edit/Plane")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://c76wslsq27gly"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=24417254]
 navigation_mesh = SubResource("NavigationMesh_6571d")
@@ -220,39 +221,32 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.2407686, 0)
 [node name="Cube_004" type="MeshInstance3D" parent="NavigationRegion3D/HC_room1_Yni_Edit" unique_id=1694579345]
 transform = Transform3D(4.8826934e-07, 0, 1.3652999, 0, 1.3653, 0, -1.3652999, 0, 4.8826934e-07, 0, 0, 0)
 mesh = SubResource("ArrayMesh_3ehpl")
-skeleton = NodePath("")
 
 [node name="Plane" type="MeshInstance3D" parent="NavigationRegion3D/HC_room1_Yni_Edit" unique_id=315747732]
 transform = Transform3D(3.5762787e-07, 0, 0.99999994, 0, 1, 0, -0.99999994, 0, 3.5762787e-07, 0, 0, 0)
 mesh = SubResource("ArrayMesh_6yybo")
-skeleton = NodePath("")
 script = ExtResource("4_v5e4a")
 scp_649_floor_index = 0
 
 [node name="Cube_002" type="MeshInstance3D" parent="NavigationRegion3D/HC_room1_Yni_Edit" unique_id=2127903991]
 transform = Transform3D(4.8826934e-07, 0, 1.3652999, 0, 1.3653, 0, -1.3652999, 0, 4.8826934e-07, 0, 0, -3.4132502)
 mesh = SubResource("ArrayMesh_5qnc2")
-skeleton = NodePath("")
 
 [node name="Cube_013" type="MeshInstance3D" parent="NavigationRegion3D/HC_room1_Yni_Edit" unique_id=1435705718]
 transform = Transform3D(4.8826934e-07, 0, 1.3652999, 0, 1.3653, 0, -1.3652999, 0, 4.8826934e-07, 0, 0, 0)
 mesh = SubResource("ArrayMesh_kyurq")
-skeleton = NodePath("")
 
 [node name="Cube_009" type="MeshInstance3D" parent="NavigationRegion3D/HC_room1_Yni_Edit" unique_id=881979901]
 transform = Transform3D(4.8826934e-07, 0, 1.3652999, 0, 1.3653, 0, -1.3652999, 0, 4.8826934e-07, 0, 0, 3.4132502)
 mesh = SubResource("ArrayMesh_vjv35")
-skeleton = NodePath("")
 
 [node name="Cube_001" type="MeshInstance3D" parent="NavigationRegion3D/HC_room1_Yni_Edit" unique_id=1580154201]
 transform = Transform3D(4.8826934e-07, 0, 1.3652999, 0, 1.3653, 0, -1.3652999, 0, 4.8826934e-07, 0, 0, -8.7280655)
 mesh = SubResource("ArrayMesh_yl54x")
-skeleton = NodePath("")
 
 [node name="Cube" type="MeshInstance3D" parent="NavigationRegion3D/HC_room1_Yni_Edit" unique_id=1653960740]
 transform = Transform3D(4.8826934e-07, 0, 1.3652999, 0, 1.3653, 0, -1.3652999, 0, 4.8826934e-07, 0, 0, 0)
 mesh = SubResource("ArrayMesh_ba14s")
-skeleton = NodePath("")
 
 [node name="Props" type="Node3D" parent="NavigationRegion3D" unique_id=2091840571]
 
@@ -261,7 +255,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05124861, -0.24076867, -7.
 
 [node name="Cube" type="MeshInstance3D" parent="NavigationRegion3D/Props/Scp988" unique_id=730896219]
 mesh = SubResource("ArrayMesh_mi02c")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/Props/Scp988" unique_id=1123761976]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0014798343, 0.0052490234, 0.0022306442)
@@ -299,10 +292,9 @@ visible = false
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=2081498202 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 1.5
-texel_scale = 0.25
-light_data = ExtResource("9_n6nvh")
+directional = true
+specular_intensity = 1.0
+texel_scale = 0.5
 
 [node name="ReflectionProbe" type="ReflectionProbe" parent="." unique_id=1671078407 groups=["ReflectionProbe"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015715808, 1.8926053, 0.416464)
@@ -379,3 +371,6 @@ mesh = SubResource("TextMesh_v5e4a")
 
 [node name="OmnidotplushV2" parent="." unique_id=661467137 instance=ExtResource("16_v5e4a")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 8.540852, -1.2341268, 0.86921084)
+
+[node name="Entityspawn2" type="Marker3D" parent="." unique_id=703273787 groups=["Scp2845JSpawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003835678, -0.78577095, 0.5819001)

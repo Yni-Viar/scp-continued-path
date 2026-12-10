@@ -327,7 +327,6 @@ navigation_mesh = SubResource("NavigationMesh_3erjc")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.5759001, -1.3120033, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_cff2g")
-skeleton = NodePath("")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="AnimatableBody3D" unique_id=64885491]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.033783, 0)
@@ -389,6 +388,7 @@ quality = 0
 bounces = 1
 bounce_indirect_energy = 2.0
 directional = true
+specular_intensity = 1.0
 interior = true
 texel_scale = 0.5
 generate_probes_subdiv = 1
@@ -401,7 +401,6 @@ script = ExtResource("12_np1vv")
 [node name="Cube_003" type="MeshInstance3D" parent="LczDoor" unique_id=177958088]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_gdd3j")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="LczDoor/Cube_003" unique_id=142848906]
 
@@ -412,7 +411,6 @@ shape = SubResource("ConcavePolygonShape3D_f8wcs")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.003067013, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_fal7a")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="LczDoor/Cube_001" unique_id=374030400]
 
@@ -424,7 +422,6 @@ shape = SubResource("BoxShape3D_2sqeg")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003067013, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_1670q")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="LczDoor/Cube_002" unique_id=604873256]
 

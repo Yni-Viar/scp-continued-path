@@ -653,6 +653,9 @@ msgstr ""
 "Half resolution can improve performance by\n"
 "reducing rendering resolution at cost of quality."
 
+msgid "NAME"
+msgstr "Name"
+
 #~ msgid "STORY_MAIN"
 #~ msgstr ""
 #~ "Main Story\n"

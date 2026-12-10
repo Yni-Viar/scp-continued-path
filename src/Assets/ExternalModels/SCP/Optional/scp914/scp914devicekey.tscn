@@ -35,17 +35,17 @@ _surfaces = [{
 [sub_resource type="BoxShape3D" id="BoxShape3D_12gcv"]
 size = Vector3(0.368093, 0.339925, 0.0644779)
 
-[node name="scp914devicekey" type="StaticBody3D"]
+[node name="scp914devicekey" type="StaticBody3D" unique_id=1828487539]
 
-[node name="SCP914_device_key" type="Node3D" parent="."]
+[node name="SCP914_device_key" type="Node3D" parent="." unique_id=887399118]
 transform = Transform3D(0.1, 0, 0, 0, -4.37114e-09, -0.1, 0, 0.1, -4.37114e-09, 0, 0, 0)
 
-[node name="scp914_windkey_new" type="MeshInstance3D" parent="SCP914_device_key"]
+[node name="scp914_windkey_new" type="MeshInstance3D" parent="SCP914_device_key" unique_id=420227511]
 mesh = SubResource("1")
 
-[node name="scp914_windup_new" type="MeshInstance3D" parent="SCP914_device_key"]
+[node name="scp914_windup_new" type="MeshInstance3D" parent="SCP914_device_key" unique_id=1013013140]
 mesh = SubResource("2")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2029096627]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.155975, 0.0669686)
 shape = SubResource("BoxShape3D_12gcv")

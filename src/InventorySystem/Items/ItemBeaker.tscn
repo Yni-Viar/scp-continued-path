@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=4 uid="uid://ikreresria07"]
+[gd_scene format=4 uid="uid://ikreresria07"]
 
 [ext_resource type="Script" uid="uid://chtohuntup6c8" path="res://Scripts/ThirdParty/Lexpartizan_MITLicense/VialPickable.gd" id="1_xxq87"]
 [ext_resource type="Shader" uid="uid://bpswb8gb4jtpm" path="res://Shaders/Godot_4_5/pbr_glass_item.gdshader" id="2_0klcq"]
@@ -70,7 +70,7 @@ shadow_mesh = SubResource("ArrayMesh_et8x6")
 radius = 0.06347656
 height = 0.45059204
 
-[node name="ItemBeaker" type="RigidBody3D" node_paths=PackedStringArray("mesh_with_liquid") groups=["ImportantItem", "Item"]]
+[node name="ItemBeaker" type="RigidBody3D" unique_id=1086243073 node_paths=PackedStringArray("mesh_with_liquid") groups=["ImportantItem", "Item"]]
 transform = Transform3D(0.99999994, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 0, 0, 0)
 collision_layer = 8
 freeze = true
@@ -80,13 +80,12 @@ liquid_mobility = 0.063
 mesh_with_liquid = NodePath("Mesh/MeshInstance3D2")
 item_id = 14
 
-[node name="Mesh" type="Node3D" parent="."]
+[node name="Mesh" type="Node3D" parent="." unique_id=121459384]
 transform = Transform3D(0.49944073, -0.01856751, -0.014635795, 0.01678829, 0.06058635, 0.4960317, -0.01664669, -0.4959683, 0.061142012, 0, 0, 0)
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="Mesh"]
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Mesh" unique_id=1590067587]
 mesh = SubResource("ArrayMesh_xxq87")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=359107786]
 transform = Transform3D(0.9999946, 0, 0, 0, 0.1253326, 0.99211454, 0, -0.99210966, 0.1253332, -0.0013612366, -0.0005330329, 0.0074523576)
 shape = SubResource("CapsuleShape3D_x8nfw")

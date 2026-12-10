@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dcxs3y5is6ysc"]
+[gd_scene format=3 uid="uid://dcxs3y5is6ysc"]
 
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_3exxu"]
 [ext_resource type="Shader" uid="uid://cyawkqumpaf1e" path="res://Shaders/ItemShader/item.gdshader" id="2_nqrj0"]
@@ -22,14 +22,14 @@ size = Vector3(0.25, 0.25, 0.25)
 [sub_resource type="BoxShape3D" id="BoxShape3D_ygjl2"]
 size = Vector3(0.25, 0.25, 0.25)
 
-[node name="ItemCube" type="RigidBody3D" groups=["Item"]]
+[node name="ItemCube" type="RigidBody3D" unique_id=730479209 groups=["Item"]]
 collision_layer = 8
 script = ExtResource("1_3exxu")
 item_id = 3
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=277499096]
 visibility_range_end = 64.0
 mesh = SubResource("BoxMesh_bh4du")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1404060015]
 shape = SubResource("BoxShape3D_ygjl2")

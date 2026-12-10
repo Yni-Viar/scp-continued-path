@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=4 uid="uid://6qt3tlm0761o"]
+[gd_scene format=4 uid="uid://6qt3tlm0761o"]
 
 [ext_resource type="Texture2D" uid="uid://dwse06wv7lf7b" path="res://Assets/OriginalModels/Scp178/Scp178_Paper006_2K-PNG_Color.png" id="1_6vuus"]
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_elnqa"]
@@ -143,33 +143,30 @@ shadow_mesh = SubResource("ArrayMesh_xb0e5")
 [sub_resource type="BoxShape3D" id="BoxShape3D_q4dto"]
 size = Vector3(0.046539307, 0.13632202, 0.3300476)
 
-[node name="Scp178" type="RigidBody3D" groups=["Item"]]
+[node name="Scp178" type="RigidBody3D" unique_id=1030830925 groups=["Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_elnqa")
 item_id = 11
 
-[node name="Mesh" type="Node3D" parent="."]
+[node name="Mesh" type="Node3D" parent="." unique_id=2127455937]
 transform = Transform3D(0.675, 0, 0, 0, 0.675, 0, 0, 0, 0.675, 0, 0, 0)
 
-[node name="Cube" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube" type="MeshInstance3D" parent="Mesh" unique_id=1404205897]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_22als")
-skeleton = NodePath("")
 
-[node name="Cube_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_001" type="MeshInstance3D" parent="Mesh" unique_id=1736442881]
 transform = Transform3D(0.00999999, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_pu176")
-skeleton = NodePath("")
 
-[node name="Cube_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_002" type="MeshInstance3D" parent="Mesh" unique_id=1114711249]
 transform = Transform3D(0.00999999, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_gyp14")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2118055256]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000869751, -0.0024261475, 0.0011444092)
 shape = SubResource("BoxShape3D_q4dto")

@@ -15,7 +15,6 @@
 [ext_resource type="Texture2D" uid="uid://blt4sp0nvls3t" path="res://Assets/ExternalModels/SCP/PopPopIcard/Light_VirtLargeLight_LargeHanhingCeilingLight_Emissive.png" id="10_ou37c"]
 [ext_resource type="Material" uid="uid://sx7vi58vu84" path="res://Assets/Materials/MaintenanceTunnels/Tunnels.tres" id="11_kdrpr"]
 [ext_resource type="PackedScene" uid="uid://cogri7pfu6a1e" path="res://Assets/ExternalModels/box.tscn" id="11_rihgk"]
-[ext_resource type="LightmapGIData" uid="uid://cu2ip3pjyylpx" path="res://Assets/Rooms/room2c/Lm/mt_room2c_warehouse.lmbake" id="12_osq5b"]
 [ext_resource type="PackedScene" uid="uid://b68acriovgnad" path="res://Assets/OriginalModels/scp_018_box.tscn" id="12_ou37c"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="13_tpnjp"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="14_7v7vy"]
@@ -325,9 +324,11 @@ text = "← SCP-018
 font = ExtResource("20_31vim")
 depth = 0.01
 
-[node name="room2c" type="StaticBody3D" unique_id=1410115573]
+[node name="room2c" type="StaticBody3D" unique_id=1410115573 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_pikur")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cylinder2")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://cu2ip3pjyylpx"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=921469804]
 navigation_mesh = SubResource("NavigationMesh_o7u4x")
@@ -352,7 +353,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.21
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_c1q16")
-skeleton = NodePath("")
 
 [node name="DoorOpenerR" type="Marker3D" parent="NavigationRegion3D/Props/Closet/Mesh" unique_id=938759591]
 transform = Transform3D(0.4318101, 0, 0.90196455, 0, 1, 0, -0.90196455, 0, 0.4318101, -0.94082785, 0.067121506, -0.64196587)
@@ -361,7 +361,6 @@ transform = Transform3D(0.4318101, 0, 0.90196455, 0, 1, 0, -0.90196455, 0, 0.431
 transform = Transform3D(0.948323, 0, 0, 0, 0, -1, 0, 1, 0, 0.89705414, -0.06712152, 0.64196634)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_3dqx4")
-skeleton = NodePath("")
 
 [node name="DoorOpenerL" type="Marker3D" parent="NavigationRegion3D/Props/Closet/Mesh" unique_id=630479938]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9337046, 0.07038555, -0.5843977)
@@ -370,7 +369,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9337046, 0.07038555, -0.584
 transform = Transform3D(0.954784, 0, 0, 0, 0, -1, 0, 1, 0, -0.9008897, -0.07038555, 0.5843977)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_pomsk")
-skeleton = NodePath("")
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="NavigationRegion3D/Props/Closet" unique_id=1366084252]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45801038, 0)
@@ -427,12 +425,10 @@ script = ExtResource("9_ou37c")
 [node name="Cube_176" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light5" unique_id=1254178354]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = SubResource("ArrayMesh_osq5b")
-skeleton = NodePath("")
 
 [node name="Cube_177" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light5" unique_id=1497570622]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.021869814, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_tpnjp")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="NavigationRegion3D/Props/Light5" unique_id=1786314107]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
@@ -449,12 +445,10 @@ script = ExtResource("9_ou37c")
 [node name="Cube_176" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light6" unique_id=2109696964]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
 mesh = SubResource("ArrayMesh_osq5b")
-skeleton = NodePath("")
 
 [node name="Cube_177" type="MeshInstance3D" parent="NavigationRegion3D/Props/Light6" unique_id=1674139385]
 transform = Transform3D(0.19999999, 0, 0, 0, 0.021869814, 0, 0, 0, 0.19999999, 0, 0, 0)
 mesh = SubResource("ArrayMesh_tpnjp")
-skeleton = NodePath("")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="NavigationRegion3D/Props/Light6" unique_id=1928999582]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
@@ -487,18 +481,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2644596, 0.25769997, 7.866
 
 [node name="Cylinder2" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=381360521]
 mesh = SubResource("ArrayMesh_pikur")
-skeleton = NodePath("")
 script = ExtResource("18_iuukv")
 scp_649_floor_index = 1
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=914511874 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 1.5
 directional = true
+specular_intensity = 1.0
 interior = true
-texel_scale = 0.25
-light_data = ExtResource("12_osq5b")
+texel_scale = 0.5
 
 [node name="DebugLights" type="Node3D" parent="." unique_id=903710535]
 visible = false

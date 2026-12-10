@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=4 uid="uid://cfndj31p6k1c0"]
+[gd_scene format=4 uid="uid://cfndj31p6k1c0"]
 
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_5u8kb"]
 [ext_resource type="Texture2D" uid="uid://be5wsldjulfc6" path="res://Assets/OriginalModels/Scp458/Scp458_Scp458Box_base.png" id="2_m271i"]
@@ -107,23 +107,21 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ln4xi")
 
-[node name="Scp458" type="RigidBody3D" groups=["ImportantItem", "Item"]]
+[node name="Scp458" type="RigidBody3D" unique_id=7045395 groups=["ImportantItem", "Item"]]
 collision_layer = 8
 mass = 4.0
 freeze = true
 script = ExtResource("1_5u8kb")
 item_id = 9
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=606576309]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0052460954, 0)
 shape = SubResource("BoxShape3D_80k1r")
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1497439014]
 transform = Transform3D(0.725, 0, 0, 0, 0.725, 0, 0, 0, 0.725, 0, 0, 0)
 mesh = SubResource("ArrayMesh_m271i")
-skeleton = NodePath("")
 
-[node name="Plane_001" type="MeshInstance3D" parent="."]
+[node name="Plane_001" type="MeshInstance3D" parent="." unique_id=248334653]
 transform = Transform3D(0.725, 0, 0, 0, 0.725, 0, 0, 0, 0.725, 0, -0.05872002, 0)
 mesh = SubResource("ArrayMesh_81i3w")
-skeleton = NodePath("")

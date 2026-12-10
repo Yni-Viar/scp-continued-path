@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=4 uid="uid://53puk7j21cif"]
+[gd_scene format=4 uid="uid://53puk7j21cif"]
 
 [ext_resource type="Script" uid="uid://db5hg5cuewafg" path="res://Scripts/Scps/Scp162.gd" id="1_bsoxi"]
 
@@ -29,19 +29,18 @@ blend_shape_mode = 0
 [sub_resource type="SphereShape3D" id="SphereShape3D_bsoxi"]
 radius = 4.5
 
-[node name="Scp162Prop" type="Node3D"]
+[node name="Scp162Prop" type="Node3D" unique_id=1899015457]
 script = ExtResource("1_bsoxi")
 
-[node name="Icosphere" type="MeshInstance3D" parent="."]
+[node name="Icosphere" type="MeshInstance3D" parent="." unique_id=2144651177]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_0okb4")
-skeleton = NodePath("")
 
-[node name="HypnotizeArea" type="Area3D" parent="."]
+[node name="HypnotizeArea" type="Area3D" parent="." unique_id=1719976182]
 collision_layer = 3
 collision_mask = 3
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="HypnotizeArea"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HypnotizeArea" unique_id=865507368]
 shape = SubResource("SphereShape3D_bsoxi")
 
 [connection signal="body_entered" from="HypnotizeArea" to="." method="_on_hypnotize_area_body_entered"]

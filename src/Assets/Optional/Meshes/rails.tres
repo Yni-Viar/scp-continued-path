@@ -1,4 +1,4 @@
-[gd_resource type="ArrayMesh" load_steps=6 format=4 uid="uid://bn2fp7l7asec2"]
+[gd_resource type="ArrayMesh" format=4 uid="uid://bn2fp7l7asec2"]
 
 [ext_resource type="Texture2D" uid="uid://nqndkej30cea" path="res://Assets/OriginalModels/Optional/Rails/Rails_Optimized_base.png" id="1_eal6o"]
 [ext_resource type="Texture2D" uid="uid://dxeftl8lnnm" path="res://Assets/OriginalModels/Optional/Rails/Rails_Optimized_metal-Rails_Optimized_rough.png" id="2_3k0rw"]

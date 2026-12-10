@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpbofi5ng2360"]
 
-[node name="NavigationObstacle3D" type="NavigationObstacle3D"]
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" unique_id=1916141743]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.3257937, 0)
 height = 5.1
 vertices = PackedVector3Array(-10.442908, 0, -16.138563, 11.53693, 0, -16.115265, 11.53693, 0, -16.833275, -10.49458, 0, -16.810286)

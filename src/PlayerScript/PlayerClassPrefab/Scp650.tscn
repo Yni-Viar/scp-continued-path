@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://bj1cu304tkb42"]
+[gd_scene format=3 uid="uid://bj1cu304tkb42"]
 
 [ext_resource type="Script" uid="uid://c8b4nftqtxopr" path="res://PlayerScript/PlayerClassScript/Scp650PuppetScript.gd" id="1_u5i6x"]
 
-[node name="Puppet" type="Node3D" groups=["CustomizablePuppet", "Scp650", "SinglePuppet"]]
+[node name="Puppet" type="Node3D" unique_id=1977210344 groups=["CustomizablePuppet", "Scp650", "SinglePuppet"]]
 script = ExtResource("1_u5i6x")
 single_type_per_group = true
 single_type_group_name = "Scp650"

@@ -52,8 +52,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_jvby5")
 
-[node name="mattress" type="Node3D"]
+[node name="mattress" type="Node3D" unique_id=1078135873]
 
-[node name="Inflatable_Mattress_Inflatable_Mattress_0" type="MeshInstance3D" parent="."]
+[node name="Inflatable_Mattress_Inflatable_Mattress_0" type="MeshInstance3D" parent="." unique_id=925207197]
 mesh = SubResource("ArrayMesh_y8uxy")
-skeleton = NodePath("")

@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://ckp7t4160q150"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ckp7t4160q150"]
 
 [ext_resource type="Texture2D" uid="uid://btwei8ny15tbb" path="res://Assets/Materials/TextureLibraries/EchoesMaterials_CCBYSA3/HCZ_PanelsBaking_HCZ_Wall_Trimming_BaseColor.png" id="1_gjacs"]
 [ext_resource type="Texture2D" uid="uid://dlmncinh6f2q7" path="res://Assets/Materials/TextureLibraries/EchoesMaterials_CCBYSA3/HCZ_Wall_Trimming_Normal.png" id="2_rocvx"]

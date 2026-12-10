@@ -32,18 +32,17 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="Couch" type="Node3D"]
+[node name="Couch" type="Node3D" unique_id=933295606]
 
-[node name="RootNode" type="Node3D" parent="."]
+[node name="RootNode" type="Node3D" parent="." unique_id=170366877]
 transform = Transform3D(2.25, 0, 0, 0, 2.25, 0, 0, 0, 2.25, 0, 0, 0)
 
-[node name="couch" type="MeshInstance3D" parent="RootNode"]
+[node name="couch" type="MeshInstance3D" parent="RootNode" unique_id=649451023]
 transform = Transform3D(48, 0, 0, 0, -6.31376e-06, 48, 0, -52.9636, -5.72205e-06, 0, 0.0839935, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_2mi3q")
-skeleton = NodePath("")
 
-[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="."]
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=148225491]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0121077, -0.0189605)
 height = 1.25
 vertices = PackedVector3Array(-1.05314, 0, -2.92782, -1.05162, 0, 2.98762, 1.07783, 0, 2.99549, 1.06587, 0, -2.90979)

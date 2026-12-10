@@ -7,4 +7,3 @@
 [node name="body" type="MeshInstance3D" parent="." unique_id=269032818]
 transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 2.0856705, 0)
 mesh = ExtResource("1_duwlc")
-skeleton = NodePath("")

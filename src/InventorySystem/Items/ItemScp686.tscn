@@ -85,19 +85,18 @@ shadow_mesh = SubResource("ArrayMesh_a55ep")
 height = 0.61720276
 radius = 0.13671875
 
-[node name="Scp686" type="RigidBody3D" groups=["Item"]]
+[node name="Scp686" type="RigidBody3D" unique_id=988157729 groups=["Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_3b7dh")
 item_id = 10
 
-[node name="Trimming2MiddlePieceCornerInner_001" type="MeshInstance3D" parent="."]
+[node name="Trimming2MiddlePieceCornerInner_001" type="MeshInstance3D" parent="." unique_id=1034046864]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_euv0m")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=325634975]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12833405, 0)
 shape = SubResource("CylinderShape3D_ct753")

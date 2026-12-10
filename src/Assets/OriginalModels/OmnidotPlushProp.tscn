@@ -170,22 +170,18 @@ shadow_mesh = SubResource("ArrayMesh_i61l7")
 transform = Transform3D(0.1251525, 0, 0, 0, 0.1251525, 0, 0, 0, 0.1251525, 0.06229791, 0.0149272755, 0.0007974552)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_ehloj")
-skeleton = NodePath("")
 
 [node name="Cylinder_001" type="MeshInstance3D" parent="." unique_id=368188566]
 transform = Transform3D(0.0247555, 0.1219075, -0.013739999, -0.12263687, 0.02495975, 0.0004981463, 0.0032254625, 0.01336525, 0.124394506, 0.17574319, 0.09391765, 0.03829633)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_4udjf")
-skeleton = NodePath("")
 
 [node name="Cylinder_002" type="MeshInstance3D" parent="." unique_id=1514011501]
 transform = Transform3D(0.017179376, 0.123840004, 0.0056184754, -0.12396575, 0.01719025, 0.0001443925, -0.00062884873, -0.00558505, 0.12502624, 0.17804506, 0.09391765, -0.027100299)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_3psrn")
-skeleton = NodePath("")
 
 [node name="Cylinder_004" type="MeshInstance3D" parent="." unique_id=544305721]
 transform = Transform3D(0.06610087, 0.10627188, 0, -0.10627188, 0.06610087, 0, 0, 0, 0.1251525, 0.1619052, 0.14477241, 0.0106193675)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_3theo")
-skeleton = NodePath("")

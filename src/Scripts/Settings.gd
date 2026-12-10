@@ -52,6 +52,8 @@ var legal_req: bool = false
 var current_season: Season = Season.NONE
 
 func _init():
+	if !DirAccess.dir_exists_absolute("user://screenshots/"):
+		DirAccess.make_dir_absolute("user://screenshots/")
 	load_resource()
 	audio_settings(1, setting_res.music_volume)
 	# Set the region (needed for obeying contries' laws)
@@ -65,6 +67,17 @@ func _init():
 		var platform_requirements: Array = PLATFORM_REQS[OS.get_name()]
 		for req in platform_requirements:
 			features[req] = true
+
+func _input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed("take_screenshot") && OS.get_name() != "Android":
+		# Retrieve the captured image. Used from Godot Demos
+		var img: Image = get_viewport().get_texture().get_image()
+		
+		var date_time = Time.get_datetime_string_from_system().replace(":", "-")
+		var index: int = 0
+		while FileAccess.file_exists("user://screenshots/".path_join(date_time + "_" + str(index) + ".png")):
+			index += 1
+		img.save_png("user://screenshots/".path_join(date_time + "_" + str(index) + ".png"))
 
 func _ready() -> void:
 	change_renderer()

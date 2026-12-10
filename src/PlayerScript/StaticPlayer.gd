@@ -15,6 +15,16 @@ enum CameraMode {ALL, UPPERLOOK, THIRD_PERSON, SIZE}
 @export var target_puppet_path: String = ""
 #Fixes keyboard animation glitch
 @export var walk_cooldown: int = 1
+
+
+var photo_mode: bool = false:
+	set(val):
+		photo_mode = val
+		if get_node_or_null("Head/Camera3D") != null && get_node("Freecam/FreeCamera3D") != null:
+			$Head/Camera3D.current = !photo_mode
+			$Freecam/FreeCamera3D.current = photo_mode
+			$Freecam/FreeCamera3D.global_position = global_position
+
 var mouse_sensitivity = 0.03125
 var prev_x_coordinate: float = 0
 var scroll_factor: float = 1.0
@@ -60,7 +70,7 @@ func _physics_process(delta: float) -> void:
 			transition = NodePath()
 	if Input.is_action_just_pressed("toggle_mode"):
 		toggle_switcher()
-	target_keyboard_position = Input.get_axis("move_forward", "move_backward")
+	target_keyboard_position = Input.get_axis("move_forward", "move_backward") if !photo_mode else 0.0
 	
 	rotate_player_by_key(Vector2i(int(Input.is_action_just_pressed("camera_rotate_right")) - int(Input.is_action_just_pressed("camera_rotate_left")), 0))
 	if !target_puppet_path.is_empty():

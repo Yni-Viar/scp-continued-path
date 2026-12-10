@@ -64,11 +64,10 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="industrial_wall_lamp" type="Node3D"]
+[node name="industrial_wall_lamp" type="Node3D" unique_id=1547079553]
 
-[node name="industrial_wall_lamp" type="MeshInstance3D" parent="."]
+[node name="industrial_wall_lamp" type="MeshInstance3D" parent="." unique_id=830624100]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 lod_bias = 0.75
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_6sixt")
-skeleton = NodePath("")

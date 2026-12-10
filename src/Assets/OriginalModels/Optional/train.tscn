@@ -1,4 +1,4 @@
-[gd_scene load_steps=307 format=4 uid="uid://dk86tk51vrhhn"]
+[gd_scene format=4 uid="uid://dk86tk51vrhhn"]
 
 [ext_resource type="Texture2D" uid="uid://c21rhinbjogl7" path="res://Assets/OriginalModels/Optional/Train/Leather033A_2K-PNG_Color.png" id="1_fm7w1"]
 [ext_resource type="Script" uid="uid://btt0acpotcfk4" path="res://Scripts/PathWalker.gd" id="1_tpf08"]
@@ -4753,785 +4753,680 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_b0l0n")
 
-[node name="MetrowagonAlike_post_release_2" type="PathFollow3D"]
+[node name="MetrowagonAlike_post_release_2" type="PathFollow3D" unique_id=1874788454]
 script = ExtResource("1_tpf08")
 enable_interact = false
 speed = 0.1
 
-[node name="Mesh" type="StaticBody3D" parent="."]
+[node name="Mesh" type="StaticBody3D" parent="." unique_id=936412171]
 
-[node name="Hold_021" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_021" type="MeshInstance3D" parent="Mesh" unique_id=297226084]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 0.85336214, 0.9229491, -6.196084)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_jevop")
-skeleton = NodePath("")
 
-[node name="Hold_023" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_023" type="MeshInstance3D" parent="Mesh" unique_id=1127993642]
 transform = Transform3D(2.3841858e-07, -1.6774428, 0, 0, 0, -1, 1, 3.9993353e-07, 0, 1.072969, 0.23040727, -9.8411045)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_7aec3")
-skeleton = NodePath("")
 
-[node name="Hold_024" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_024" type="MeshInstance3D" parent="Mesh" unique_id=1164204647]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 0.85336214, 0.9229491, -9.840738)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_tn5ap")
-skeleton = NodePath("")
 
-[node name="Cube_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_001" type="MeshInstance3D" parent="Mesh" unique_id=394837441]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.03156409, -1.1151278, -2.9502332)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_puoca")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Mesh" unique_id=531532520]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.03156409, -1.1151278, -2.9502332)
 shape = SubResource("ConcavePolygonShape3D_ugra5")
 
-[node name="Wheel_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_008" type="MeshInstance3D" parent="Mesh" unique_id=316044798]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.77441436, -2.050072, 5.2549334)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_2bxru")
-skeleton = NodePath("")
 
-[node name="Wheel_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_007" type="MeshInstance3D" parent="Mesh" unique_id=1455310736]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.77441436, -2.050072, 7.3867664)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_sp33s")
-skeleton = NodePath("")
 
-[node name="Wheel_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_006" type="MeshInstance3D" parent="Mesh" unique_id=1222714954]
 transform = Transform3D(0, -1, -7.5497915e-08, -1, 0, -7.5497915e-08, 7.5497915e-08, 7.5497915e-08, -1, -0.76262367, -2.050072, 7.4217596)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_p6f22")
-skeleton = NodePath("")
 
-[node name="Wheel_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_005" type="MeshInstance3D" parent="Mesh" unique_id=696100780]
 transform = Transform3D(0, -1, -7.5497915e-08, -1, 0, -7.5497915e-08, 7.5497915e-08, 7.5497915e-08, -1, -0.76262367, -2.050072, 5.2575197)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_46giu")
-skeleton = NodePath("")
 
-[node name="Wheel_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_004" type="MeshInstance3D" parent="Mesh" unique_id=1363567537]
 transform = Transform3D(0, -1, -7.5497915e-08, -1, 0, -7.5497915e-08, 7.5497915e-08, 7.5497915e-08, -1, -0.76262367, -2.050072, -12.473065)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_ku1vq")
-skeleton = NodePath("")
 
-[node name="Wheel_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_003" type="MeshInstance3D" parent="Mesh" unique_id=781931535]
 transform = Transform3D(0, -1, -7.5497915e-08, -1, 0, -7.5497915e-08, 7.5497915e-08, 7.5497915e-08, -1, -0.76262367, -2.050072, -9.892148)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_88f4k")
-skeleton = NodePath("")
 
-[node name="Wheel_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_002" type="MeshInstance3D" parent="Mesh" unique_id=317822978]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.77441436, -2.050072, -12.490804)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_5picy")
-skeleton = NodePath("")
 
-[node name="Wheel_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Wheel_001" type="MeshInstance3D" parent="Mesh" unique_id=875831154]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.77441436, -2.050072, -9.881439)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_l51c7")
-skeleton = NodePath("")
 
-[node name="Cube_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_008" type="MeshInstance3D" parent="Mesh" unique_id=1181910132]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, -1.3101958, -14.221576)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_27eol")
-skeleton = NodePath("")
 
-[node name="Cube_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_007" type="MeshInstance3D" parent="Mesh" unique_id=1812840858]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.3101958, 8.378838)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_kc5xo")
-skeleton = NodePath("")
 
-[node name="Bogey_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_008" type="MeshInstance3D" parent="Mesh" unique_id=390837772]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.295376, 6.2301407)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_518nx")
-skeleton = NodePath("")
 
-[node name="Bogey_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_007" type="MeshInstance3D" parent="Mesh" unique_id=1212514543]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.295376, -11.153524)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_203ow")
-skeleton = NodePath("")
 
-[node name="Bogey_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_006" type="MeshInstance3D" parent="Mesh" unique_id=1541969533]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.4341657, 6.2586904)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_fv8tw")
-skeleton = NodePath("")
 
-[node name="Bogey_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_005" type="MeshInstance3D" parent="Mesh" unique_id=2269793]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.425559, 6.2970805)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_ofd82")
-skeleton = NodePath("")
 
-[node name="Bogey_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_004" type="MeshInstance3D" parent="Mesh" unique_id=695290334]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.4903529, 1.9097936)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_rcq4k")
-skeleton = NodePath("")
 
-[node name="Bogey_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_003" type="MeshInstance3D" parent="Mesh" unique_id=197336079]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.6063684, -3.7361948)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_r025o")
-skeleton = NodePath("")
 
-[node name="Bogey_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_002" type="MeshInstance3D" parent="Mesh" unique_id=2037481673]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.425559, -11.130669)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_xe410")
-skeleton = NodePath("")
 
-[node name="Bogey_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey_001" type="MeshInstance3D" parent="Mesh" unique_id=1146077461]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.4341657, -11.169062)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_yvpc7")
-skeleton = NodePath("")
 
-[node name="Bogey" type="MeshInstance3D" parent="Mesh"]
+[node name="Bogey" type="MeshInstance3D" parent="Mesh" unique_id=1153171950]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.5729566, 3.0379648)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_0xv28")
-skeleton = NodePath("")
 
-[node name="Cube_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_002" type="MeshInstance3D" parent="Mesh" unique_id=1290476657]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9675945, -0.25476065, -14.366904)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_x76mq")
-skeleton = NodePath("")
 
-[node name="Cube_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_003" type="MeshInstance3D" parent="Mesh" unique_id=1927703272]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82325864, 0.45725226, -14.364851)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_hlaff")
-skeleton = NodePath("")
 
-[node name="Cylinder" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder" type="MeshInstance3D" parent="Mesh" unique_id=1321652379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82351995, 0.45513272, -14.36517)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_0j2i7")
-skeleton = NodePath("")
 
-[node name="Cylinder_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_001" type="MeshInstance3D" parent="Mesh" unique_id=398291587]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0907345, 0.45513272, -14.4425125)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_5pr2i")
-skeleton = NodePath("")
 
-[node name="Cylinder_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_002" type="MeshInstance3D" parent="Mesh" unique_id=876466828]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0907345, 0.45513272, -14.282631)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_22a5j")
-skeleton = NodePath("")
 
-[node name="Cube_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_004" type="MeshInstance3D" parent="Mesh" unique_id=1634039127]
 transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1.089793, 0.456221, -14.364245)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_xorpr")
-skeleton = NodePath("")
 
-[node name="Door" type="MeshInstance3D" parent="Mesh"]
+[node name="Door" type="MeshInstance3D" parent="Mesh" unique_id=1075023349]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893847, 0, 1.0161921)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_b1acp")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D16" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D16" type="CollisionShape3D" parent="Mesh" unique_id=1130391536]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, 1.0545222)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D23" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D23" type="CollisionShape3D" parent="Mesh" unique_id=1016770276]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, 5.96814)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D24" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D24" type="CollisionShape3D" parent="Mesh" unique_id=108214818]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, 6.8827477)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D17" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D17" type="CollisionShape3D" parent="Mesh" unique_id=1989994904]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, 0.1329552)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D18" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D18" type="CollisionShape3D" parent="Mesh" unique_id=732749556]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, -4.60144)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D19" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D19" type="CollisionShape3D" parent="Mesh" unique_id=902271081]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, -5.508238)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D20" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D20" type="CollisionShape3D" parent="Mesh" unique_id=2076789888]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, -10.429687)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D21" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D21" type="CollisionShape3D" parent="Mesh" unique_id=1981225867]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, -11.346222)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D22" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D22" type="CollisionShape3D" parent="Mesh" unique_id=556763293]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.9082446, 0.4749756, -13.596281)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D25" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D25" type="CollisionShape3D" parent="Mesh" unique_id=66869987]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, 1.0545222)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D26" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D26" type="CollisionShape3D" parent="Mesh" unique_id=1016237167]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, 5.96814)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D27" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D27" type="CollisionShape3D" parent="Mesh" unique_id=1628311167]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, 6.8827477)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D28" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D28" type="CollisionShape3D" parent="Mesh" unique_id=848148833]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, 0.1329552)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D29" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D29" type="CollisionShape3D" parent="Mesh" unique_id=234334105]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, -4.60144)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D30" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D30" type="CollisionShape3D" parent="Mesh" unique_id=1377185319]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, -5.508238)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D31" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D31" type="CollisionShape3D" parent="Mesh" unique_id=82010042]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, -10.429687)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D32" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D32" type="CollisionShape3D" parent="Mesh" unique_id=217476326]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, -11.346222)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="CollisionShape3D33" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D33" type="CollisionShape3D" parent="Mesh" unique_id=90195032]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -1.8512369, 0.4749756, -13.596281)
 shape = SubResource("BoxShape3D_fm7w1")
 
-[node name="Door_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_001" type="MeshInstance3D" parent="Mesh" unique_id=1847467666]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893845, 0, 0.09241187)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_qnw4a")
-skeleton = NodePath("")
 
-[node name="Door_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_002" type="MeshInstance3D" parent="Mesh" unique_id=843776833]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893845, 0.013609046, 5.912814)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_rjy72")
-skeleton = NodePath("")
 
-[node name="Door_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_003" type="MeshInstance3D" parent="Mesh" unique_id=922302997]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893847, 0.013609046, 6.836594)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_8d72h")
-skeleton = NodePath("")
 
-[node name="Door_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_004" type="MeshInstance3D" parent="Mesh" unique_id=266300314]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893847, 0.013609046, -4.6222224)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_1h7st")
-skeleton = NodePath("")
 
-[node name="Door_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_005" type="MeshInstance3D" parent="Mesh" unique_id=1018274528]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893845, 0.013609046, -5.5460024)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_u1bv2")
-skeleton = NodePath("")
 
-[node name="Door_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_006" type="MeshInstance3D" parent="Mesh" unique_id=1953347340]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893845, 0.013609046, -11.370552)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_2oxdi")
-skeleton = NodePath("")
 
-[node name="Door_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_007" type="MeshInstance3D" parent="Mesh" unique_id=1702571904]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893847, 0.013609046, -10.446772)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_liime")
-skeleton = NodePath("")
 
-[node name="Door_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_008" type="MeshInstance3D" parent="Mesh" unique_id=1790082888]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710752, 0.013609046, -11.291796)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_uaxmg")
-skeleton = NodePath("")
 
-[node name="Door_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_009" type="MeshInstance3D" parent="Mesh" unique_id=1496122893]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710749, 0.013609046, -10.368015)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_35sfg")
-skeleton = NodePath("")
 
-[node name="Door_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_010" type="MeshInstance3D" parent="Mesh" unique_id=1282426554]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710749, 0.013609046, -4.5265326)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_pd1pk")
-skeleton = NodePath("")
 
-[node name="Door_011" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_011" type="MeshInstance3D" parent="Mesh" unique_id=624532769]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710752, 0.013609046, -5.450313)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_hc05r")
-skeleton = NodePath("")
 
-[node name="Door_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_012" type="MeshInstance3D" parent="Mesh" unique_id=210696381]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710752, 0.013609046, 0.18674128)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_txip0")
-skeleton = NodePath("")
 
-[node name="Door_013" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_013" type="MeshInstance3D" parent="Mesh" unique_id=254092818]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710749, 0.013609046, 1.1105217)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_uta5o")
-skeleton = NodePath("")
 
-[node name="Door_014" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_014" type="MeshInstance3D" parent="Mesh" unique_id=844258921]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710749, 0.013609046, 6.8742356)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_sqiw3")
-skeleton = NodePath("")
 
-[node name="Door_015" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_015" type="MeshInstance3D" parent="Mesh" unique_id=1212286400]
 transform = Transform3D(-1, -7.5497915e-08, -7.5497915e-08, 7.5497915e-08, 0, -1, 7.5497915e-08, -1, 0, -1.8710752, 0.013609046, 5.950455)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_60gwe")
-skeleton = NodePath("")
 
-[node name="Door_016" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_016" type="MeshInstance3D" parent="Mesh" unique_id=2132266936]
 transform = Transform3D(1.1920929e-07, -1, -5.9604645e-08, -5.9604645e-08, 0, -1, 1, 1.7881393e-07, -1.1920929e-07, 0.058632534, -0.0052924044, 8.681895)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_qifpo")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D34" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D34" type="CollisionShape3D" parent="Mesh" unique_id=1041029139]
 transform = Transform3D(1.1920929e-07, -1, -5.9604645e-08, -5.9604645e-08, 0, -1, 1, 1.7881393e-07, -1.1920929e-07, -0.0025246618, 0.44392633, 8.7014265)
 shape = SubResource("BoxShape3D_tpf08")
 
-[node name="CollisionShape3D35" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D35" type="CollisionShape3D" parent="Mesh" unique_id=1741138225]
 transform = Transform3D(1.1920929e-07, -1, -5.9604645e-08, -5.9604645e-08, 0, -1, 1, 1.7881393e-07, -1.1920929e-07, -0.0025246618, 0.44392633, -12.831796)
 shape = SubResource("BoxShape3D_tpf08")
 
-[node name="CollisionShape3D36" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D36" type="CollisionShape3D" parent="Mesh" unique_id=73567897]
 transform = Transform3D(1.1920929e-07, -1, -5.9604645e-08, -5.9604645e-08, 0, -1, 1, 1.7881393e-07, -1.1920929e-07, -0.0025246618, 0.44392633, -14.606031)
 shape = SubResource("BoxShape3D_tpf08")
 
-[node name="Door_017" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_017" type="MeshInstance3D" parent="Mesh" unique_id=2133292226]
 transform = Transform3D(0, 1, 5.9604645e-08, -5.9604645e-08, 0, -1, -1, 5.9604645e-08, 0, -0.06737712, -0.0052924044, -14.589719)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_d6oe0")
-skeleton = NodePath("")
 
-[node name="Door_019" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_019" type="MeshInstance3D" parent="Mesh" unique_id=1971787807]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1.8893847, 0.013609046, -13.631669)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_n4sii")
-skeleton = NodePath("")
 
-[node name="Door_020" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_020" type="MeshInstance3D" parent="Mesh" unique_id=1562412637]
 transform = Transform3D(-1, -4.3711392e-08, -4.3711392e-08, 4.3711392e-08, 0, -1, 4.3711392e-08, -1, 0, -1.8134654, 0.013609046, -13.546613)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_c15ni")
-skeleton = NodePath("")
 
-[node name="Cylinder_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_003" type="MeshInstance3D" parent="Mesh" unique_id=791315918]
 transform = Transform3D(1, 0, 0, 0, 0.010030985, 0.9999497, 0, -0.9999497, 0.010030985, -1.1379591, -0.3580041, -14.6642885)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_qycrs")
-skeleton = NodePath("")
 
-[node name="Cylinder_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_004" type="MeshInstance3D" parent="Mesh" unique_id=1187307647]
 transform = Transform3D(1, 0, 0, 0, 0.010030985, 0.9999497, 0, -0.9999497, 0.010030985, 1.1412114, -0.3580041, -14.6642885)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_uyk6c")
-skeleton = NodePath("")
 
-[node name="Sphere" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere" type="MeshInstance3D" parent="Mesh" unique_id=177029631]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1377686, -0.35329533, -14.622645)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_fk87u")
-skeleton = NodePath("")
 
-[node name="Sphere_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_001" type="MeshInstance3D" parent="Mesh" unique_id=2051919783]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.13905, -0.3605572, -14.622645)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_bavx2")
-skeleton = NodePath("")
 
-[node name="Cylinder_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_005" type="MeshInstance3D" parent="Mesh" unique_id=1363069116]
 transform = Transform3D(0.47402894, 0, 0, 0, 0.0047549773, 0.4740051, 0, -0.4740051, 0.0047549773, -0.97093606, 2.228914, -14.6642885)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_lt4gp")
-skeleton = NodePath("")
 
-[node name="Cylinder_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Cylinder_006" type="MeshInstance3D" parent="Mesh" unique_id=914771142]
 transform = Transform3D(0.47402894, 0, 0, 0, 0.0047549773, 0.4740051, 0, -0.4740051, 0.0047549773, 0.97978413, 2.228914, -14.6642885)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_ia2cu")
-skeleton = NodePath("")
 
-[node name="Sphere_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_003" type="MeshInstance3D" parent="Mesh" unique_id=330581414]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9643414, 2.2203977, -14.636791)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_cfgpw")
-skeleton = NodePath("")
 
-[node name="Sphere_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_002" type="MeshInstance3D" parent="Mesh" unique_id=1454391008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9988227, 2.2203977, -14.636791)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_c4c0i")
-skeleton = NodePath("")
 
-[node name="Cube_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_005" type="MeshInstance3D" parent="Mesh" unique_id=346814468]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3425344, 0.2961323, -14.470563)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_8jb86")
-skeleton = NodePath("")
 
-[node name="Cube_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_006" type="MeshInstance3D" parent="Mesh" unique_id=533101554]
 transform = Transform3D(-0.04108538, 0.99740595, 0, -0.6998315, -0.058555245, 0, 0, 0, 1, 1.3500367, 0.37419447, -14.457679)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_wdc3y")
-skeleton = NodePath("")
 
-[node name="Cube_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_009" type="MeshInstance3D" parent="Mesh" unique_id=695430169]
 transform = Transform3D(-0.04108538, 0.99740595, 0, -0.6998315, -0.058555245, 0, 0, 0, 1, 1.4986643, 0.37419447, -14.457679)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_iuf04")
-skeleton = NodePath("")
 
-[node name="Cube_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube_010" type="MeshInstance3D" parent="Mesh" unique_id=644941254]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.491162, 0.2961323, -14.470563)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_k8rnu")
-skeleton = NodePath("")
 
-[node name="Hold_022" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_022" type="MeshInstance3D" parent="Mesh" unique_id=1383566847]
 transform = Transform3D(2.3841858e-07, -1.6774428, 0, 0, 0, -1, 1, 3.9993353e-07, 0, 1.072969, 0.23040727, -6.1995363)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_et17r")
-skeleton = NodePath("")
 
-[node name="Seat_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_006" type="MeshInstance3D" parent="Mesh" unique_id=645250715]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2164783, -0.4064786, -8.105199)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_asigr")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D12" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="Mesh" unique_id=1067676111]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2164783, -0.4064786, -8.105199)
 shape = SubResource("ConcavePolygonShape3D_u0e3q")
 
-[node name="Seat_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_007" type="MeshInstance3D" parent="Mesh" unique_id=157685480]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2853173, -0.4445612, -8.010826)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_3w4e3")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D13" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="Mesh" unique_id=1715411379]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2853173, -0.4445612, -8.010826)
 shape = SubResource("ConcavePolygonShape3D_3mes3")
 
-[node name="Seat_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_008" type="MeshInstance3D" parent="Mesh" unique_id=69534148]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2164783, -0.4064786, -2.3103652)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_0ur27")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D14" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="Mesh" unique_id=382859027]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2164783, -0.4064786, -2.3103652)
 shape = SubResource("ConcavePolygonShape3D_j7ivw")
 
-[node name="Seat_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_009" type="MeshInstance3D" parent="Mesh" unique_id=793672004]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2853173, -0.4445612, -2.2159925)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_v82mp")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D15" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="Mesh" unique_id=756781591]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2853173, -0.4445612, -2.2159925)
 shape = SubResource("ConcavePolygonShape3D_mbers")
 
-[node name="Hold_015" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_015" type="MeshInstance3D" parent="Mesh" unique_id=1613300180]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 0.85336214, 0.9229491, -4.0459046)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_jf40x")
-skeleton = NodePath("")
 
-[node name="Hold_016" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_016" type="MeshInstance3D" parent="Mesh" unique_id=1474747461]
 transform = Transform3D(2.3841858e-07, -1.6774428, 0, 0, 0, -1, 1, 3.9993353e-07, 0, 1.072969, 0.23040727, -4.046271)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_tra4i")
-skeleton = NodePath("")
 
-[node name="Hold_017" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_017" type="MeshInstance3D" parent="Mesh" unique_id=1979699057]
 transform = Transform3D(2.3841858e-07, -1.6774428, 0, 0, 0, -1, 1, 3.9993353e-07, 0, 1.072969, 0.23040727, -0.40470266)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_dbjvg")
-skeleton = NodePath("")
 
-[node name="Hold_018" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_018" type="MeshInstance3D" parent="Mesh" unique_id=1943180110]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 0.85336214, 0.9229491, -0.40125036)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_y3m0i")
-skeleton = NodePath("")
 
-[node name="Seat_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_012" type="MeshInstance3D" parent="Mesh" unique_id=249712597]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2853173, -0.4445612, 3.5064461)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_pyfk4")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D10" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="Mesh" unique_id=332381936]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2853173, -0.4445612, 3.5064461)
 shape = SubResource("ConcavePolygonShape3D_l7dil")
 
-[node name="Seat_013" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_013" type="MeshInstance3D" parent="Mesh" unique_id=1101764011]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2164783, -0.4064786, 3.4120734)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_b0pyf")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D11" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="Mesh" unique_id=434426778]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 1.2164783, -0.4064786, 3.4120734)
 shape = SubResource("ConcavePolygonShape3D_k88sb")
 
-[node name="Hold_019" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_019" type="MeshInstance3D" parent="Mesh" unique_id=1910588160]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 0.85336214, 0.9229491, 5.321188)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_0xbsp")
-skeleton = NodePath("")
 
-[node name="Hold_020" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_020" type="MeshInstance3D" parent="Mesh" unique_id=585330849]
 transform = Transform3D(2.3841858e-07, -1.6774428, 0, 0, 0, -1, 1, 3.9993353e-07, 0, 1.072969, 0.23040727, 5.3177357)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_n5mqq")
-skeleton = NodePath("")
 
-[node name="Hold_025" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_025" type="MeshInstance3D" parent="Mesh" unique_id=1008588427]
 transform = Transform3D(2.3841858e-07, -1.6774428, 0, 0, 0, -1, 1, 3.9993353e-07, 0, 1.072969, 0.23040727, 1.6761677)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_1a411")
-skeleton = NodePath("")
 
-[node name="Hold_026" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_026" type="MeshInstance3D" parent="Mesh" unique_id=1473318782]
 transform = Transform3D(3.5762787e-07, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 3.5762787e-07, 0.85336214, 0.9229491, 1.6765339)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_iuxdd")
-skeleton = NodePath("")
 
-[node name="Seat_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_001" type="MeshInstance3D" parent="Mesh" unique_id=929804465]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.126734, -0.40647864, -7.8802953)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_leo6c")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Mesh" unique_id=1106930573]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.126734, -0.40647864, -7.8802953)
 shape = SubResource("ConcavePolygonShape3D_p7nyc")
 
-[node name="Seat_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_002" type="MeshInstance3D" parent="Mesh" unique_id=1648955971]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.195573, -0.44456124, -7.974668)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_cerem")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D5" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Mesh" unique_id=513344881]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.195573, -0.44456124, -7.974668)
 shape = SubResource("ConcavePolygonShape3D_ibqv0")
 
-[node name="Seat_003" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_003" type="MeshInstance3D" parent="Mesh" unique_id=1770540519]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.1267331, -0.40647864, 3.6369772)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_ql0d0")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D6" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Mesh" unique_id=1638757266]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.1267331, -0.40647864, 3.6369772)
 shape = SubResource("ConcavePolygonShape3D_qduqx")
 
-[node name="Seat_004" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_004" type="MeshInstance3D" parent="Mesh" unique_id=1876944374]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.195572, -0.44456124, 3.5426044)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_wn4h8")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D7" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="Mesh" unique_id=1582397628]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.195572, -0.44456124, 3.5426044)
 shape = SubResource("ConcavePolygonShape3D_2nx5n")
 
-[node name="Seat_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_005" type="MeshInstance3D" parent="Mesh" unique_id=78189870]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.1955725, -0.44456124, -2.2522292)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_glk1q")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D8" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="Mesh" unique_id=1856169696]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.1955725, -0.44456124, -2.2522292)
 shape = SubResource("ConcavePolygonShape3D_j0w17")
 
-[node name="Seat_014" type="MeshInstance3D" parent="Mesh"]
+[node name="Seat_014" type="MeshInstance3D" parent="Mesh" unique_id=200025217]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.1267335, -0.40647864, -2.1578565)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_e6yj8")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D9" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="Mesh" unique_id=986212443]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -1.1267335, -0.40647864, -2.1578565)
 shape = SubResource("ConcavePolygonShape3D_tbajp")
 
-[node name="Hold_001" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_001" type="MeshInstance3D" parent="Mesh" unique_id=237300958]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.76361763, 0.9229491, -6.144756)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_tvuxk")
-skeleton = NodePath("")
 
-[node name="Hold_002" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_002" type="MeshInstance3D" parent="Mesh" unique_id=675787640]
 transform = Transform3D(0, 1.6774428, 0, 0, 0, -1, -1, 0, 0, -0.9832245, 0.23040727, -6.1443896)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_s0hdf")
-skeleton = NodePath("")
 
-[node name="Hold_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_005" type="MeshInstance3D" parent="Mesh" unique_id=465279394]
 transform = Transform3D(0, 1.6774428, 0, 0, 0, -1, -1, 0, 0, -0.9832238, 0.23040727, 1.7313147)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_ve5ei")
-skeleton = NodePath("")
 
-[node name="Hold_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_006" type="MeshInstance3D" parent="Mesh" unique_id=1117291586]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.7636169, 0.9229491, 1.7278624)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_gjw4y")
-skeleton = NodePath("")
 
-[node name="Hold_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_007" type="MeshInstance3D" parent="Mesh" unique_id=1493441981]
 transform = Transform3D(0, 1.6774428, 0, 0, 0, -1, -1, 0, 0, -0.98322475, 0.23040727, -9.785957)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_mimx7")
-skeleton = NodePath("")
 
-[node name="Hold_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_008" type="MeshInstance3D" parent="Mesh" unique_id=1223089060]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.763618, 0.9229491, -9.78941)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_e0wb1")
-skeleton = NodePath("")
 
-[node name="Hold_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_009" type="MeshInstance3D" parent="Mesh" unique_id=1853492326]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.7636175, 0.9229491, -4.0669713)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_vw0ly")
-skeleton = NodePath("")
 
-[node name="Hold_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_010" type="MeshInstance3D" parent="Mesh" unique_id=196296804]
 transform = Transform3D(0, 1.6774428, 0, 0, 0, -1, -1, 0, 0, -0.9832243, 0.23040727, -4.063519)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_i8dsl")
-skeleton = NodePath("")
 
-[node name="Hold_011" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_011" type="MeshInstance3D" parent="Mesh" unique_id=459390465]
 transform = Transform3D(0, 1.6774428, 0, 0, 0, -1, -1, 0, 0, -0.98322403, 0.23040727, -0.42195085)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_epthg")
-skeleton = NodePath("")
 
-[node name="Hold_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_012" type="MeshInstance3D" parent="Mesh" unique_id=1818988758]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.76361716, 0.9229491, -0.42231706)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_anvs5")
-skeleton = NodePath("")
 
-[node name="Hold_027" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_027" type="MeshInstance3D" parent="Mesh" unique_id=123313594]
 transform = Transform3D(0, 1.6774428, 0, 0, 0, -1, -1, 0, 0, -0.98322344, 0.23040727, 5.3728824)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_nvqdg")
-skeleton = NodePath("")
 
-[node name="Hold_028" type="MeshInstance3D" parent="Mesh"]
+[node name="Hold_028" type="MeshInstance3D" parent="Mesh" unique_id=1200079321]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -0.7636167, 0.9229491, 5.372516)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_lufpq")
-skeleton = NodePath("")
 
-[node name="Sphere_005" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_005" type="MeshInstance3D" parent="Mesh" unique_id=269273743]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, 0.5224166)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_seiam")
-skeleton = NodePath("")
 
-[node name="Sphere_006" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_006" type="MeshInstance3D" parent="Mesh" unique_id=1509114472]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, -2.2015817)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_4mmuu")
-skeleton = NodePath("")
 
-[node name="Sphere_007" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_007" type="MeshInstance3D" parent="Mesh" unique_id=1631296002]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, -5.0039687)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_wrtl5")
-skeleton = NodePath("")
 
-[node name="Sphere_008" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_008" type="MeshInstance3D" parent="Mesh" unique_id=2082495999]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, -8.002327)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_4fxfj")
-skeleton = NodePath("")
 
-[node name="Sphere_009" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_009" type="MeshInstance3D" parent="Mesh" unique_id=1028269128]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, -11.634689)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_e1r6q")
-skeleton = NodePath("")
 
-[node name="Sphere_010" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_010" type="MeshInstance3D" parent="Mesh" unique_id=793340329]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, 3.4347036)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_8ddv8")
-skeleton = NodePath("")
 
-[node name="Sphere_011" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_011" type="MeshInstance3D" parent="Mesh" unique_id=1783607536]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, 6.685629)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_nnh3j")
-skeleton = NodePath("")
 
-[node name="Sphere_012" type="MeshInstance3D" parent="Mesh"]
+[node name="Sphere_012" type="MeshInstance3D" parent="Mesh" unique_id=2039324671]
 transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 0, 2.6604493, -13.668089)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_ms8mt")
-skeleton = NodePath("")
 
-[node name="Door_018" type="MeshInstance3D" parent="Mesh"]
+[node name="Door_018" type="MeshInstance3D" parent="Mesh" unique_id=2031333255]
 transform = Transform3D(0, 1, 5.9604645e-08, -5.9604645e-08, 0, -1, -1, 5.9604645e-08, 0, -0.06737712, -0.0052924044, -12.811257)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_rvgmc")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Mesh" unique_id=878422090]
 transform = Transform3D(0, 1, 5.9604645e-08, -5.9604645e-08, 0, -1, -1, 5.9604645e-08, 0, -0.06737712, -0.0052924044, -12.811257)
 shape = SubResource("ConcavePolygonShape3D_h7mu8")
 
-[node name="MetrowagonA_wagon" type="MeshInstance3D" parent="Mesh"]
+[node name="MetrowagonA_wagon" type="MeshInstance3D" parent="Mesh" unique_id=967854248]
 transform = Transform3D(0, 5.9604645e-08, 1, -1, 0, 5.9604645e-08, -5.9604645e-08, -1, 0, 0.042259235, 0.48207638, -15.196365)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_k1smm")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="Mesh"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Mesh" unique_id=287453823]
 transform = Transform3D(0, 5.9604645e-08, 1, -1, 0, 5.9604645e-08, -5.9604645e-08, -1, 0, 0.042259235, 0.48207638, -15.196365)
 shape = SubResource("ConcavePolygonShape3D_foxsx")
 
-[node name="Cube" type="MeshInstance3D" parent="Mesh"]
+[node name="Cube" type="MeshInstance3D" parent="Mesh" unique_id=1762510956]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0.042259235, 0.48207638, -15.196365)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_sirc4")
-skeleton = NodePath("")
 
 [connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]

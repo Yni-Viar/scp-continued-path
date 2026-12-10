@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c3h7jeiotqtdf"]
+
+[ext_resource type="Texture2D" uid="uid://d3usg6x06hab7" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/YniDeer_Object_8_base.png" id="1_ej8us"]
+[ext_resource type="Texture2D" uid="uid://d2lkwyocnm4dk" path="res://Assets/ExternalModels/Deer_CCBY/Head_normal.png" id="2_7pf80"]
+
+[resource]
+resource_name = "Head"
+cull_mode = 2
+albedo_texture = ExtResource("1_ej8us")
+roughness = 0.6
+emission_enabled = true
+emission_texture = ExtResource("1_ej8us")
+normal_enabled = true
+normal_texture = ExtResource("2_7pf80")
+metadata/_gltf_primary_texture_coord = 0

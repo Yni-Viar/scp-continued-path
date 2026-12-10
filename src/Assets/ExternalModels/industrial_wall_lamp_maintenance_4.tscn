@@ -68,17 +68,16 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="industrial_wall_lamp" type="Node3D"]
+[node name="industrial_wall_lamp" type="Node3D" unique_id=553264880]
 script = ExtResource("1_mq4t0")
 
-[node name="industrial_wall_lamp" type="MeshInstance3D" parent="."]
+[node name="industrial_wall_lamp" type="MeshInstance3D" parent="." unique_id=1723346151]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 lod_bias = 0.75
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_6sixt")
-skeleton = NodePath("")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="."]
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1816676943]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.12309)
 visible = false
 light_color = Color(0.92737734, 0.71097314, 0.5622785, 1)

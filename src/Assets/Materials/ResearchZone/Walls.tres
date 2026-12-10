@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://bx6svntie8yke"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bx6svntie8yke"]
 
 [ext_resource type="Texture2D" uid="uid://d53vxit130ft" path="res://Assets/Materials/TextureLibraries/PolyHaven_CC0/beige_wall_001_nor_gl_2k.png" id="1_vtyhy"]
 [ext_resource type="Texture2D" uid="uid://c6d3n413xkjsk" path="res://Assets/Materials/TextureLibraries/PolyHaven_CC0/beige_wall_001_rough_2k.png" id="2_vmvpo"]

@@ -9,7 +9,7 @@ on:
 # Parts used from Git-Xet project and is licensed under Apache License 2.0
 
 env:
-  GODOT_VERSION: 4.7.1
+  GODOT_VERSION: 4.8
   EXPORT_NAME: SCP
   PROJECT_PATH: src
 
@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -47,7 +47,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -75,7 +75,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -101,7 +101,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -114,7 +114,7 @@ jobs:
           mkdir -v -p build/linux-arm64
           EXPORT_DIR="$(readlink -f build)"
           cd $PROJECT_PATH
-          godot --headless --verbose --export-release "Linux arm64" "$EXPORT_DIR/linux-arm64/$EXPORT_NAME.x86_64"
+          godot --headless --verbose --export-release "Linux arm64" "$EXPORT_DIR/linux-arm64/$EXPORT_NAME.arm64"
           rm -f $EXPORT_DIR/linux-arm64/$EXPORT_NAME.full.pck.bak
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
@@ -127,7 +127,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4

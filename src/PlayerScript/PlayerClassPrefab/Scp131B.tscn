@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://fsrpfy4sn0vd"]
+[gd_scene format=3 uid="uid://fsrpfy4sn0vd"]
 
 [ext_resource type="Script" uid="uid://de3l6v84anoym" path="res://PlayerScript/PlayerClassScript/Scp131PuppetScript.gd" id="1_8n2pv"]
 
-[node name="Puppet" type="Node3D" groups=["CustomizablePuppet", "Scp131", "SinglePuppet"]]
+[node name="Puppet" type="Node3D" unique_id=1736711154 groups=["CustomizablePuppet", "Scp131", "SinglePuppet"]]
 script = ExtResource("1_8n2pv")
 single_type_per_group = true
 single_type_group_name = "Scp131"
@@ -18,7 +18,7 @@ armature_name = ""
 enable_vision_scan = true
 vision_class_detect = Array[int]([2])
 
-[node name="Achievement" type="VisibleOnScreenNotifier3D" parent="."]
+[node name="Achievement" type="VisibleOnScreenNotifier3D" parent="." unique_id=1995803968]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1145895, -0.050662994)
 aabb = AABB(-0.42323288, -1.113152, -0.41636354, 0.84646577, 2.226304, 0.8327271)
 

@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://c2qhqodm5rcay"]
+[gd_scene format=3 uid="uid://c2qhqodm5rcay"]
 
 [ext_resource type="Script" uid="uid://du3hvnec2ql5j" path="res://PlayerScript/PlayerClassScript/Scp080PuppetScript.gd" id="1_1bmh5"]
 [ext_resource type="Shader" uid="uid://bfo7rf43jxd81" path="res://Shaders/Scp080Shader/Scp080Shader.gdshader" id="2_8tw2q"]
@@ -28,18 +28,17 @@ height = 2.6
 radius = 0.6
 height = 2.8
 
-[node name="Puppet" type="Node3D"]
+[node name="Puppet" type="Node3D" unique_id=1296231909]
 script = ExtResource("1_1bmh5")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=412598302]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3045787, 0)
 mesh = SubResource("CapsuleMesh_lnmrj")
-skeleton = NodePath("")
 
-[node name="Scp080TouchTrigger" type="Area3D" parent="."]
+[node name="Scp080TouchTrigger" type="Area3D" parent="." unique_id=933528202]
 collision_layer = 3
 collision_mask = 3
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scp080TouchTrigger"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scp080TouchTrigger" unique_id=1591374110]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3037436, 0)
 shape = SubResource("CapsuleShape3D_8tw2q")

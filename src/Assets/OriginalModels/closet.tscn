@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=4 uid="uid://dwvjvm78gm8b"]
+[gd_scene format=4 uid="uid://dwvjvm78gm8b"]
 
 [ext_resource type="Material" uid="uid://dxak7gxn6yyjf" path="res://Assets/Materials/Wood.tres" id="1_ir87j"]
 
@@ -155,26 +155,23 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_7ettn")
 
-[node name="Closet" type="StaticBody3D"]
+[node name="Closet" type="StaticBody3D" unique_id=1727367395]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1161053800]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00012207, 1.48595, -0.0396118)
 shape = SubResource("BoxShape3D_afriu")
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=66444621]
 transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0, 0, 0)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_c1q16")
-skeleton = NodePath("")
 
-[node name="Cube_001" type="MeshInstance3D" parent="."]
+[node name="Cube_001" type="MeshInstance3D" parent="." unique_id=2028717941]
 transform = Transform3D(0.954784, 0, 0, 0, 0, -1, 0, 1, 0, 0.0328149, 0, 0)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_pomsk")
-skeleton = NodePath("")
 
-[node name="Cube_004" type="MeshInstance3D" parent="."]
+[node name="Cube_004" type="MeshInstance3D" parent="." unique_id=1299824279]
 transform = Transform3D(0.948323, 0, 0, 0, 0, -1, 0, 1, 0, -0.0437738, 0, 0)
 visibility_range_end = 128.0
 mesh = SubResource("ArrayMesh_3dqx4")
-skeleton = NodePath("")

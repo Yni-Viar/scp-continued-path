@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dk3f1o3r2jff6"]
+[gd_scene format=3 uid="uid://dk3f1o3r2jff6"]
 
 [ext_resource type="Script" uid="uid://usq652j31sf" path="res://addons/PCKManager/assets/pck_manager.gd" id="1_erdk0"]
 [ext_resource type="Script" uid="uid://yfogjqhutgm8" path="res://addons/PCKManager/assets/pck_inspector.gd" id="2_wot75"]
 
-[node name="PCKManager" type="Control"]
+[node name="PCKManager" type="Control" unique_id=1916706261]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -14,7 +14,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_erdk0")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=753563248]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -26,102 +26,102 @@ theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 
-[node name="TabContainer" type="TabContainer" parent="MarginContainer"]
+[node name="TabContainer" type="TabContainer" parent="MarginContainer" unique_id=1351128816]
 layout_mode = 2
 current_tab = 0
 
-[node name="PCK Splitter" type="HBoxContainer" parent="MarginContainer/TabContainer"]
+[node name="PCK Splitter" type="HBoxContainer" parent="MarginContainer/TabContainer" unique_id=2086192352]
 layout_mode = 2
 metadata/_tab_index = 0
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter"]
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter" unique_id=643120714]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer2"]
+[node name="Label" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer2" unique_id=1361595050]
 layout_mode = 2
 text = "Select folders to exclude from the main PCK"
 
-[node name="DLCFileTree" type="Tree" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer2"]
+[node name="DLCFileTree" type="Tree" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer2" unique_id=706442942]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 allow_reselect = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter" unique_id=1382219904]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Label" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer"]
+[node name="Label" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer" unique_id=1827778597]
 layout_mode = 2
 text = "Map selected folders to seperate PCKs"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer" unique_id=2125528788]
 visible = false
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer/HBoxContainer"]
+[node name="Label" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer/HBoxContainer" unique_id=402136410]
 layout_mode = 2
 text = "export-path:"
 
-[node name="ExportPath" type="LineEdit" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer/HBoxContainer"]
+[node name="ExportPath" type="LineEdit" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer/HBoxContainer" unique_id=1583697830]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="KeepFullPCK" type="CheckBox" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer"]
+[node name="KeepFullPCK" type="CheckBox" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer" unique_id=1985211672]
 unique_name_in_owner = true
 layout_mode = 2
 button_pressed = true
 text = "Keep full PCK as <export>.full.pck.bak"
 
-[node name="DLCFiles" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer"]
+[node name="DLCFiles" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer" unique_id=1020173006]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="InfoText" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer"]
+[node name="InfoText" type="Label" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer" unique_id=1042259855]
 custom_minimum_size = Vector2(25, 25)
 layout_mode = 2
 text = "Make sure to enable export/split_pcks in the export settings. The selected folders will be removed from the main PCK and put into their own PCK. The PCKLoader autoload will load every PCK in the execution path (recursively)."
 autowrap_mode = 3
 
-[node name="SavePCKFileCfgs" type="Button" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer"]
+[node name="SavePCKFileCfgs" type="Button" parent="MarginContainer/TabContainer/PCK Splitter/VBoxContainer" unique_id=346123988]
 visible = false
 layout_mode = 2
 text = "Save"
 
-[node name="PCK Inspector" type="HBoxContainer" parent="MarginContainer/TabContainer"]
+[node name="PCK Inspector" type="HBoxContainer" parent="MarginContainer/TabContainer" unique_id=529848933]
 visible = false
 layout_mode = 2
 script = ExtResource("2_wot75")
 metadata/_tab_index = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Inspector"]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/TabContainer/PCK Inspector" unique_id=2028732103]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="OpenFolder" type="Button" parent="MarginContainer/TabContainer/PCK Inspector/VBoxContainer"]
+[node name="OpenFolder" type="Button" parent="MarginContainer/TabContainer/PCK Inspector/VBoxContainer" unique_id=1802068295]
 layout_mode = 2
 text = "Open Folder"
 
-[node name="PCKFiles" type="Tree" parent="MarginContainer/TabContainer/PCK Inspector/VBoxContainer"]
+[node name="PCKFiles" type="Tree" parent="MarginContainer/TabContainer/PCK Inspector/VBoxContainer" unique_id=1900165614]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="BoxContainer" type="BoxContainer" parent="MarginContainer/TabContainer/PCK Inspector"]
+[node name="BoxContainer" type="BoxContainer" parent="MarginContainer/TabContainer/PCK Inspector" unique_id=1798767027]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="PCKFileInfo" type="TextEdit" parent="MarginContainer/TabContainer/PCK Inspector/BoxContainer"]
+[node name="PCKFileInfo" type="TextEdit" parent="MarginContainer/TabContainer/PCK Inspector/BoxContainer" unique_id=559438513]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 placeholder_text = "Select file"
 editable = false
 
-[node name="FileDialog" type="FileDialog" parent="MarginContainer/TabContainer/PCK Inspector"]
+[node name="FileDialog" type="FileDialog" parent="MarginContainer/TabContainer/PCK Inspector" unique_id=1878857295]
 title = "Open a Directory"
 ok_button_text = "Select Current Folder"
 file_mode = 2

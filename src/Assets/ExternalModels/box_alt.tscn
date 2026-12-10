@@ -55,23 +55,21 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="box" type="StaticBody3D"]
+[node name="box" type="StaticBody3D" unique_id=1237791596]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=216176552]
 shape = SubResource("BoxShape3D_tmf2e")
 
-[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="."]
+[node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=712368780]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 height = 2.0
 vertices = PackedVector3Array(0.994607, 0, -0.998462, 1.00232, 0, 1.01388, -1.01003, 0, 1.01388, -1.01003, 0, -0.990752)
 affect_navigation_mesh = true
 
-[node name="wooden_crate_lid_01" type="MeshInstance3D" parent="."]
+[node name="wooden_crate_lid_01" type="MeshInstance3D" parent="." unique_id=491908565]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, -0.98924094, 0)
 mesh = SubResource("ArrayMesh_1q65t")
-skeleton = NodePath("")
 
-[node name="wooden_crate_01" type="MeshInstance3D" parent="."]
+[node name="wooden_crate_01" type="MeshInstance3D" parent="." unique_id=38501285]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, -0.98924094, 0)
 mesh = SubResource("ArrayMesh_d4pcf")
-skeleton = NodePath("")

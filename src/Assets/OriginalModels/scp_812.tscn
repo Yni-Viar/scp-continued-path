@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=4 uid="uid://7m1jswp3ru21"]
+[gd_scene format=4 uid="uid://7m1jswp3ru21"]
 
 [ext_resource type="Texture2D" uid="uid://dicxev7kltdmq" path="res://Assets/OriginalModels/Scp812/Scp812_Cube_001_base.png" id="4_8tb7v"]
 [ext_resource type="Texture2D" uid="uid://c77dxgkqenfly" path="res://Assets/OriginalModels/Scp812/Metal053C_2K-PNG_Color_Dark_Red.png" id="4_h7gxb"]
@@ -88,43 +88,40 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="Scp812" type="StaticBody3D"]
+[node name="Scp812" type="StaticBody3D" unique_id=575033936]
 transform = Transform3D(0.9999991, 0, 0, 0, 1, 0, 0, 0, 0.9999991, 0, 0, 0)
 
-[node name="Cube_001" type="MeshInstance3D" parent="."]
+[node name="Cube_001" type="MeshInstance3D" parent="." unique_id=1223225785]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_0igcr")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=407846351]
 shape = SubResource("ConcavePolygonShape3D_ndyrw")
 
-[node name="Cube_004" type="MeshInstance3D" parent="."]
+[node name="Cube_004" type="MeshInstance3D" parent="." unique_id=678625713]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.94933, 0, 1.62295)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_h7gxb")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Cube_004"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_004" unique_id=897287130]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0360451, 0, -0.779652)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_004/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_004/StaticBody3D" unique_id=495292657]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00294495, 0.0114746, -0.00146484)
 shape = SubResource("BoxShape3D_h7gxb")
 
-[node name="Cube_005" type="MeshInstance3D" parent="."]
+[node name="Cube_005" type="MeshInstance3D" parent="." unique_id=971239714]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.97316, 0, -1.59911)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_ndyrw")
-skeleton = NodePath("")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Cube_005"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_005" unique_id=367183757]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0383353, 0, 0.784272)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_005/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_005/StaticBody3D" unique_id=1386693262]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00294495, 0.0114746, -0.00146484)
 shape = SubResource("BoxShape3D_h7gxb")
 
-[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1385352322]
 transform = Transform3D(1.0000008, 0, 0, 0, 1, 0, 0, 0, 1.0000008, -6.276, 0, 0)
 max_distance = 64.0

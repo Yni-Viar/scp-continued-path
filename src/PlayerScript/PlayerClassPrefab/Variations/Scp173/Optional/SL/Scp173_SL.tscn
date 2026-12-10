@@ -56,4 +56,3 @@ shadow_mesh = SubResource("ArrayMesh_hxq4k")
 [node name="Matthew" type="MeshInstance3D" parent="." unique_id=912823271]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.25, 0)
 mesh = SubResource("ArrayMesh_7ww60")
-skeleton = NodePath("")

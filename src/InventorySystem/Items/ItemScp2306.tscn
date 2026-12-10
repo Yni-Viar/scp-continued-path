@@ -118,12 +118,10 @@ transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 [node name="Cube_002" type="MeshInstance3D" parent="Mesh" unique_id=1705725206]
 transform = Transform3D(0.683414, 0, -0.7300311, 0, 1, 0, 0.7300311, 0, 0.683414, 0, 0, 0)
 mesh = SubResource("ArrayMesh_q8mnw")
-skeleton = NodePath("")
 
 [node name="Cube" type="MeshInstance3D" parent="Mesh" unique_id=1941460128]
 transform = Transform3D(0.3345722, 0, 0, 0, 1, 0, 0, 0, 1, 0.0064446926, 0, 0.0022486895)
 mesh = SubResource("ArrayMesh_ow0xf")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1848325885]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.1552734e-05, 3.0517578e-05, 0.010253906)

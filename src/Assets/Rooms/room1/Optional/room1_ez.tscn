@@ -8,7 +8,6 @@
 [ext_resource type="Material" uid="uid://drdixxgiv4gv4" path="res://Assets/Materials/ResearchZone/Ceiling.tres" id="4_2815l"]
 [ext_resource type="Material" uid="uid://cghjsdm6328ko" path="res://Assets/Materials/ResearchZone/Floor.tres" id="5_auprv"]
 [ext_resource type="PackedScene" uid="uid://d2lho474tfbe4" path="res://Assets/OriginalModels/table.tscn" id="6_druik"]
-[ext_resource type="LightmapGIData" uid="uid://chc2qomjklune" path="res://Assets/Rooms/room1/Optional/Lm/room1_ez.lmbake" id="8_2815l"]
 [ext_resource type="Script" uid="uid://cht8u13ej0wfa" path="res://Scripts/RoomMesh.gd" id="9_1e50j"]
 [ext_resource type="FontFile" uid="uid://c5notad62nmgy" path="res://Assets/Fonts/SansNormalcy/Normalcy-v0.1.7.otf" id="10_mcmt4"]
 [ext_resource type="Script" uid="uid://bufye8a550ay6" path="res://Scripts/Triggers/ElevatorTrigger.gd" id="10_wjqx8"]
@@ -255,9 +254,11 @@ destination_point = "/root/Game/FacilityGenerator/room1_ez/RzElevPoint1"
 up_helper_point = "/root/Game/FacilityGenerator/room1_ez/RzElevPoint2"
 metadata/_custom_type_script = "uid://7ag6n6s5rw1m"
 
-[node name="room1_ez" type="StaticBody3D" unique_id=2056840571]
+[node name="room1_ez" type="StaticBody3D" unique_id=2056840571 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_ig11j")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cube")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://chc2qomjklune"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1199920579]
 navigation_mesh = SubResource("NavigationMesh_auprv")
@@ -276,19 +277,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.055664, 4.057064, 1.955409)
 [node name="site19_wall_cb_modern" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=1603504713]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1650767, -1.1937386, 7.656159)
 mesh = SubResource("ArrayMesh_gcdxs")
-skeleton = NodePath("")
 
 [node name="Cube" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=2056319992]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86066204, 0)
 mesh = SubResource("ArrayMesh_ig11j")
-skeleton = NodePath("")
 script = ExtResource("9_1e50j")
 scp_649_floor_index = 2
 
 [node name="site19_wall_cb_modern_001" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=483246389]
 transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -4.6509514, -1.1937386, -7.668004)
 mesh = SubResource("ArrayMesh_kygly")
-skeleton = NodePath("")
 
 [node name="DebugLights" type="Node3D" parent="." unique_id=1567108871]
 visible = false
@@ -379,12 +377,10 @@ libraries/ = SubResource("AnimationLibrary_rl2fh")
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=315779500 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 2.0
 directional = true
+specular_intensity = 1.0
 interior = true
 texel_scale = 0.5
-light_data = ExtResource("8_2815l")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1206284648]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1650767, -1.1937386, 7.656159)

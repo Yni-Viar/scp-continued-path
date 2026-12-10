@@ -11,6 +11,7 @@ var settings_key: Dictionary[String, String] = {
 	"PM": "photomode",
 	"MF": "move_forward",
 	"MB": "move_backward",
+	"P": "take_screenshot"
 }
 var listen_to_keybind: bool = false
 var current_setting_to_change: int = -1
@@ -80,4 +81,10 @@ func _on_mf_button_pressed() -> void:
 func _on_mb_button_pressed() -> void:
 	listen_to_keybind = true
 	$MBButton.text = "KEY_LISTENING"
+	current_setting_to_change = 7
+
+
+func _on_p_button_pressed() -> void:
+	listen_to_keybind = true
+	$PButton.text = "KEY_LISTENING"
 	current_setting_to_change = 7

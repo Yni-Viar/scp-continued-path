@@ -75,7 +75,6 @@ transform = Transform3D(-0.156, 0, -2.3555346e-08, 0, 0.156, 0, 2.3555346e-08, 0
 [node name="Body_1_0" type="MeshInstance3D" parent="Mesh" unique_id=1711457881]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002641818, 1.1795182, -0.2045065)
 mesh = SubResource("ArrayMesh_jj350")
-skeleton = NodePath("")
 script = ExtResource("2_yiwf5")
 christmas_material = Array[Material]([ExtResource("3_6qqmx")])
 halloween_material = Array[Material]([ExtResource("4_b3a5e")])
@@ -83,7 +82,6 @@ halloween_material = Array[Material]([ExtResource("4_b3a5e")])
 [node name="Eye_1_0" type="MeshInstance3D" parent="Mesh" unique_id=498215124]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002641818, 1.1795183, 0.3384592)
 mesh = SubResource("ArrayMesh_3tcxd")
-skeleton = NodePath("")
 script = ExtResource("2_yiwf5")
 christmas_material = Array[Material]([ExtResource("3_6qqmx")])
 halloween_material = Array[Material]([ExtResource("4_b3a5e")])
@@ -92,4 +90,3 @@ halloween_material = Array[Material]([ExtResource("4_b3a5e")])
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002641818, 1.1795182, -0.15795629)
 visible = false
 mesh = SubResource("ArrayMesh_7epek")
-skeleton = NodePath("")

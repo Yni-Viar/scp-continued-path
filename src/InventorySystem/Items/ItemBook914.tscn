@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=4 uid="uid://ba08oo8adckju"]
+[gd_scene format=4 uid="uid://ba08oo8adckju"]
 
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_fqnk3"]
 [ext_resource type="Texture2D" uid="uid://mu6r24dfprfj" path="res://Assets/OriginalModels/ItemBook914/book_scp914_base.png" id="1_xqq6k"]
@@ -61,19 +61,18 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_q3lqo")
 
-[node name="Book914" type="RigidBody3D" groups=["ImportantItem", "Item"]]
+[node name="Book914" type="RigidBody3D" unique_id=1403811532 groups=["ImportantItem", "Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_fqnk3")
 item_id = 5
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=282116528]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.000335693, 3.05176e-05, 0.000976563)
 shape = SubResource("BoxShape3D_q0vhq")
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1272282184]
 transform = Transform3D(0.402611, 0, 0, 0, 0.402611, 0, 0, 0, 0.402611, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_xqq6k")
-skeleton = NodePath("")

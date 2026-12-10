@@ -16,7 +16,6 @@
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="18_mvo7x"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="19_x2bed"]
 [ext_resource type="Texture2D" uid="uid://cxsu6u5817sx2" path="res://Assets/ExternalModels/Tex/bientot.png" id="20_ck86r"]
-[ext_resource type="LightmapGIData" uid="uid://cdl445vwtha8d" path="res://Assets/Rooms/room1/Optional/Lm/mt_cont1_791_812.lmbake" id="20_dgdjd"]
 [ext_resource type="PackedScene" uid="uid://0hcy8vda587t" path="res://Assets/ExternalModels/pumpkin.tscn" id="20_f63vr"]
 [ext_resource type="AudioStream" uid="uid://clpkm2wuemv4j" path="res://Sounds/Environment/Scp812/ivolipa__small_waterfall_on_river_mirna.ogg" id="21_cpv4u"]
 [ext_resource type="PackedScene" uid="uid://ba5yqm14e80mx" path="res://addons/godette_plush/godette_plush.tscn" id="21_d2mx2"]
@@ -202,9 +201,11 @@ albedo_texture = ExtResource("20_ck86r")
 [sub_resource type="QuadMesh" id="QuadMesh_cpv4u"]
 material = SubResource("StandardMaterial3D_lfmvw")
 
-[node name="cont1_812" type="StaticBody3D" unique_id=939665775 groups=["cont1_791", "cont1_812"]]
+[node name="cont1_812" type="StaticBody3D" unique_id=939665775 node_paths=PackedStringArray("lightmap_gi") groups=["cont1_791", "cont1_812"]]
 script = ExtResource("1_d2mx2")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cube")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://cdl445vwtha8d"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=296727501]
 navigation_mesh = SubResource("NavigationMesh_6571d")
@@ -362,7 +363,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -13.
 [node name="Cube" type="MeshInstance3D" parent="NavigationRegion3D" unique_id=2085251241]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.81052, 0)
 mesh = SubResource("ArrayMesh_vligh")
-skeleton = NodePath("")
 script = ExtResource("14_d2mx2")
 scp_649_floor_index = 2
 
@@ -419,10 +419,10 @@ visible = false
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=1511425193 groups=["Lightmap"]]
 quality = 0
-bounces = 2
-bounce_indirect_energy = 2.0
-texel_scale = 0.25
-light_data = ExtResource("20_dgdjd")
+directional = true
+specular_intensity = 1.0
+interior = true
+texel_scale = 0.5
 
 [node name="ReflectionProbe" type="ReflectionProbe" parent="." unique_id=2046490948 groups=["ReflectionProbe"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.271851, -7.692878, -6.26819)

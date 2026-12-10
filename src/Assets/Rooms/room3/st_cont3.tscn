@@ -8,7 +8,6 @@
 [ext_resource type="Script" uid="uid://cht8u13ej0wfa" path="res://Scripts/RoomMesh.gd" id="6_n2aix"]
 [ext_resource type="PackedScene" uid="uid://c88xvl7f3pq8b" path="res://Assets/OriginalModels/FireExtinguisher.tscn" id="7_3j2p5"]
 [ext_resource type="PackedScene" uid="uid://cal5bx3gb2cii" path="res://Assets/ExternalModels/industrial_wall_lamp_maintenance_4.tscn" id="8_35fjv"]
-[ext_resource type="LightmapGIData" uid="uid://b6a2l6b5m7yya" path="res://Assets/Rooms/room3/Lm/mt_cont3_echoes.lmbake" id="9_sieu1"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="10_s7fgg"]
 [ext_resource type="PackedScene" uid="uid://wgwkw8qa0ag8" path="res://Assets/ExternalModels/jackolantern.tscn" id="11_66unj"]
 [ext_resource type="PackedScene" uid="uid://bnekaaeua7gso" path="res://Assets/OriginalModels/christmas_lights.tscn" id="12_b3316"]
@@ -315,9 +314,11 @@ font = ExtResource("15_f4qid")
 font_size = 32
 depth = 0.01
 
-[node name="room3" type="StaticBody3D" unique_id=188513165 groups=["st_testroom"]]
+[node name="room3" type="StaticBody3D" unique_id=188513165 node_paths=PackedStringArray("lightmap_gi") groups=["st_testroom"]]
 script = ExtResource("1_i6jg5")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/HC_room3_side/Plane_006")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://b6a2l6b5m7yya"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=914696399]
 navigation_mesh = SubResource("NavigationMesh_08alc")
@@ -331,64 +332,52 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.2658219, 0)
 [node name="Cube_042" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=276956481]
 transform = Transform3D(1.3653, 0, 0, 0, 1.3653, 0, 0, 0, 1.3653, 0, 0, 2.4661422e-06)
 mesh = SubResource("ArrayMesh_q3wql")
-skeleton = NodePath("")
 
 [node name="Cube_047" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=1069690180]
 transform = Transform3D(4.882693e-07, 0, -1.3652998, 0, 1.3653, 0, 1.3652998, 0, 4.882693e-07, -3.4132497, 0, 2.4661422e-06)
 mesh = SubResource("ArrayMesh_lvnsa")
-skeleton = NodePath("")
 
 [node name="DoorNodes_014" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=1257368381]
 transform = Transform3D(1.775955e-08, -0.0099318605, -3.5519079e-09, 1.18397e-09, 3.55191e-09, -0.0099318605, 0.0099318605, 1.775955e-08, 1.1839764e-09, -5.120177, 0, -4.8468275)
 mesh = SubResource("ArrayMesh_vbby7")
-skeleton = NodePath("")
 
 [node name="Cube_044" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=424344025]
 transform = Transform3D(1.3653, 0, 0, 0, 1.3653, 0, 0, 0, 1.3653, 0, 0, 2.4661422e-06)
 mesh = SubResource("ArrayMesh_a1tjq")
-skeleton = NodePath("")
 
 [node name="Cube_049" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=1212029688]
 transform = Transform3D(4.882693e-07, 0, 1.3652998, 0, 1.3653, 0, -1.3652998, 0, 4.882693e-07, 0, 0, 2.4661422e-06)
 mesh = SubResource("ArrayMesh_ygg7l")
-skeleton = NodePath("")
 
 [node name="Plane_006" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=8409210]
 transform = Transform3D(1.3653, 0, 0, 0, 1.3653, 0, 0, 0, 1.3653, 0, 0, 2.4661422e-06)
 mesh = SubResource("ArrayMesh_0biq1")
-skeleton = NodePath("")
 script = ExtResource("6_n2aix")
 scp_649_floor_index = 0
 
 [node name="Cube_052" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=936867805]
 transform = Transform3D(-1.3653, 0, -5.3166747e-07, 0, 1.3653, 0, 5.3166747e-07, 0, -1.3653, 3.6863115, 0, 6.826503)
 mesh = SubResource("ArrayMesh_xmfvt")
-skeleton = NodePath("")
 
 [node name="Cube_054" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=1866857164]
 transform = Transform3D(1.3653, 0, 0, 0, 1.3653, 0, 0, 0, 1.3653, 0, 0, 2.4661422e-06)
 mesh = SubResource("ArrayMesh_g5k72")
-skeleton = NodePath("")
 
 [node name="Cube_046" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=1234540104]
 transform = Transform3D(1.3653, 0, 0, 0, 1.3653, 0, 0, 0, 1.3653, 0, 0, 2.4661422e-06)
 mesh = SubResource("ArrayMesh_1e7jc")
-skeleton = NodePath("")
 
 [node name="Cube_051" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=1277802852]
 transform = Transform3D(4.882693e-07, 0, 1.3652998, 0, 1.3653, 0, -1.3652998, 0, 4.882693e-07, 0, 0, 3.4132526)
 mesh = SubResource("ArrayMesh_ybd2x")
-skeleton = NodePath("")
 
 [node name="Cube_040" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=1404405717]
 transform = Transform3D(1.3653, 0, 0, 0, 1.3653, 0, 0, 0, 1.3653, 0, 0, 0)
 mesh = SubResource("ArrayMesh_cnyql")
-skeleton = NodePath("")
 
 [node name="Cube_048" type="MeshInstance3D" parent="NavigationRegion3D/HC_room3_side" unique_id=615045042]
 transform = Transform3D(4.882693e-07, 0, 1.3652998, 0, 1.3653, 0, -1.3652998, 0, 4.882693e-07, 0, 0, 0)
 mesh = SubResource("ArrayMesh_oob2h")
-skeleton = NodePath("")
 
 [node name="Props" type="Node3D" parent="NavigationRegion3D" unique_id=353685873]
 
@@ -415,10 +404,10 @@ transform = Transform3D(-1, -8.742279e-08, 3.8213756e-15, 0, -4.37114e-08, -1, 8
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=82018457 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 1.5
-texel_scale = 0.25
-light_data = ExtResource("9_sieu1")
+directional = true
+specular_intensity = 1.0
+interior = true
+texel_scale = 0.5
 
 [node name="DebugLights" type="Node3D" parent="." unique_id=1681047017]
 visible = false
@@ -561,3 +550,12 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.57
 
 [node name="OmnidotplushV3" parent="." unique_id=1500862739 instance=ExtResource("21_3j2p5")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2.051454, -1.2591802, -5.428612)
+
+[node name="Entityspawn" type="Marker3D" parent="." unique_id=1982254664 groups=["Scp131ASpawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6861482, -0.78577095, -1.4129794)
+
+[node name="Entityspawn2" type="Marker3D" parent="." unique_id=324425913 groups=["Scp2845JSpawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8564076, -0.78577095, -0.38027906)
+
+[node name="Entityspawn3" type="Marker3D" parent="." unique_id=80060988 groups=["Scp131BSpawn"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2361693, -0.78576905, 2.6525435)

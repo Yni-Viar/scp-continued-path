@@ -6,6 +6,5 @@
 script = ExtResource("1_7ouse")
 internal_name = "task_914_exp_1"
 public_name = "TASK_914_EXP_1"
-required_group = &"Scp914"
 required_groups = Array[String](["Scp914"])
 metadata/_custom_type_script = "uid://2412583x8gql"

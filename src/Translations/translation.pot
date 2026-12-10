@@ -518,3 +518,6 @@ msgstr ""
 
 msgid "HALF_RESOLUTION_INFO"
 msgstr ""
+
+msgid "NAME"
+msgstr ""

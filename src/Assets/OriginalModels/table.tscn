@@ -58,7 +58,6 @@ shape = SubResource("BoxShape3D_ntbkr")
 transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, -0.28183186, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_25gs8")
-skeleton = NodePath("")
 
 [node name="NavigationObstacle3D" type="NavigationObstacle3D" parent="." unique_id=831614681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.02192, 0)

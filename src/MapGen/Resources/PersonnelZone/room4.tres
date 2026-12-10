@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="MapGenRoom" load_steps=4 format=3 uid="uid://doc72gxtl6efq"]
+[gd_resource type="Resource" script_class="MapGenRoom" format=3 uid="uid://doc72gxtl6efq"]
 
 [ext_resource type="Texture2D" uid="uid://xim1lq7oov63" path="res://Assets/HUD/room4.png" id="1_540xy"]
 [ext_resource type="PackedScene" uid="uid://c4akxkw3hi36x" path="res://Assets/Rooms/room4/pz_room4.tscn" id="2_540xy"]

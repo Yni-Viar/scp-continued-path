@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=4 uid="uid://dm4apurgx8m7m"]
+[gd_scene format=4 uid="uid://dm4apurgx8m7m"]
 
 [ext_resource type="Material" uid="uid://vg6s0ft4srsj" path="res://Assets/Materials/MaintenanceTunnels/Generic.tres" id="1_em72i"]
 
@@ -36,9 +36,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_tpcl1")
 
-[node name="Node3D" type="Node3D" groups=["Door"]]
+[node name="Node3D" type="Node3D" unique_id=1979847646 groups=["Door"]]
 
-[node name="Cylinder_002" type="MeshInstance3D" parent="."]
+[node name="Cylinder_002" type="MeshInstance3D" parent="." unique_id=1309825203]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.27, 0)
 mesh = SubResource("ArrayMesh_xpi1b")
-skeleton = NodePath("")

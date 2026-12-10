@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://bd35bi7840ffg"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bd35bi7840ffg"]
 
 [ext_resource type="Shader" uid="uid://d1emhwd03hdba" path="res://Shaders/SnowShader/snow.gdshader" id="1_0tglj"]
 

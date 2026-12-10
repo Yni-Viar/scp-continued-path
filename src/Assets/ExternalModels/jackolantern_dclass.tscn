@@ -45,8 +45,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_kd5mp")
 
-[node name="Pumpkin2" type="MeshInstance3D"]
+[node name="Pumpkin2" type="MeshInstance3D" unique_id=1715125221]
 transform = Transform3D(0.05, 3.0278751e-15, -1.3235262e-22, 0, -2.1855695e-09, -0.05, -3.0278751e-15, 0.05, -2.1855695e-09, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_qa2ux")
-skeleton = NodePath("")

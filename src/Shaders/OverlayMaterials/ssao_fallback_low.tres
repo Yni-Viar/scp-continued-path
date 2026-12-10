@@ -1,6 +1,6 @@
-[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://xvc6f7tchh3v"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://xvc6f7tchh3v"]
 
-[ext_resource type="Shader" path="res://Shaders/S4AO_Godot_Fallback/s4ao_inc.gdshader" id="1_6hxkd"]
+[ext_resource type="Shader" uid="uid://cgswoobj33a64" path="res://Shaders/S4AO_Godot_Fallback/s4ao_inc.gdshader" id="1_6hxkd"]
 
 [resource]
 render_priority = 0

@@ -5,7 +5,6 @@
 [ext_resource type="Resource" uid="uid://tgxe2303s02g" path="res://MapGen/Resources/ResearchZone/room2C_redux.tres" id="2_rv8qh"]
 [ext_resource type="Resource" uid="uid://dd38ave42ap1i" path="res://MapGen/Resources/ResearchZone/room2_checkpoint.tres" id="2_yy57l"]
 [ext_resource type="Resource" uid="uid://dkax2pgmsnpbr" path="res://MapGen/Resources/ResearchZone/Optional/room2C_special.tres" id="4_t7i8j"]
-[ext_resource type="Resource" uid="uid://dqdtklri5tu2" path="res://MapGen/Resources/ResearchZone/Optional/cont2C_178.tres" id="4_yy57l"]
 [ext_resource type="Resource" uid="uid://defw3e0yk60rh" path="res://MapGen/Resources/ResearchZone/room4.tres" id="5_27xd5"]
 [ext_resource type="Resource" uid="uid://fnhc6t0nwt4o" path="res://MapGen/Resources/ResearchZone/room1_redux.tres" id="7_ganj3"]
 [ext_resource type="PackedScene" uid="uid://cgwv4o2dj2tp6" path="res://Assets/Doors/empty_door.tscn" id="7_v4oww"]
@@ -35,7 +34,7 @@ hallways = Array[ExtResource("1_n7egd")]([ExtResource("13_hndsr"), ExtResource("
 hallways_single = Array[ExtResource("1_n7egd")]([ExtResource("8_t7i8j"), ExtResource("15_n7egd"), ExtResource("18_27xd5")])
 checkpoint_hallway = Array[ExtResource("1_n7egd")]([ExtResource("2_yy57l")])
 corners = Array[ExtResource("1_n7egd")]([ExtResource("2_rv8qh")])
-corners_single = Array[ExtResource("1_n7egd")]([ExtResource("4_yy57l"), ExtResource("4_t7i8j")])
+corners_single = Array[ExtResource("1_n7egd")]([ExtResource("4_t7i8j")])
 trooms = Array[ExtResource("1_n7egd")]([ExtResource("17_e72q2")])
 crossrooms = Array[ExtResource("1_n7egd")]([ExtResource("5_27xd5")])
 door_frames = Array[PackedScene]([ExtResource("1_v4oww")])

@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=4 uid="uid://c4rswab7pvvnc"]
+[gd_scene format=4 uid="uid://c4rswab7pvvnc"]
 
 [ext_resource type="Script" uid="uid://cj1asomajykvp" path="res://PlayerScript/PlayerClassScript/Outfits/Scp173Outfits.gd" id="1_jj4fc"]
 [ext_resource type="Texture2D" uid="uid://dkkj1vvr8rlvl" path="res://Assets/OriginalModels/Scp173/Scp173Statue_base.png" id="1_qreyh"]
@@ -90,7 +90,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_2ykju")
 
-[node name="Scp173Entity" type="Node3D" node_paths=PackedStringArray("mesh_to_override")]
+[node name="Scp173Entity" type="Node3D" unique_id=311360713 node_paths=PackedStringArray("mesh_to_override")]
 script = ExtResource("1_jj4fc")
 shader_material = ExtResource("4_170pv")
 regular_outfits = Array[Texture2D]([ExtResource("2_8gq43"), ExtResource("3_f6lav"), ExtResource("4_1aau7")])
@@ -98,12 +98,10 @@ christmas_outfits = Array[Texture2D]([ExtResource("5_jixg5")])
 halloween_outfits = Array[Texture2D]([ExtResource("6_pin2b")])
 mesh_to_override = NodePath("Cube")
 
-[node name="BézierCurve" type="MeshInstance3D" parent="."]
+[node name="BézierCurve" type="MeshInstance3D" parent="." unique_id=1391033924]
 transform = Transform3D(-0.0268288, 0.99964, 7.45058e-08, -0.997363, -0.0267676, -0.0674619, -0.0674376, -0.00180999, 0.997722, -0.253405, 0.592466, -0.226752)
 mesh = SubResource("ArrayMesh_w3kbh")
-skeleton = NodePath("")
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=599659658]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.939022, 0)
 mesh = SubResource("ArrayMesh_3wcpe")
-skeleton = NodePath("")

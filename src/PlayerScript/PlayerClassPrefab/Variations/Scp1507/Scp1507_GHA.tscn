@@ -104,7 +104,6 @@ transform = Transform3D(-5.518734e-08, -5.518734e-08, 1.2625393, 0, 1.2625393, 5
 
 [node name="Object_4" type="MeshInstance3D" parent="Mesh" unique_id=1202686532]
 mesh = SubResource("ArrayMesh_h6wi2")
-skeleton = NodePath("")
 script = ExtResource("4_0ifov")
 christmas_material = Array[Material]([ExtResource("5_6aijh")])
 
@@ -113,14 +112,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15336037, 0.72196877, -0.01
 
 [node name="Object_6" type="MeshInstance3D" parent="Mesh/eyeLeft_1" unique_id=1343268175]
 mesh = SubResource("ArrayMesh_535am")
-skeleton = NodePath("")
 
 [node name="eyeRight_2" type="Node3D" parent="Mesh" unique_id=682601390]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15336037, 0.72196877, 0.011205927)
 
 [node name="Object_8" type="MeshInstance3D" parent="Mesh/eyeRight_2" unique_id=279315812]
 mesh = SubResource("ArrayMesh_1vyvp")
-skeleton = NodePath("")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2069679939]
 libraries/ = SubResource("AnimationLibrary_52uto")

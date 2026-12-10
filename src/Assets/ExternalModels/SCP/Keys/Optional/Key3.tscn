@@ -52,8 +52,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_kexgj")
 
-[node name="Node3D" type="Node3D"]
+[node name="Node3D" type="Node3D" unique_id=1494702585]
 
-[node name="keys_key4_link1_keys_mat_keys1_0_003" type="MeshInstance3D" parent="."]
+[node name="keys_key4_link1_keys_mat_keys1_0_003" type="MeshInstance3D" parent="." unique_id=963690893]
 mesh = SubResource("ArrayMesh_8fywk")
-skeleton = NodePath("")

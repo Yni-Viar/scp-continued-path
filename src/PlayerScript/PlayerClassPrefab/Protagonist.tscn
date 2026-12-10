@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://wf17o2xvgdbw"]
+[gd_scene format=3 uid="uid://wf17o2xvgdbw"]
 
 [ext_resource type="Script" uid="uid://b2afn2ox8mroe" path="res://PlayerScript/PlayerClassScript/SkinnableHumanPuppetScript.gd" id="1_pgakl"]
 
-[node name="Puppet" type="Node3D"]
+[node name="Puppet" type="Node3D" unique_id=55022946]
 script = ExtResource("1_pgakl")
 torso_node_path = NodePath("HumanRig/Skeleton3D/Scientist_torso_LOD0")
 default_puppet_to_spawn = 0

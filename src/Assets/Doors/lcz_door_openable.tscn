@@ -62,7 +62,6 @@ close_door_sounds = Array[String](["res://Sounds/Door/DoorClose.ogg"])
 [node name="Cube_003" type="MeshInstance3D" parent="." unique_id=1796171387]
 visibility_range_end = 64.0
 mesh = ExtResource("2_oybyr")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_003" unique_id=1817657013]
 
@@ -73,7 +72,6 @@ shape = SubResource("ConcavePolygonShape3D_f8wcs")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.003067013, 0, 0)
 visibility_range_end = 64.0
 mesh = ExtResource("3_ir2k2")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_001" unique_id=688022724]
 
@@ -85,7 +83,6 @@ shape = SubResource("BoxShape3D_sy4vm")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003067013, 0, 0)
 visibility_range_end = 64.0
 mesh = ExtResource("4_4jolh")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_002" unique_id=1162257122]
 

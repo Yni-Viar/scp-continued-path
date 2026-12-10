@@ -16,6 +16,7 @@
 [ext_resource type="Material" uid="uid://gw1nl3f4bpjf" path="res://Shaders/OverlayMaterials/TintOverlays/Scp261KleinBottle.tres" id="12_ih07c"]
 [ext_resource type="Material" uid="uid://c2768cnm2bxyr" path="res://Shaders/OverlayMaterials/TintOverlays/Scp261Orange.tres" id="13_dlstf"]
 [ext_resource type="Material" uid="uid://bdiaj7vkautln" path="res://Shaders/OverlayMaterials/TintOverlays/Fatigue.tres" id="14_jpt06"]
+[ext_resource type="Script" uid="uid://dxgnqbgfkcfxh" path="res://addons/SimpleFreeLookCamera/camera.gd" id="17_n5xyg"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_j77eh"]
 radius = 32.0
@@ -84,6 +85,12 @@ script = ExtResource("7_831vx")
 
 [node name="LightDetector" type="Camera3D" parent="SubViewport" unique_id=1671526570]
 far = 48.0
+
+[node name="Freecam" type="Node" parent="." unique_id=321081953]
+
+[node name="FreeCamera3D" type="Camera3D" parent="Freecam" unique_id=9402675]
+far = 128.0
+script = ExtResource("17_n5xyg")
 
 [connection signal="body_entered" from="Head/Camera3D/Optimizator" to="." method="_on_optimizator_body_entered"]
 [connection signal="body_exited" from="Head/Camera3D/Optimizator" to="." method="_on_optimizator_body_exited"]

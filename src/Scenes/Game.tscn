@@ -30,8 +30,11 @@
 [ext_resource type="Texture2D" uid="uid://cia0vdqonir34" path="res://Assets/HUD/Touch/call_mtf_disabled.png" id="20_lbihj"]
 [ext_resource type="Texture2D" uid="uid://cu0ojgep33hl5" path="res://Assets/HUD/Touch/use_914.png" id="22_i0vto"]
 [ext_resource type="Texture2D" uid="uid://dgim1llh2qq3l" path="res://Assets/HUD/Touch/use_914_click.png" id="23_3jf1l"]
+[ext_resource type="Texture2D" uid="uid://op4eo0wkqi6l" path="res://Assets/HUD/Touch/photomode.png" id="24_18uti"]
 [ext_resource type="Texture2D" uid="uid://dsbo3crdre1v4" path="res://Assets/HUD/Touch/use_914_disabled.png" id="24_356ba"]
+[ext_resource type="Texture2D" uid="uid://65ljigrp8hl1" path="res://Assets/HUD/Touch/photomode_click.png" id="25_khy6b"]
 [ext_resource type="Texture2D" uid="uid://b2lonnmtkdn4e" path="res://Assets/HUD/Touch/call_elevator.png" id="26_356ba"]
+[ext_resource type="Texture2D" uid="uid://bdmmkyrppegtq" path="res://Assets/HUD/Touch/photomode_disabled.png" id="26_pti6k"]
 [ext_resource type="Texture2D" uid="uid://cx0pyayxian80" path="res://Assets/HUD/Touch/call_elevator_click.png" id="27_i4lct"]
 [ext_resource type="FontFile" uid="uid://df7jbkqjjvyuv" path="res://Assets/Fonts/Special_Elite/SpecialElite.ttf" id="29_18uti"]
 [ext_resource type="AudioStream" uid="uid://6eaqqqa6f7pc" path="res://Sounds/Music/Original/facility_drone.ogg" id="33_khs3t"]
@@ -350,6 +353,12 @@ texture_pressed = ExtResource("17_umnjm")
 texture_hover = ExtResource("16_jn8rg")
 texture_disabled = ExtResource("18_4eqlp")
 texture_focused = ExtResource("16_jn8rg")
+
+[node name="PhotoButton" type="TextureButton" parent="UI/HBoxContainer" unique_id=377798495]
+layout_mode = 2
+texture_normal = ExtResource("24_18uti")
+texture_pressed = ExtResource("25_khy6b")
+texture_disabled = ExtResource("26_pti6k")
 
 [node name="Scp914Button" type="TextureButton" parent="UI/HBoxContainer" unique_id=1794600525]
 visible = false
@@ -777,6 +786,7 @@ value = 50.0
 [connection signal="gui_input" from="UI/PlayingArea" to="UI" method="_on_playing_area_gui_input"]
 [connection signal="pressed" from="UI/HBoxContainer/InventoryButton" to="UI" method="_on_inventory_button_pressed"]
 [connection signal="pressed" from="UI/HBoxContainer/SwitchCameraButton" to="UI" method="_on_switch_camera_button_pressed"]
+[connection signal="pressed" from="UI/HBoxContainer/PhotoButton" to="UI" method="_on_photo_button_pressed"]
 [connection signal="pressed" from="UI/HBoxContainer/Scp914Button" to="UI" method="_on_scp_914_button_pressed"]
 [connection signal="pressed" from="UI/HBoxContainer/ElevatorButton" to="UI" method="_on_elevator_button_pressed"]
 [connection signal="pressed" from="UI/Back" to="UI" method="_on_back_pressed"]

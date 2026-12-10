@@ -7,7 +7,6 @@
 [ext_resource type="Material" uid="uid://cghjsdm6328ko" path="res://Assets/Materials/ResearchZone/Floor.tres" id="4_b4com"]
 [ext_resource type="FontFile" uid="uid://c5notad62nmgy" path="res://Assets/Fonts/SansNormalcy/Normalcy-v0.1.7.otf" id="5_0wjnf"]
 [ext_resource type="Script" uid="uid://cht8u13ej0wfa" path="res://Scripts/RoomMesh.gd" id="5_4mbmi"]
-[ext_resource type="LightmapGIData" uid="uid://b7rcps8m64j7l" path="res://Assets/Rooms/room2/Lm/room2_checkpoint.lmbake" id="5_invu1"]
 [ext_resource type="PackedScene" uid="uid://c4b3u0mx3bmb" path="res://Assets/ExternalModels/industrial_wall_lamp_maintenance.tscn" id="7_nb454"]
 [ext_resource type="PackedScene" uid="uid://p7fq70bvncja" path="res://Assets/ExternalModels/hanging_light_rz.tscn" id="13_ffrkr"]
 [ext_resource type="Script" uid="uid://b0s17mch0hh6s" path="res://Scripts/Seasonal/SeasonSwitcher.gd" id="15_i5e20"]
@@ -77,9 +76,11 @@ depth = 0.01
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ffrkr"]
 data = PackedVector3Array(10.0405, -2.1155, 10.226999, 10.023, 5.1301, -10.234099, 10.0405, 5.1154, 10.226999, 10.0405, -2.1155, 10.226999, 10.023, -2.1302, -10.234099, 10.023, 5.1301, -10.234099, 10.023, -2.1302, -10.234099, 4.0036, 5.1302, -10.2355995, 10.023, 5.1301, -10.234099, 10.023, -2.1302, -10.234099, 4.0036, -2.1302, -10.2355995, 4.0036, 5.1302, -10.2355995, -10.0480995, 5.1302, -10.2213, -3.9903998, -2.1302, -10.2219, -10.0480995, -2.1302, -10.2213, -10.0480995, 5.1302, -10.2213, -3.9903998, 5.1302, -10.2219, -3.9903998, -2.1302, -10.2219, -10.0503, 5.1299996, 10.258599, -10.0480995, -2.1302, -10.2213, -10.0491, -2.1288, 10.258599, -10.0503, 5.1299996, 10.258599, -10.0480995, 5.1302, -10.2213, -10.0480995, -2.1302, -10.2213, 4.0036, 5.1302, -10.2355995, 10.0405, 5.1154, 10.226999, 10.023, 5.1302, -10.234099, -3.9903998, 5.1302, -10.2219, 10.0405, 5.1154, 10.226999, 4.0036, 5.1302, -10.2355995, 10.0405, 5.1154, 10.226999, -3.9903998, 5.1302, -10.2219, -3.9907, 5.1301, 10.252999, 10.0405, 5.1154, 10.226999, -3.9907, 5.1301, 10.252999, 4.0208, 5.1154, 10.2476, -3.9907, 5.1301, 10.252999, -3.9903998, 5.1302, -10.2219, -10.0480995, 5.1302, -10.2213, -3.9907, 5.1301, 10.252999, -10.0480995, 5.1302, -10.2213, -10.0503, 5.1301, 10.258599, 10.0405, -2.1153998, 10.226999, 4.0034, -2.1302, -10.2355995, 10.023, -2.1302, -10.234099, 10.0405, -2.1153998, 10.226999, -3.9903998, -2.1302, -10.2219, 4.0034, -2.1302, -10.2355995, -3.9903998, -2.1302, -10.2219, 10.0405, -2.1153998, 10.226999, -3.9894998, -2.1288, 10.252999, -3.9894998, -2.1288, 10.252999, 10.0405, -2.1153998, 10.226999, 4.0209, -2.1153998, 10.2476, -3.9903998, -2.1302, -10.2219, -3.9894998, -2.1288, 10.252999, -10.049, -2.1288, 10.258599, -3.9903998, -2.1302, -10.2219, -10.049, -2.1288, 10.258599, -10.0480995, -2.1302, -10.2213)
 
-[node name="room2_b" type="StaticBody3D" unique_id=1546555392]
+[node name="room2_b" type="StaticBody3D" unique_id=1546555392 node_paths=PackedStringArray("lightmap_gi")]
 script = ExtResource("1_wthl7")
 mesh_paths = Array[NodePath]([NodePath("NavigationRegion3D/Cube2")])
+lightmap_gi = NodePath("LightmapGI")
+lightmap_texture = "uid://b7rcps8m64j7l"
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1071453987]
 navigation_mesh = SubResource("NavigationMesh_shvc4")
@@ -88,7 +89,6 @@ navigation_mesh = SubResource("NavigationMesh_shvc4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.860662, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_invu1")
-skeleton = NodePath("")
 script = ExtResource("5_4mbmi")
 scp_649_floor_index = 2
 
@@ -126,11 +126,10 @@ interior = true
 
 [node name="LightmapGI" type="LightmapGI" parent="." unique_id=336301914 groups=["Lightmap"]]
 quality = 0
-bounces = 1
-bounce_indirect_energy = 2.0
+directional = true
+specular_intensity = 1.0
 interior = true
 texel_scale = 0.5
-light_data = ExtResource("5_invu1")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=626132101]
 transform = Transform3D(3.01992e-07, 0, -4, 0, 4, 0, 4, 0, 3.01992e-07, 10.0068, 4.15162, 0.0379491)

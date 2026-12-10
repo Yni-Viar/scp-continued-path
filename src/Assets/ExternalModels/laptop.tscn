@@ -298,21 +298,18 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_1nxsx")
 
-[node name="laptop" type="Node3D"]
+[node name="laptop" type="Node3D" unique_id=1054619657]
 
-[node name="Cube" type="MeshInstance3D" parent="."]
+[node name="Cube" type="MeshInstance3D" parent="." unique_id=1218770941]
 transform = Transform3D(0.438153, 0, 0, 0, 0.438153, 0, 0, 0, 0.438153, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_gopu1")
-skeleton = NodePath("")
 
-[node name="Cube_001" type="MeshInstance3D" parent="Cube"]
+[node name="Cube_001" type="MeshInstance3D" parent="Cube" unique_id=1838326067]
 transform = Transform3D(1, 0, 0, 0, 0.965926, -0.258819, 0, 0.258819, 0.965926, 0, -0.254691, -0.0692988)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_uiv18")
-skeleton = NodePath("")
 
-[node name="Cube_002" type="MeshInstance3D" parent="Cube"]
+[node name="Cube_002" type="MeshInstance3D" parent="Cube" unique_id=774049507]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_rorr7")
-skeleton = NodePath("")

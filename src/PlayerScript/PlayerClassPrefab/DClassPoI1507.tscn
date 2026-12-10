@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://damp1s2u2n8k8"]
+[gd_scene format=3 uid="uid://damp1s2u2n8k8"]
 
 [ext_resource type="Script" uid="uid://b2afn2ox8mroe" path="res://PlayerScript/PlayerClassScript/SkinnableHumanPuppetScript.gd" id="1_ba2uw"]
 
-[node name="Puppet" type="Node3D" groups=["PoI1507"]]
+[node name="Puppet" type="Node3D" unique_id=1953539673 groups=["PoI1507"]]
 script = ExtResource("1_ba2uw")
 default_puppet_to_spawn = 0
 available_puppets = Dictionary[String, int]({

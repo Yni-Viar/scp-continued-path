@@ -21,6 +21,8 @@ var mtf_cooldown: float = 35.0
 var protagonist: MovableNpc
 ## Map seed public name
 var map_seed_name: String = ""
+## Player nickname (actually enables outfits for specific names)
+var player_name: String = ""
 ## Check if the game was finished
 var game_ended: bool = false
 
@@ -111,6 +113,8 @@ func apply_settings():
 			if !Settings.setting_res.reflection_probe: # || Settings.setting_res.ssr:
 				node.hide()
 			else:
+				if node.visible:
+					Console.print_warning("ReflectionProbe is shown on start! This make performance worse!")
 				node.max_distance = 56.0
 				
 				if Settings.setting_res.lighting == SettingsResource.Lighting.NONE:

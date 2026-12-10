@@ -68,7 +68,6 @@ item_id = 22
 [node name="3DCookie001_LQ-2K-PNG" type="MeshInstance3D" parent="." unique_id=689971106]
 transform = Transform3D(2, 0, 0, 0, -8.742278e-08, -2, 0, 2, -8.742278e-08, 0, 0, 0)
 mesh = SubResource("ArrayMesh_x0rws")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=446227103]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.023605347, 0)

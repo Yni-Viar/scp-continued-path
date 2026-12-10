@@ -134,6 +134,12 @@ offset_bottom = -0.22399902
 grow_vertical = 0
 alignment = 1
 
+[node name="Code" type="LineEdit" parent="HBoxContainer" unique_id=85136380]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme = ExtResource("2_syfuq")
+placeholder_text = "NAME"
+
 [node name="Seed" type="LineEdit" parent="HBoxContainer" unique_id=1134399060]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2

@@ -2,6 +2,20 @@
 
 This list contains all features, added in the game, or will be added in upcoming version, that is in development.
 
+## v10.7.0
+
+- [x] Upgraded to Godot 4.8-beta4
+  - [x] Use Direction Specular Lightmaps feature, which got merged for Godot 4.8
+    - [x] Unlike v5.4.x, this will be a permanent feature!
+    - [x] \[Lite version\] This also means, that lightmaps will be removed from Lite/Web builds
+- [x] Added name keywords (see. p.SCP-2845)
+- [x] SCP-2845 rework
+  - [x] SCP-2845-J is no longer autumn exclusive and spawns around facility (often spawns in Storage Zone, but some times can spawn at Research Zone)
+  - [x] Now SCP-2845 and SCP-2845-J use new outfit-per-name system (this means, supporters and developers can now create their own oufits for name keywords they choose)
+    - [x] If SCP-2845 has custom look, they are spawned like SCP-2845-J and can be triggered both via SCP-812 chamber and by simple touching Them.
+- [x] Added photo mode
+  
+
 ## v10.6.3 (2026.11.18)
 
 - Reflection probe optimization:

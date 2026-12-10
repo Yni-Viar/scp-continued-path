@@ -105,7 +105,6 @@ script = ExtResource("1_706gi")
 transform = Transform3D(2, 0, 0, 0, -2, 3.019916e-07, 0, -3.019916e-07, -2, 0, -1.1195834, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_lhmb4")
-skeleton = NodePath("")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=522884681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.2245394, 0)
@@ -120,4 +119,3 @@ omni_range = 24.0
 [node name="Lamp 1" type="MeshInstance3D" parent="." unique_id=133527496]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_s1x8s")
-skeleton = NodePath("")

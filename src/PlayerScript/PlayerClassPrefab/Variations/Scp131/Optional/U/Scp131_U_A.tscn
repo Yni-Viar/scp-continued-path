@@ -4859,124 +4859,124 @@ _data = {
 &"131_WalkAction2": SubResource("Animation_hmso6")
 }
 
-[node name="Scp131Orange" type="Node3D"]
+[node name="Scp131Orange" type="Node3D" unique_id=681723302]
 
-[node name="SCP131_skeleton" type="Node3D" parent="."]
+[node name="SCP131_skeleton" type="Node3D" parent="." unique_id=958165540]
 transform = Transform3D(-0.023, -3.4729035e-09, 1.5180543e-16, 0, -1.0053619e-09, -0.023, 3.4729035e-09, -0.023, 1.0053619e-09, 0, 0, 0)
 
-[node name="￤VrmAddonLinkToBone0283058a9e6c4c0c8ea095740802d814" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone0283058a9e6c4c0c8ea095740802d814" type="Node3D" parent="SCP131_skeleton" unique_id=2022220334]
 
-[node name="￤VrmAddonLinkToBone033dc8002bce49808da5e91373dcc7da" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone033dc8002bce49808da5e91373dcc7da" type="Node3D" parent="SCP131_skeleton" unique_id=781685843]
 
-[node name="￤VrmAddonLinkToBone099e4d484567442d86992c4e3e9e3e59" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone099e4d484567442d86992c4e3e9e3e59" type="Node3D" parent="SCP131_skeleton" unique_id=895870580]
 
-[node name="￤VrmAddonLinkToBone0a1f7405f97246188daf1ec8959df18d" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone0a1f7405f97246188daf1ec8959df18d" type="Node3D" parent="SCP131_skeleton" unique_id=1245591588]
 
-[node name="￤VrmAddonLinkToBone0e0e2c4819034b5e9ff57f92c347ad3d" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone0e0e2c4819034b5e9ff57f92c347ad3d" type="Node3D" parent="SCP131_skeleton" unique_id=1686252498]
 
-[node name="￤VrmAddonLinkToBone0f2e1ea9cbc54a1bb67038a65da73765" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone0f2e1ea9cbc54a1bb67038a65da73765" type="Node3D" parent="SCP131_skeleton" unique_id=640315792]
 
-[node name="￤VrmAddonLinkToBone28b41105eb6846068c327dcf77debfb5" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone28b41105eb6846068c327dcf77debfb5" type="Node3D" parent="SCP131_skeleton" unique_id=1184629449]
 
-[node name="￤VrmAddonLinkToBone28ee940ee2844fc3861589842bf6a65b" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone28ee940ee2844fc3861589842bf6a65b" type="Node3D" parent="SCP131_skeleton" unique_id=1478389339]
 
-[node name="￤VrmAddonLinkToBone2bacb85fbc194ff2bbfd4c256e3cdaad" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone2bacb85fbc194ff2bbfd4c256e3cdaad" type="Node3D" parent="SCP131_skeleton" unique_id=1387093776]
 
-[node name="￤VrmAddonLinkToBone2c96702a1df54ce0b2684c6d17713803" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone2c96702a1df54ce0b2684c6d17713803" type="Node3D" parent="SCP131_skeleton" unique_id=2146388114]
 
-[node name="￤VrmAddonLinkToBone3c0da64c094840aaa8e402e9d347dc65" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone3c0da64c094840aaa8e402e9d347dc65" type="Node3D" parent="SCP131_skeleton" unique_id=782265123]
 
-[node name="￤VrmAddonLinkToBone41ea104eea834a08b1127fdc57d8880d" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone41ea104eea834a08b1127fdc57d8880d" type="Node3D" parent="SCP131_skeleton" unique_id=13475409]
 
-[node name="￤VrmAddonLinkToBone4d08de24f8e24fa193f9a18902713792" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone4d08de24f8e24fa193f9a18902713792" type="Node3D" parent="SCP131_skeleton" unique_id=1058805449]
 
-[node name="￤VrmAddonLinkToBone535c6171e9e24b7894435ae076d0433b" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone535c6171e9e24b7894435ae076d0433b" type="Node3D" parent="SCP131_skeleton" unique_id=568582899]
 
-[node name="￤VrmAddonLinkToBone572824b51b844d67b09413298ecf141d" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone572824b51b844d67b09413298ecf141d" type="Node3D" parent="SCP131_skeleton" unique_id=514966504]
 
-[node name="￤VrmAddonLinkToBone5c2ca9cc88d54016bd8376e206f97c05" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone5c2ca9cc88d54016bd8376e206f97c05" type="Node3D" parent="SCP131_skeleton" unique_id=124726237]
 
-[node name="￤VrmAddonLinkToBone63e793e9523c42169ca8895ed89db3f0" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone63e793e9523c42169ca8895ed89db3f0" type="Node3D" parent="SCP131_skeleton" unique_id=826136357]
 
-[node name="￤VrmAddonLinkToBone644f13e9b5c0484bb12d02ca2ab4920d" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone644f13e9b5c0484bb12d02ca2ab4920d" type="Node3D" parent="SCP131_skeleton" unique_id=546289531]
 
-[node name="￤VrmAddonLinkToBone67d629929ae547c08cc7f85d2cf18985" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone67d629929ae547c08cc7f85d2cf18985" type="Node3D" parent="SCP131_skeleton" unique_id=584121170]
 
-[node name="￤VrmAddonLinkToBone6ecd765b93614ce1a0a747e7b9bfb595" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone6ecd765b93614ce1a0a747e7b9bfb595" type="Node3D" parent="SCP131_skeleton" unique_id=1909439887]
 
-[node name="￤VrmAddonLinkToBone76521d8e82ca49208c896a3485d86456" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone76521d8e82ca49208c896a3485d86456" type="Node3D" parent="SCP131_skeleton" unique_id=1969250629]
 
-[node name="￤VrmAddonLinkToBone79ea871eae704bceaafa08c7b1ab6d49" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone79ea871eae704bceaafa08c7b1ab6d49" type="Node3D" parent="SCP131_skeleton" unique_id=279639945]
 
-[node name="￤VrmAddonLinkToBone7c7404c2360b43919389faead9b00708" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone7c7404c2360b43919389faead9b00708" type="Node3D" parent="SCP131_skeleton" unique_id=885795418]
 
-[node name="￤VrmAddonLinkToBone7d28bbd6d84440bf9244b1a8e511ce2b" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone7d28bbd6d84440bf9244b1a8e511ce2b" type="Node3D" parent="SCP131_skeleton" unique_id=1654573319]
 
-[node name="￤VrmAddonLinkToBone81426e867bc54960b547feb1e0a97280" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone81426e867bc54960b547feb1e0a97280" type="Node3D" parent="SCP131_skeleton" unique_id=851609128]
 
-[node name="￤VrmAddonLinkToBone8560bd005ad74730adc908bafff19438" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone8560bd005ad74730adc908bafff19438" type="Node3D" parent="SCP131_skeleton" unique_id=1708793055]
 
-[node name="￤VrmAddonLinkToBone8ae7e73b3eec4a29aecf9e18bef70193" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone8ae7e73b3eec4a29aecf9e18bef70193" type="Node3D" parent="SCP131_skeleton" unique_id=1997857201]
 
-[node name="￤VrmAddonLinkToBone8b3e14277dea4ba3b850506f6bfce25d" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone8b3e14277dea4ba3b850506f6bfce25d" type="Node3D" parent="SCP131_skeleton" unique_id=1226952012]
 
-[node name="￤VrmAddonLinkToBone8bd5a21bb10349f292d4d6466351f697" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone8bd5a21bb10349f292d4d6466351f697" type="Node3D" parent="SCP131_skeleton" unique_id=984863116]
 
-[node name="￤VrmAddonLinkToBone8d30212b1c1a41b09e09cd5e8ff20007" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone8d30212b1c1a41b09e09cd5e8ff20007" type="Node3D" parent="SCP131_skeleton" unique_id=1278126637]
 
-[node name="￤VrmAddonLinkToBone916fa4745ed34c49a3a0a424cfdd85ea" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone916fa4745ed34c49a3a0a424cfdd85ea" type="Node3D" parent="SCP131_skeleton" unique_id=1971532601]
 
-[node name="￤VrmAddonLinkToBone9d8cf643d6b8401e88b55a71cebe7643" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone9d8cf643d6b8401e88b55a71cebe7643" type="Node3D" parent="SCP131_skeleton" unique_id=387348025]
 
-[node name="￤VrmAddonLinkToBone9fb25afc1c48423eb1be70d67709d731" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBone9fb25afc1c48423eb1be70d67709d731" type="Node3D" parent="SCP131_skeleton" unique_id=678012994]
 
-[node name="￤VrmAddonLinkToBonea039ca6af97042b69b6088802a40ffed" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonea039ca6af97042b69b6088802a40ffed" type="Node3D" parent="SCP131_skeleton" unique_id=863456465]
 
-[node name="￤VrmAddonLinkToBoneaf4e780be7694e4eab85a70d8f071d22" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoneaf4e780be7694e4eab85a70d8f071d22" type="Node3D" parent="SCP131_skeleton" unique_id=1247939201]
 
-[node name="￤VrmAddonLinkToBonebe10693ee8e84e37964817d8128a97d0" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonebe10693ee8e84e37964817d8128a97d0" type="Node3D" parent="SCP131_skeleton" unique_id=1609262525]
 
-[node name="￤VrmAddonLinkToBonebee6a991f6f0480297a52be6a2d9716d" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonebee6a991f6f0480297a52be6a2d9716d" type="Node3D" parent="SCP131_skeleton" unique_id=1745867604]
 
-[node name="￤VrmAddonLinkToBonec0e456b45fb7425bb65bb1cfa2bb5a82" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonec0e456b45fb7425bb65bb1cfa2bb5a82" type="Node3D" parent="SCP131_skeleton" unique_id=90304284]
 
-[node name="￤VrmAddonLinkToBonec10bf807e8b34ee79484cc934c67518e" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonec10bf807e8b34ee79484cc934c67518e" type="Node3D" parent="SCP131_skeleton" unique_id=355861222]
 
-[node name="￤VrmAddonLinkToBonec240d10e41574253819cffcb130fb33f" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonec240d10e41574253819cffcb130fb33f" type="Node3D" parent="SCP131_skeleton" unique_id=825965488]
 
-[node name="￤VrmAddonLinkToBonec24e1a952e8a459c9892b7abb983630a" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonec24e1a952e8a459c9892b7abb983630a" type="Node3D" parent="SCP131_skeleton" unique_id=270617206]
 
-[node name="￤VrmAddonLinkToBonecc41c8946c474fbe904bd83d00221a18" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonecc41c8946c474fbe904bd83d00221a18" type="Node3D" parent="SCP131_skeleton" unique_id=305816623]
 
-[node name="￤VrmAddonLinkToBoned1c2403891344af8b65b492928bd54f3" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoned1c2403891344af8b65b492928bd54f3" type="Node3D" parent="SCP131_skeleton" unique_id=261028106]
 
-[node name="￤VrmAddonLinkToBoned3e064b255de4e77ae0a0990e69134f5" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoned3e064b255de4e77ae0a0990e69134f5" type="Node3D" parent="SCP131_skeleton" unique_id=1527115320]
 
-[node name="￤VrmAddonLinkToBoned62cb6c65c204ec4a577b7575548c090" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoned62cb6c65c204ec4a577b7575548c090" type="Node3D" parent="SCP131_skeleton" unique_id=1601959179]
 
-[node name="￤VrmAddonLinkToBoned68ec1f68036447f9ce524523d43b3f5" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoned68ec1f68036447f9ce524523d43b3f5" type="Node3D" parent="SCP131_skeleton" unique_id=815198083]
 
-[node name="￤VrmAddonLinkToBoneda37f9a47ade48e19f18e9db4307ad9e" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoneda37f9a47ade48e19f18e9db4307ad9e" type="Node3D" parent="SCP131_skeleton" unique_id=1317784907]
 
-[node name="￤VrmAddonLinkToBoneda5fe85d16bb4363bdad88cc05ad6393" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoneda5fe85d16bb4363bdad88cc05ad6393" type="Node3D" parent="SCP131_skeleton" unique_id=338013862]
 
-[node name="￤VrmAddonLinkToBonee2548ff79d134ee48a044f7573f6f431" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonee2548ff79d134ee48a044f7573f6f431" type="Node3D" parent="SCP131_skeleton" unique_id=850441100]
 
-[node name="￤VrmAddonLinkToBonee6e90382b22948858b6020dbaf1976dd" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonee6e90382b22948858b6020dbaf1976dd" type="Node3D" parent="SCP131_skeleton" unique_id=2081892874]
 
-[node name="￤VrmAddonLinkToBoneeb3bf1c96ffc45cf8b174ae2725d7fac" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoneeb3bf1c96ffc45cf8b174ae2725d7fac" type="Node3D" parent="SCP131_skeleton" unique_id=917685599]
 
-[node name="￤VrmAddonLinkToBoneee6fbc6672f345bdb2e05281f4ac6b54" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBoneee6fbc6672f345bdb2e05281f4ac6b54" type="Node3D" parent="SCP131_skeleton" unique_id=327588839]
 
-[node name="￤VrmAddonLinkToBonef1d0c36ad5024798bc98e0ed9a4f6a02" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonef1d0c36ad5024798bc98e0ed9a4f6a02" type="Node3D" parent="SCP131_skeleton" unique_id=1644427933]
 
-[node name="￤VrmAddonLinkToBonef61abd7235f948b38f6f88c42ae607d1" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonef61abd7235f948b38f6f88c42ae607d1" type="Node3D" parent="SCP131_skeleton" unique_id=927526979]
 
-[node name="￤VrmAddonLinkToBonef75a49e1a48d4cb6abb2c80641613d56" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonef75a49e1a48d4cb6abb2c80641613d56" type="Node3D" parent="SCP131_skeleton" unique_id=347485887]
 
-[node name="￤VrmAddonLinkToBonefe5c8c7c4bb2482890c61c9a2153fba7" type="Node3D" parent="SCP131_skeleton"]
+[node name="￤VrmAddonLinkToBonefe5c8c7c4bb2482890c61c9a2153fba7" type="Node3D" parent="SCP131_skeleton" unique_id=1071158659]
 
-[node name="Skeleton3D" type="Skeleton3D" parent="SCP131_skeleton"]
+[node name="Skeleton3D" type="Skeleton3D" parent="SCP131_skeleton" unique_id=355843227]
 bones/0/name = "scp131_root"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 0, 0.99999994, 0, -0.99999994, 0, 0, 0.366945, -0.14947653)
@@ -4984,6 +4984,7 @@ bones/0/enabled = true
 bones/0/position = Vector3(0, 0.366945, -0.14947653)
 bones/0/rotation = Quaternion(-0.70710677, 0, 0, 0.70710677)
 bones/0/scale = Vector3(1, 0.99999994, 0.99999994)
+bones/0/skin_scale = Vector3(1, 1, 1)
 bones/1/name = "scp131_wheelyaw"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 1.0842022e-19, 4.6566123e-10, 2.3313994e-12, -0.99998736, -0.005006642, 4.656554e-10, 0.005006642, -0.99998736, 0, 6.732239, 2.9054831e-08)
@@ -4991,6 +4992,7 @@ bones/1/enabled = true
 bones/1/position = Vector3(0, 6.732239, 2.9054831e-08)
 bones/1/rotation = Quaternion(0.99999684, 5.828518e-13, 2.3282992e-10, 0.0025033294)
 bones/1/scale = Vector3(1, 0.9999999, 0.9999999)
+bones/1/skin_scale = Vector3(1, 1, 1)
 bones/2/name = "scp131_wheelspin"
 bones/2/parent = 1
 bones/2/rest = Transform3D(1, -4.6563997e-10, 5.9143417e-08, 5.9136294e-08, -0.009529829, -0.9999546, 1.0292496e-09, 0.9999546, -0.009529829, -9.7144515e-17, 6.0900114e-05, 2.0861626e-07)
@@ -4998,6 +5000,7 @@ bones/2/enabled = true
 bones/2/position = Vector3(-9.7144515e-17, 6.0900114e-05, 2.0861626e-07)
 bones/2/rotation = Quaternion(0.7104681, 2.0645068e-08, 2.11736e-08, 0.7037294)
 bones/2/scale = Vector3(1, 1, 1)
+bones/2/skin_scale = Vector3(1, 1, 1)
 bones/3/name = "scp131_eyeroot"
 bones/3/parent = 0
 bones/3/rest = Transform3D(3.5762784e-07, 1.7881393e-07, 1, 0.99999994, -5.96047e-08, -3.5762787e-07, 5.960464e-08, 0.99999994, -1.7881398e-07, 0.0034405456, 7.492248, 4.797984)
@@ -5005,6 +5008,7 @@ bones/3/enabled = true
 bones/3/position = Vector3(0.0034405456, 7.492248, 4.797984)
 bones/3/rotation = Quaternion(0.5000002, 0.49999997, 0.4999999, 0.5)
 bones/3/scale = Vector3(0.99999994, 0.99999994, 1)
+bones/3/skin_scale = Vector3(1, 1, 1)
 bones/4/name = "scp131_eye"
 bones/4/parent = 3
 bones/4/rest = Transform3D(0.17496775, 0.9726355, -0.15286203, -0.4785725, 0.2196976, 0.8501184, 0.86043864, -0.075587764, 0.50391644, -5.6056234e-07, 1.298797, -4.6799187e-10)
@@ -5012,6 +5016,7 @@ bones/4/enabled = true
 bones/4/position = Vector3(-5.6056234e-07, 1.298797, -4.6799187e-10)
 bones/4/rotation = Quaternion(-0.33591434, -0.36770004, -0.526605, 0.6889452)
 bones/4/scale = Vector3(1, 1.0000001, 0.99999994)
+bones/4/skin_scale = Vector3(1, 1, 1)
 bones/5/name = "scp131_eyebase"
 bones/5/parent = 4
 bones/5/rest = Transform3D(0.17496762, 0.8604384, 0.47857246, 0.97263515, -0.075587526, -0.21969761, -0.15286219, 0.5039164, -0.8501182, 0.0019833287, -0.008479783, 0.008874843)
@@ -5019,6 +5024,7 @@ bones/5/enabled = true
 bones/5/position = Vector3(0.0019833287, -0.008479783, 0.008874843)
 bones/5/rotation = Quaternion(0.7246851, 0.63236916, 0.11236271, 0.24963059)
 bones/5/scale = Vector3(0.9999998, 0.9999997, 0.9999998)
+bones/5/skin_scale = Vector3(1, 1, 1)
 bones/6/name = "scp131_eyefocus"
 bones/6/parent = 4
 bones/6/rest = Transform3D(-0.85895085, 0.18213166, 0.47857237, 0.08368999, 0.97197145, -0.21969768, -0.5051728, -0.1486578, -0.8501183, -5.408656e-05, -0.0075429273, 0.012494817)
@@ -5026,6 +5032,7 @@ bones/6/enabled = true
 bones/6/position = Vector3(-5.408656e-05, -0.0075429273, 0.012494817)
 bones/6/rotation = Quaternion(0.069274776, 0.95930195, -0.09599573, 0.25637007)
 bones/6/scale = Vector3(1, 0.99999976, 0.9999998)
+bones/6/skin_scale = Vector3(1, 1, 1)
 bones/7/name = "scp131_eyecamera"
 bones/7/parent = 4
 bones/7/rest = Transform3D(-0.8625634, -0.47241402, 0.18113321, 0.084100164, 0.2191521, 0.9720594, -0.4989102, 0.8536963, -0.1493025, -0.0011614375, -0.0070346068, 0.014461214)
@@ -5033,6 +5040,7 @@ bones/7/enabled = true
 bones/7/position = Vector3(-0.0011614375, -0.0070346068, 0.014461214)
 bones/7/rotation = Quaternion(-0.12998742, 0.7468296, 0.61116874, 0.22764343)
 bones/7/scale = Vector3(0.9999999, 1, 1)
+bones/7/skin_scale = Vector3(1, 1, 1)
 bones/8/name = "scp131_antenna1"
 bones/8/parent = 0
 bones/8/rest = Transform3D(5.9604645e-08, 4.470349e-08, -1.0000001, 0.063700214, 0.9979692, 4.8409532e-08, 0.9979691, -0.06370022, 5.663598e-08, 4.6291566e-15, 14.489989, -0.37113473)
@@ -5040,6 +5048,7 @@ bones/8/enabled = true
 bones/8/position = Vector3(4.6291566e-15, 14.489989, -0.37113473)
 bones/8/rotation = Quaternion(-0.022532884, -0.70674765, 0.022532852, 0.7067477)
 bones/8/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/8/skin_scale = Vector3(1, 1, 1)
 bones/9/name = "scp131_antenna2"
 bones/9/parent = 8
 bones/9/rest = Transform3D(0.9721808, -0.23423108, -6.297395e-09, 0.23423105, 0.9721809, 7.3269018e-09, 4.406018e-09, -8.5981195e-09, 1, 6.7055204e-08, 1.73404, 3.7533505e-07)
@@ -5047,6 +5056,7 @@ bones/9/enabled = true
 bones/9/position = Vector3(6.7055204e-08, 1.73404, 3.7533505e-07)
 bones/9/rotation = Quaternion(-4.009236e-09, -2.6946594e-09, 0.11793865, 0.9930209)
 bones/9/scale = Vector3(0.9999998, 0.99999994, 1)
+bones/9/skin_scale = Vector3(1, 1, 1)
 bones/10/name = "scp131_antenna3"
 bones/10/parent = 9
 bones/10/rest = Transform3D(0.9866676, -0.16275008, 8.8027425e-09, 0.16275011, 0.98666745, 5.693128e-09, -9.611938e-09, -4.184577e-09, 1, 4.2915344e-06, 1.618776, 2.046363e-12)
@@ -5054,6 +5064,7 @@ bones/10/enabled = true
 bones/10/position = Vector3(4.2915344e-06, 1.618776, 2.046363e-12)
 bones/10/rotation = Quaternion(-2.4776985e-09, 4.6190913e-09, 0.081647635, 0.99666125)
 bones/10/scale = Vector3(1.0000002, 1.0000001, 1)
+bones/10/skin_scale = Vector3(1, 1, 1)
 bones/11/name = "scp131_antenna4"
 bones/11/parent = 10
 bones/11/rest = Transform3D(0.95869213, -0.28444573, -2.5588548e-07, 0.28444573, 0.95869213, -6.441817e-08, 2.6363884e-07, -1.1028341e-08, 1.0000001, -4.2915344e-06, 1.4818853, -4.405365e-13)
@@ -5061,6 +5072,7 @@ bones/11/enabled = true
 bones/11/position = Vector3(-4.2915344e-06, 1.4818853, -4.405365e-13)
 bones/11/rotation = Quaternion(1.3487465e-08, -1.3124348e-07, 0.14371474, 0.98961914)
 bones/11/scale = Vector3(1, 1, 1.0000001)
+bones/11/skin_scale = Vector3(1, 1, 1)
 bones/12/name = "scp131_antenna5"
 bones/12/parent = 11
 bones/12/rest = Transform3D(0.98701423, -0.16063274, -1.0438669e-09, 0.16063273, 0.9870143, -3.6409777e-08, 6.8789126e-09, 3.5769286e-08, 1.0000001, -7.152557e-07, 1.5629717, 0)
@@ -5068,6 +5080,7 @@ bones/12/enabled = true
 bones/12/position = Vector3(-7.152557e-07, 1.5629717, 0)
 bones/12/rotation = Quaternion(1.8103632e-08, -1.9871564e-09, 0.08057839, 0.99674827)
 bones/12/scale = Vector3(0.99999994, 1, 1.0000001)
+bones/12/skin_scale = Vector3(1, 1, 1)
 bones/13/name = "scp131_antenna6"
 bones/13/parent = 12
 bones/13/rest = Transform3D(0.9715365, -0.2368896, 2.475569e-07, 0.23688956, 0.9715367, -8.625448e-09, -2.3846724e-07, 6.7023585e-08, 1.0000001, -5.2452087e-06, 2.6511848, 1.7053026e-12)
@@ -5075,6 +5088,7 @@ bones/13/enabled = true
 bones/13/position = Vector3(-5.2452087e-06, 2.6511848, 1.7053026e-12)
 bones/13/rotation = Quaternion(1.904829e-08, 1.2237997e-07, 0.11929673, 0.99285865)
 bones/13/scale = Vector3(0.9999999, 1.0000001, 1.0000001)
+bones/13/skin_scale = Vector3(1, 1, 1)
 bones/14/name = "scp131_antenna7"
 bones/14/parent = 13
 bones/14/rest = Transform3D(0.99736077, -0.07260502, -8.255013e-09, 0.072605014, 0.9973609, -8.296751e-09, 8.8356105e-09, 7.6754985e-09, 1.0000001, 7.1525574e-07, 1.8130646, 9.379164e-13)
@@ -5082,6 +5096,7 @@ bones/14/enabled = true
 bones/14/position = Vector3(7.1525574e-07, 1.8130646, 9.379164e-13)
 bones/14/rotation = Quaternion(3.9956993e-09, -4.2754777e-09, 0.036326487, 0.99933994)
 bones/14/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/14/skin_scale = Vector3(1, 1, 1)
 bones/15/name = "scp131_antenna8"
 bones/15/parent = 14
 bones/15/rest = Transform3D(0.9406377, -0.3387203, -0.021670006, 0.33863047, 0.9408873, -0.0078011826, 0.023031453, -3.7919538e-08, 0.99973476, -2.384186e-07, 0.9783015, -4.5474735e-13)
@@ -5089,28 +5104,32 @@ bones/15/enabled = true
 bones/15/position = Vector3(-2.384186e-07, 0.9783015, -4.5474735e-13)
 bones/15/rotation = Quaternion(0.001979894, -0.011345022, 0.17190848, 0.9850456)
 bones/15/scale = Vector3(1.0000001, 1.0000001, 1)
+bones/15/skin_scale = Vector3(1, 1, 1)
 
-[node name="scp131_body_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D"]
+[node name="scp131_body_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D" unique_id=2052602121]
 mesh = SubResource("ArrayMesh_tlopy")
 skin = SubResource("Skin_vohwl")
+skeleton = NodePath("..")
 
-[node name="scp131_eye_camera_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D"]
+[node name="scp131_eye_camera_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D" unique_id=287975116]
 mesh = SubResource("ArrayMesh_gswdx")
 skin = SubResource("Skin_vohwl")
+skeleton = NodePath("..")
 
-[node name="scp131_eye_focus_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D"]
+[node name="scp131_eye_focus_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D" unique_id=1775169977]
 mesh = SubResource("ArrayMesh_aki5v")
 skin = SubResource("Skin_vohwl")
+skeleton = NodePath("..")
 
-[node name="scp131_eye_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D"]
+[node name="scp131_eye_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D" unique_id=749393968]
 mesh = SubResource("ArrayMesh_11768")
 skin = SubResource("Skin_vohwl")
+skeleton = NodePath("..")
 
-[node name="scp131_wheel_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D"]
+[node name="scp131_wheel_low" type="MeshInstance3D" parent="SCP131_skeleton/Skeleton3D" unique_id=531763174]
 mesh = SubResource("ArrayMesh_p2dsp")
 skin = SubResource("Skin_vohwl")
+skeleton = NodePath("..")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_shpko")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=456511442]
+libraries/ = SubResource("AnimationLibrary_shpko")

@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=4 uid="uid://cnfe34rn7msn7"]
+[gd_scene format=4 uid="uid://cnfe34rn7msn7"]
 
 [ext_resource type="Script" uid="uid://52ha8ji1d1q3" path="res://Scripts/Interactables/Pickable.gd" id="1_xxk6y"]
 [ext_resource type="Texture2D" uid="uid://c1tywabk5hw82" path="res://Assets/OriginalModels/Scp109/Scp109_Sphere_base.png" id="2_61mw3"]
@@ -110,24 +110,22 @@ shadow_mesh = SubResource("ArrayMesh_rljct")
 height = 0.137329
 radius = 0.224609
 
-[node name="ItemScp109" type="RigidBody3D" groups=["ImportantItem", "Item"]]
+[node name="ItemScp109" type="RigidBody3D" unique_id=523046912 groups=["ImportantItem", "Item"]]
 collision_layer = 8
 freeze = true
 continuous_cd = true
 script = ExtResource("1_xxk6y")
 item_id = 4
 
-[node name="Sphere" type="MeshInstance3D" parent="."]
+[node name="Sphere" type="MeshInstance3D" parent="." unique_id=1890836479]
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_pfuwg")
-skeleton = NodePath("")
 
-[node name="Cylinder" type="MeshInstance3D" parent="."]
+[node name="Cylinder" type="MeshInstance3D" parent="." unique_id=585065823]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, -0.00102234)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_vnsuw")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=48494789]
 transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 0.00506592, 0.0308661, 0)
 shape = SubResource("CylinderShape3D_qxx7s")

@@ -19,6 +19,7 @@ dest_files=["res://.godot/imported/mt_cont1_080.exr-c5d3376067cdd774a77a70cf7aee
 
 compress/mode=2
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0

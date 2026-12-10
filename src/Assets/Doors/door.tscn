@@ -107,7 +107,6 @@ close_door_sounds = Array[String](["res://Sounds/Door/kenney/doorClose_4.ogg"])
 [node name="Cube_001" type="MeshInstance3D" parent="." unique_id=677548601]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.64, 0)
 mesh = SubResource("ArrayMesh_1qifs")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_001" unique_id=2010734003]
 
@@ -117,7 +116,6 @@ shape = SubResource("ConcavePolygonShape3D_k3wf0")
 [node name="Cube_002" type="MeshInstance3D" parent="." unique_id=1709579841]
 transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, -0.9879525, 0, 0)
 mesh = SubResource("ArrayMesh_8pluw")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_002" unique_id=1645410300]
 

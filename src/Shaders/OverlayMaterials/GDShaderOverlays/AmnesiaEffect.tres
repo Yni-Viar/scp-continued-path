@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="GDShaderCompositorResource" load_steps=3 format=3 uid="uid://wm11xrqdc7py"]
+[gd_resource type="Resource" script_class="GDShaderCompositorResource" format=3 uid="uid://wm11xrqdc7py"]
 
 [ext_resource type="Script" uid="uid://cehby8ygncffm" path="res://Scripts/GDShaderCompositor/GDShaderCompositorResource.gd" id="1_dos5s"]
 [ext_resource type="Texture2D" uid="uid://fnysl2ydwxgp" path="res://Shaders/OverlayMaterials/GDShaderOverlays/Amnesia/noise.tres" id="2_hiiqb"]

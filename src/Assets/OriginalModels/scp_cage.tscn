@@ -68,22 +68,20 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[node name="SCPCage_open" type="RigidBody3D"]
+[node name="SCPCage_open" type="RigidBody3D" unique_id=406330440]
 collision_layer = 8
 mass = 8.0
 
-[node name="Cage" type="MeshInstance3D" parent="."]
+[node name="Cage" type="MeshInstance3D" parent="." unique_id=588868215]
 transform = Transform3D(0.92388, 0, 0.382683, 0, 1, 0, -0.382683, 0, 0.92388, 0, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_qj3e5")
-skeleton = NodePath("")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1300063621]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00402832, 0)
 shape = SubResource("CylinderShape3D_gk1ki")
 
-[node name="Cage_001" type="MeshInstance3D" parent="."]
+[node name="Cage_001" type="MeshInstance3D" parent="." unique_id=761480420]
 transform = Transform3D(-0.382683, 0, 0.92388, 0, 1, 0, -0.92388, 0, -0.382683, 0.0418691, 0, 0)
 visibility_range_end = 64.0
 mesh = SubResource("ArrayMesh_mgl4d")
-skeleton = NodePath("")
