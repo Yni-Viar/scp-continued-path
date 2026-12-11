@@ -1,8 +1,6 @@
 # SCP: Containment Procedures (Reborn)
 
-## ⚠️ As of 2025.11.09, this game currently is poorly maintained, only 5.x.x will be developed.
-
-The reason is on `main` branch.
+## ⚠️ This branch is deprecated - please, use the latest version of the game.
 
 ## How to build
 
