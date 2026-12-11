@@ -148,7 +148,8 @@ More gestures you can see in the in-game settings.
 🍁 - Spawns only in September and November
 🎃 - Spawns only in October
 ⛄ - Spawns only in December.
-⛔ - Deprecated for Lite version only, and will be removed, if 200 MB limit (for Web version) is exceeded.
+🧑 - Spawns only if specified `name` entered.
+<!-- ⛔ - Deprecated for Lite version only, and will be removed, if 200 MB limit (for Web version) is exceeded. -->
 
 
 ##### Functionality
