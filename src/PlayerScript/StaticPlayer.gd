@@ -91,7 +91,7 @@ func _physics_process(delta: float) -> void:
 		interact("InputMove")
 
 ## Used from Godot Docs
-func intersect() -> Dictionary:
+func intersect() -> PhysicsIntersectRayResult3D:
 	var space_state = get_world_3d().direct_space_state
 	var mousepos = get_viewport().get_mouse_position()
 
@@ -99,10 +99,15 @@ func intersect() -> Dictionary:
 	var end = origin + $Head/Camera3D.project_ray_normal(mousepos) * RAY_LENGTH
 	var query = PhysicsRayQueryParameters3D.create(origin, end)
 	
-	return space_state.intersect_ray(query)
+	var result: PhysicsIntersectRayResult3D = PhysicsIntersectRayResult3D.new()
+	
+	if space_state.intersect_ray_into(query, result):
+		return result
+	else:
+		return null
 
 ## Used from Godot Docs
-func intersect_shape(intersect_position: Vector3) -> Array[Dictionary]:
+func intersect_shape(intersect_position: Vector3) -> PhysicsIntersectShapeResult3D:
 	var space_state = get_world_3d().direct_space_state
 	
 	var shape_rid = PhysicsServer3D.sphere_shape_create()
@@ -114,12 +119,16 @@ func intersect_shape(intersect_position: Vector3) -> Array[Dictionary]:
 	params.transform = Transform3D(Basis(), intersect_position)
 	params.collision_mask = 10
 	
-	var result: Array[Dictionary] = space_state.intersect_shape(params, 4)
+	var result: PhysicsIntersectShapeResult3D = PhysicsIntersectShapeResult3D.new()
 	
-	# Release the shape when done with physics queries.
-	PhysicsServer3D.free_rid(shape_rid)
-	
-	return result
+	if space_state.intersect_shape_into(params, result):
+		# Release the shape when done with physics queries.
+		PhysicsServer3D.free_rid(shape_rid)
+		return result
+	else:
+		# Release the shape when done with physics queries.
+		PhysicsServer3D.free_rid(shape_rid)
+		return null
 
 ## Main interacting function.
 func interact(value: String) -> void:
@@ -128,54 +137,56 @@ func interact(value: String) -> void:
 	elif !(get_node(target_puppet_path).movement_freeze || get_node(target_puppet_path).platform_moving):
 		match value:
 			"Point":
-				var result: Dictionary = intersect()
-				if result.keys().size() > 0:
-					# Shape cast for items
-					var shape_result: Array[Dictionary] = intersect_shape(result["position"])
-					for s_result in shape_result:
-						if s_result.keys().size() > 0:
-							#Item detected
-							if s_result["collider"] is Pickable && !s_result["collider"].picked &&\
-							 !s_result["collider"].freeze && s_result["collider"].global_position.distance_to(get_node(target_puppet_path).global_position) < 4.0:
-								# Pick up item
-								if s_result["collider"].get("item") != null:
-									get_node(target_puppet_path + "/UI/Inventory/Inventory").add_item_with_state(s_result["collider"].item)
-								else:
-									get_node(target_puppet_path + "/UI/Inventory/Inventory").add_item(s_result["collider"].item_id)
-								# Prevent dupe
-								s_result["collider"].picked = true
-								# If ItemManager exist, call removed trigger
-								if get_tree().root.get_node("Game/Items") is ItemManager:
-									get_tree().root.get_node("Game/Items")._item_removed(s_result["collider"].get_path())
-								# Remove picked prefab
-								s_result["collider"].queue_free()
-								#Use only one item
-								break
-							# Static interactable detected.
-							if s_result["collider"] is InteractableStatic && s_result["collider"].global_position.distance_to(get_node(target_puppet_path).global_position) < 4.0:
-								s_result["collider"].interact(get_node(target_puppet_path))
-								#Use only one interactable
-								break
-							if s_result["collider"] is InteractableRigid && s_result["collider"].global_position.distance_to(get_node(target_puppet_path).global_position) < 4.0:
-								s_result["collider"].interact(get_node(target_puppet_path))
-								#Use only one interactable
-								break
-							# Player detected
-							if s_result["collider"] is MovableNpc:
-								if !s_result["collider"].is_player:
-									match s_result["collider"].puppet_class.interacting_action:
-										1:  # FOLLOW
-											s_result["collider"].follow_target = target_puppet_path
-											s_result["collider"].wandering_system = MovableNpc.WanderingSystem.NONE
-										2: # SPECIAL
-											if s_result["collider"].get_node_or_null("PlayerModel/Puppet") != null:
-												if s_result["collider"].get_node("PlayerModel/Puppet") is BasePuppetScript:
-													s_result["collider"].get_node("PlayerModel/Puppet").special_action()
-					# ray cast for moving
-					if get_node_or_null(target_puppet_path) == null:
-						get_tree().root.get_node("Game").finish_game(false, "GAME_OVER_DIE")
-					else:
-						get_node(target_puppet_path).set_target_position(result["position"])
+				var result: PhysicsIntersectRayResult3D = intersect()
+				if result != null:
+					if result.collider != null:
+						# Shape cast for items
+						var shape_result: PhysicsIntersectShapeResult3D = intersect_shape(result.position)
+						if shape_result != null:
+							if shape_result.get_intersection_count() > 0:
+								for i in range(shape_result.get_intersection_count()):
+									#Item detected
+									if shape_result.get_collider(i) is Pickable && !shape_result.get_collider(i).picked &&\
+									 !shape_result.get_collider(i).freeze && shape_result.get_collider(i).global_position.distance_to(get_node(target_puppet_path).global_position) < 4.0:
+										# Pick up item
+										if shape_result.get_collider(i).get("item") != null:
+											get_node(target_puppet_path + "/UI/Inventory/Inventory").add_item_with_state(shape_result.get_collider(i).item)
+										else:
+											get_node(target_puppet_path + "/UI/Inventory/Inventory").add_item(shape_result.get_collider(i).item_id)
+										# Prevent dupe
+										shape_result.get_collider(i).picked = true
+										# If ItemManager exist, call removed trigger
+										if get_tree().root.get_node("Game/Items") is ItemManager:
+											get_tree().root.get_node("Game/Items")._item_removed(shape_result.get_collider(i).get_path())
+										# Remove picked prefab
+										shape_result.get_collider(i).queue_free()
+										#Use only one item
+										break
+									# Static interactable detected.
+									if shape_result.get_collider(i) is InteractableStatic && shape_result.get_collider(i).global_position.distance_to(get_node(target_puppet_path).global_position) < 4.0:
+										shape_result.get_collider(i).interact(get_node(target_puppet_path))
+										#Use only one interactable
+										break
+									if shape_result.get_collider(i) is InteractableRigid && shape_result.get_collider(i).global_position.distance_to(get_node(target_puppet_path).global_position) < 4.0:
+										shape_result.get_collider(i).interact(get_node(target_puppet_path))
+										#Use only one interactable
+										break
+									# Player detected
+									if shape_result.get_collider(i) is MovableNpc:
+										if !shape_result.get_collider(i).is_player:
+											match shape_result.get_collider(i).puppet_class.interacting_action:
+												1:  # FOLLOW
+													shape_result.get_collider(i).follow_target = target_puppet_path
+													shape_result.get_collider(i).wandering_system = MovableNpc.WanderingSystem.NONE
+												2: # SPECIAL
+													if shape_result.get_collider(i).get_node_or_null("PlayerModel/Puppet") != null:
+														if shape_result.get_collider(i).get_node("PlayerModel/Puppet") is BasePuppetScript:
+															shape_result.get_collider(i).get_node("PlayerModel/Puppet").special_action()
+						# ray cast for moving
+						if get_node_or_null(target_puppet_path) == null:
+							get_tree().root.get_node("Game").finish_game(false, "GAME_OVER_DIE")
+						else:
+							get_node(target_puppet_path).set_target_position(result.position)
 			"InputMove":
 				if walk_timer == walk_cooldown:
 					if get_node_or_null(target_puppet_path) == null:

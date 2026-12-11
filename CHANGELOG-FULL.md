@@ -8,6 +8,7 @@ This list contains all features, added in the game, or will be added in upcoming
   - [x] Use Direction Specular Lightmaps feature, which got merged for Godot 4.8
     - [x] Unlike v5.4.x, this will be a permanent feature!
     - [x] \[Lite version\] This also means, that lightmaps will be removed from Lite/Web builds
+  - [x] Used optimized raycast funstion, introduced in Godot 4.8.
 - [x] Added name keywords (see. p.SCP-2845)
 - [x] SCP-2845 rework
   - [x] SCP-2845-J is no longer autumn exclusive and spawns around facility (often spawns in Storage Zone, but some times can spawn at Research Zone)

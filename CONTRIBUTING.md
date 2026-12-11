@@ -2,12 +2,12 @@
 
 ### Requirements to build
 
-The project uses Godot 4.7.x as a base (since 10.0 - Megarework update).
+The project uses Godot 4.8.x as a base (since 10.7 update).
+Godot 4.7 is no longer supported anymore since 10.7 update.
 Godot 4.5 is no longer supported anymore since 10.0 - Megarework update.
 Godot 4.4 is no longer supported anymore since 6.0 - Cleanlight update.
 
 > Godot 4.6 was used in 5.8.0-5.8.2
-> Starting with v10.5.3, default builds are compiled with custom Godot 4.7.1 build to improve security
 
 ### Building regular version
 
