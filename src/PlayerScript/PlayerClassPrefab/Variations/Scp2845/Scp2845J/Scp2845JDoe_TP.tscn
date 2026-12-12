@@ -10,8 +10,10 @@
 [ext_resource type="Texture2D" uid="uid://c45oljnvviivh" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Doe/YniViar_creation_Vixiexx_idea/aqua/vixiexx_aqua_Object_8_base.png" id="5_qy6r7"]
 [ext_resource type="Texture2D" uid="uid://bd4pstd1shclc" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Doe/YniViar_creation_Sylvia_idea/Goth_doe_Object_9_base.png" id="5_uenwu"]
 [ext_resource type="Texture2D" uid="uid://c2mqj3rryhktr" path="res://Assets/ExternalModels/Doe_CCBY/Material_005_norm.png" id="6_mmeug"]
+[ext_resource type="Texture2D" uid="uid://diqt8jvo7pxgk" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Doe/YniViar/Doe_moonlight_Object_8_base.png" id="6_xukem"]
 [ext_resource type="Texture2D" uid="uid://bfb2bfq4ux414" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Doe/YniViar_creation_Vixiexx_idea/rgb/VixieXX_deer_Object_9_base.png" id="8_mmeug"]
 [ext_resource type="Texture2D" uid="uid://cqfx6gqiwhjow" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Doe/YniViar_creation_Vixiexx_idea/aqua/vixiexx_aqua_Object_9_base.png" id="10_0530l"]
+[ext_resource type="Texture2D" uid="uid://bn7vwk1ik8jin" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Doe/YniViar/Doe_moonlight_Object_9_base.png" id="12_2sewy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h7lqn"]
 resource_name = "Material.001"
@@ -173,6 +175,9 @@ albedo_texture = ExtResource("5_qy6r7")
 normal_enabled = true
 normal_texture = ExtResource("3_i64f3")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_siivg"]
+albedo_texture = ExtResource("6_xukem")
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hnts1"]
 resource_name = "Material_005"
 cull_mode = 2
@@ -214,6 +219,9 @@ normal_texture = ExtResource("6_mmeug")
 albedo_texture = ExtResource("10_0530l")
 normal_enabled = true
 normal_texture = ExtResource("6_mmeug")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n7due"]
+albedo_texture = ExtResource("12_2sewy")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_peams"]
 resource_name = "Material_006"
@@ -559,6 +567,7 @@ skin = SubResource("Skin_wtani")
 skeleton = NodePath("..")
 script = ExtResource("2_o5pwm")
 custom_seed_material = Dictionary[String, Array]({
+"doe_of_moonlight": [SubResource("StandardMaterial3D_siivg")],
 "freaky_rgb": [SubResource("StandardMaterial3D_mryxo")],
 "goth": [SubResource("StandardMaterial3D_vlxdy")],
 "vixiexx": [SubResource("StandardMaterial3D_4uisg")]
@@ -570,6 +579,7 @@ skin = SubResource("Skin_wtani")
 skeleton = NodePath("..")
 script = ExtResource("2_o5pwm")
 custom_seed_material = Dictionary[String, Array]({
+"doe_of_moonlight": [SubResource("StandardMaterial3D_n7due")],
 "freaky_rgb": [SubResource("StandardMaterial3D_0pcif")],
 "goth": [SubResource("StandardMaterial3D_4fjqe")],
 "vixiexx": [SubResource("StandardMaterial3D_orkh1")]

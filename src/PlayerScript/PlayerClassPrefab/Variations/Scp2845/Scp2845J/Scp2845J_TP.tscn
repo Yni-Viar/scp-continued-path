@@ -12,9 +12,11 @@
 [ext_resource type="Texture2D" uid="uid://cmtadhc70bjgg" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/HiTek_Object_8_base.png" id="7_0g0ko"]
 [ext_resource type="Texture2D" uid="uid://c0r2ox5hbqhcs" path="res://Assets/ExternalModels/Deer_CCBY/Body_normal.png" id="7_w05r0"]
 [ext_resource type="Texture2D" uid="uid://bto0sfim26rgl" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/TreeLook_Object_8_base.png" id="8_1etj0"]
+[ext_resource type="Texture2D" uid="uid://mdytgsj7mj74" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/Elk_moonlight_Object_8_base.png" id="9_w71vy"]
 [ext_resource type="Material" uid="uid://cfe4lp6xd817w" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/yni_viar_body.tres" id="10_vlxdy"]
 [ext_resource type="Texture2D" uid="uid://b22ehrmqwa4mf" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/HiTek_Object_10_base.png" id="13_1etj0"]
 [ext_resource type="Texture2D" uid="uid://blux7l5jfldv5" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/TreeLook_Object_10_base.png" id="14_whe0o"]
+[ext_resource type="Texture2D" uid="uid://k7qn0a23hrm0" path="res://PlayerScript/PlayerClassPrefab/Variations/Scp2845/outfits/Scp2845J/Stag/YniViar/Elk_moonlight_Object_10_base.png" id="16_vuxji"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_txoea"]
 resource_name = "Chifre"
@@ -211,6 +213,12 @@ albedo_texture = ExtResource("7_0g0ko")
 normal_enabled = true
 normal_texture = ExtResource("4_xi2qc")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wsa5r"]
+albedo_texture = ExtResource("9_w71vy")
+roughness = 0.6
+normal_enabled = true
+normal_texture = ExtResource("4_xi2qc")
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6c1gk"]
 albedo_texture = ExtResource("8_1etj0")
 normal_enabled = true
@@ -276,6 +284,9 @@ blend_shape_mode = 0
 albedo_texture = ExtResource("13_1etj0")
 normal_enabled = true
 normal_texture = ExtResource("7_w05r0")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oeoig"]
+albedo_texture = ExtResource("16_vuxji")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m3w5g"]
 albedo_texture = ExtResource("14_whe0o")
@@ -610,6 +621,7 @@ skeleton = NodePath("..")
 script = ExtResource("5_6xpf6")
 custom_seed_material = Dictionary[String, Array]({
 "hi-tech": [SubResource("StandardMaterial3D_5jdip")],
+"stag_of_moonlight": [SubResource("StandardMaterial3D_wsa5r")],
 "tree": [SubResource("StandardMaterial3D_6c1gk")],
 "yniviar": [ExtResource("6_4fjqe")]
 })
@@ -626,6 +638,7 @@ skeleton = NodePath("..")
 script = ExtResource("5_6xpf6")
 custom_seed_material = Dictionary[String, Array]({
 "hi-tech": [SubResource("StandardMaterial3D_lqyql")],
+"stag_of_moonlight": [SubResource("StandardMaterial3D_oeoig")],
 "tree": [SubResource("StandardMaterial3D_m3w5g")],
 "yniviar": [ExtResource("10_vlxdy")]
 })
