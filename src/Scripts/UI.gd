@@ -151,7 +151,7 @@ func _on_playing_area_gui_input(event: InputEvent) -> void:
 					get_tree().root.get_node("Game/StaticPlayer").rotate_player(event)
 	elif Input.is_action_pressed("click"):
 		get_tree().root.get_node("Game/StaticPlayer").interact("Point")
-		Input.action_release("click")
+		#Input.action_release("click")
 
 
 func _on_call_mtf_button_pressed() -> void:

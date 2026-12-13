@@ -15,6 +15,7 @@ This list contains all features, added in the game, or will be added in upcoming
   - [x] Now SCP-2845 and SCP-2845-J use new outfit-per-name system (this means, supporters and developers can now create their own oufits for name keywords they choose)
     - [x] If SCP-2845 has custom look, they are spawned like SCP-2845-J and can be triggered both via SCP-812 chamber and by simple touching Them.
 - [x] Added photo mode
+- [x] Make mouse click continous.
   
 
 ## v10.6.3 (2026.11.18)
