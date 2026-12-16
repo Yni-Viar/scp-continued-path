@@ -8,7 +8,7 @@ var current_elevator: ElevatorSystem = null
 var input_amount: Dictionary[int, Vector2] = {}
 var dragged: bool = false
 var touchscreen_photomode_toggle_key: bool = false
-
+var advanced_photomode: bool = false
 
 var task_with_timer_labels: Dictionary[Label, Timer] = {}
 
@@ -38,7 +38,7 @@ func _physics_process(delta):
 func _input(event: InputEvent) -> void:
 	if event.is_action_released("inventory"):
 		_on_inventory_button_pressed()
-	if event.is_action_pressed("photomode"):
+	if event.is_action_pressed("photomode") && !(get_tree().root.get_node("Game/StaticPlayer").photo_mode && !advanced_photomode):
 		$HealthBar.visible = !$HealthBar.visible
 		$ThirstBar.visible = !$ThirstBar.visible
 		$HungerBar.visible = !$HungerBar.visible
@@ -52,6 +52,7 @@ func _input(event: InputEvent) -> void:
 		$CurrentTime.visible = !$CurrentTime.visible
 		$FPSCounter.visible = !$FPSCounter.visible
 		get_tree().root.get_node("Game/StaticPlayer").photo_mode = !get_tree().root.get_node("Game/StaticPlayer").photo_mode
+		advanced_photomode = !advanced_photomode
 	if event.is_action_pressed("ui_cancel"):
 		_on_back_pressed()
 

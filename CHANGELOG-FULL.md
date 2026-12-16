@@ -2,6 +2,10 @@
 
 This list contains all features, added in the game, or will be added in upcoming version, that is in development.
 
+## v10.7.1 (Emergency fix, 2026.12.16)
+
+- Fix "Inverted photo mode" bug
+
 ## v10.7.0 (2026.12.16)
 
 - Upgraded to Godot 4.8
