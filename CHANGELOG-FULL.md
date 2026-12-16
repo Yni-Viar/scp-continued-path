@@ -18,6 +18,7 @@ This list contains all features, added in the game, or will be added in upcoming
 - Make mouse click continous.
 - \[Breaking changes!\] Removed SCP-023 from the game due to various bugs.
 - \[Christmas\] Fixed SCP-649 glitch and optimized garlands.
+- \[r2+\] \[CI\] Increased timeout to 90 minutes.
   
 
 ## v10.6.3 (2026.11.18)
