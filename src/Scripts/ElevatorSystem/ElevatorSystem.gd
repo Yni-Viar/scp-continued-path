@@ -177,6 +177,7 @@ func elevator_move(p_pass_floor: bool, first : bool):
 			$Move.play()
 
 func elevator_move_web():
+	is_moving = true
 	if !elevator_doors.is_empty():
 		get_tree().root.get_node(elevator_doors[current_floor]).door_close()
 	door_close()
@@ -185,7 +186,6 @@ func elevator_move_web():
 			$Move.play()
 	if (target_floor < current_floor):
 		last_move = LastMove.UP
-		is_moving = true
 		global_position = get_node(floors[target_floor].down_helper_point).global_position
 		global_rotation = get_node(floors[target_floor].down_helper_point).global_rotation
 		for node_path in objects_to_teleport:
@@ -215,12 +215,12 @@ func elevator_move_web():
 		for node_path in objects_to_teleport:
 			get_node(node_path).global_position = get_node(floors[target_floor].destination_point).global_position
 			get_node(node_path).global_rotation = get_node(floors[target_floor].destination_point).global_rotation
-		is_moving = false
 		changed_launch_state.emit(false)
 		if get_node_or_null("Move") != null:
 			get_node("Move").stop()
 	current_floor = target_floor
 	call("open_dest_doors")
+	is_moving = false
 	
 
 # Opens destination doors.

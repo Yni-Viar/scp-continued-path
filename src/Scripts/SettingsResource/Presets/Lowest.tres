@@ -6,3 +6,4 @@
 script = ExtResource("1_xcjx5")
 glow = false
 lighting = 0
+half_resolution = true

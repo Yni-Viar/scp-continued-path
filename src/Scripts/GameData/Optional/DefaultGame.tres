@@ -34,7 +34,6 @@
 [ext_resource type="Resource" uid="uid://nncd16da37n3" path="res://InventorySystem/Items/ItemScp005_W1.tres" id="17_ncw05"]
 [ext_resource type="Resource" uid="uid://kgfkhypsvlyr" path="res://InventorySystem/Items/ItemScp1223.tres" id="18_hwqmy"]
 [ext_resource type="Resource" uid="uid://bmhatf82qrjls" path="res://InventorySystem/Items/ItemScp018.tres" id="21_ddnqw"]
-[ext_resource type="Resource" uid="uid://b3lx3vafmkc7e" path="res://PlayerScript/PlayerClassResources/Scp023.tres" id="22_5ss25"]
 [ext_resource type="Resource" uid="uid://2g8ucn5i0coc" path="res://InventorySystem/Items/ItemScp005_W2.tres" id="22_vsq7x"]
 [ext_resource type="Resource" uid="uid://0hlfp08poq4a" path="res://InventorySystem/Items/ItemScp2028.tres" id="23_4i85c"]
 [ext_resource type="Resource" uid="uid://c1jhrygeycjqr" path="res://InventorySystem/Items/ItemScp2028Nightmare.tres" id="24_e7xpc"]
@@ -78,7 +77,7 @@
 [resource]
 script = ExtResource("2_2kq0r")
 player_class = Array[ExtResource("1_uwdlv")]([ExtResource("3_4lkqw")])
-puppet_classes = Array[ExtResource("1_uwdlv")]([ExtResource("2_iio3u"), ExtResource("3_qajj2"), ExtResource("27_rvhxd"), ExtResource("5_ujd5j"), ExtResource("6_qajj2"), ExtResource("7_ujd5j"), ExtResource("8_jbef1"), ExtResource("12_0coki"), ExtResource("22_5ss25"), ExtResource("30_khbkx"), ExtResource("41_ey1gg"), ExtResource("42_xathw"), ExtResource("45_4bugr"), ExtResource("46_msxkb"), ExtResource("47_eqti2"), ExtResource("46_hm1xk"), ExtResource("47_4bugr"), ExtResource("48_msxkb")])
+puppet_classes = Array[ExtResource("1_uwdlv")]([ExtResource("2_iio3u"), ExtResource("3_qajj2"), ExtResource("27_rvhxd"), ExtResource("5_ujd5j"), ExtResource("6_qajj2"), ExtResource("7_ujd5j"), ExtResource("8_jbef1"), ExtResource("12_0coki"), ExtResource("30_khbkx"), ExtResource("41_ey1gg"), ExtResource("42_xathw"), ExtResource("45_4bugr"), ExtResource("46_msxkb"), ExtResource("47_eqti2"), ExtResource("46_hm1xk"), ExtResource("47_4bugr"), ExtResource("48_msxkb")])
 tasks = Array[ExtResource("10_jbef1")]([ExtResource("38_m7n8e"), ExtResource("14_r6dwf"), ExtResource("68_4bugr"), ExtResource("42_5ro56"), ExtResource("42_hwqmy"), ExtResource("45_5ro56"), ExtResource("15_0coki"), ExtResource("39_7ipmw"), ExtResource("47_kxf2q"), ExtResource("56_4i85c"), ExtResource("73_rwd6j")])
 items = Array[ExtResource("1_teai8")]([ExtResource("2_6lojy"), ExtResource("3_3myvo"), ExtResource("4_s78ub"), ExtResource("5_y38bq"), ExtResource("6_y38bq"), ExtResource("7_hinnn"), ExtResource("8_jeue1"), ExtResource("9_pwoua"), ExtResource("10_mywb3"), ExtResource("12_fvju1"), ExtResource("13_e07no"), ExtResource("14_ebeek"), ExtResource("15_wooqq"), ExtResource("16_kg1fs"), ExtResource("17_5ro56"), ExtResource("17_ncw05"), ExtResource("18_hwqmy"), ExtResource("21_ddnqw"), ExtResource("22_vsq7x"), ExtResource("23_4i85c"), ExtResource("24_e7xpc"), ExtResource("25_ojslu"), ExtResource("26_eirrn"), ExtResource("27_y4gkj"), ExtResource("28_hm1xk")])
 custom_scientists_offices = Array[PackedScene]([ExtResource("1_dsb5r"), ExtResource("2_ddnqw")])

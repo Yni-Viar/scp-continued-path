@@ -47,7 +47,6 @@ enum Renderer {OPENGL, RD_MOBILE, RD_FORWARD_PLUS}
 @export var scp_study_progress_all: Dictionary[String, bool] = {
 	"SCP-005": false,
 	"SCP-018": false,
-	"SCP-023": false,
 	"SCP-067": false,
 	"SCP-079": false,
 	"SCP-131": false,

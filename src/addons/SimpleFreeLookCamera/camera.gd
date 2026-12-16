@@ -30,49 +30,51 @@ var _shift = false
 var _alt = false
 
 func _input(event):
-	# Receives mouse motion
-	if event is InputEventMouseMotion:
-		_mouse_position = event.relative
-	
-	# Receives mouse button input
-	if event is InputEventMouseButton:
-		match event.button_index:
-			MOUSE_BUTTON_LEFT:
-				if DisplayServer.is_touchscreen_available():
+	if current:
+		# Receives mouse motion
+		if event is InputEventMouseMotion:
+			_mouse_position = event.relative
+		
+		# Receives mouse button input
+		if event is InputEventMouseButton:
+			match event.button_index:
+				MOUSE_BUTTON_LEFT:
+					if DisplayServer.is_touchscreen_available():
+						_captured = event.pressed
+				MOUSE_BUTTON_RIGHT: # Only allows rotation if right click down
+					Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED if event.pressed else Input.MOUSE_MODE_VISIBLE)
 					_captured = event.pressed
-			MOUSE_BUTTON_RIGHT: # Only allows rotation if right click down
-				Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED if event.pressed else Input.MOUSE_MODE_VISIBLE)
-				_captured = event.pressed
-			MOUSE_BUTTON_WHEEL_UP: # Increases max velocity
-				_vel_multiplier = clamp(_vel_multiplier * 1.1, 0.2, 20)
-			MOUSE_BUTTON_WHEEL_DOWN: # Decereases max velocity
-				_vel_multiplier = clamp(_vel_multiplier / 1.1, 0.2, 20)
+				MOUSE_BUTTON_WHEEL_UP: # Increases max velocity
+					_vel_multiplier = clamp(_vel_multiplier * 1.1, 0.2, 20)
+				MOUSE_BUTTON_WHEEL_DOWN: # Decereases max velocity
+					_vel_multiplier = clamp(_vel_multiplier / 1.1, 0.2, 20)
 
-	# Receives key input
-	if event is InputEventKey:
-		match event.keycode:
-			KEY_W:
-				_w = event.pressed
-			KEY_S:
-				_s = event.pressed
-			KEY_A:
-				_a = event.pressed
-			KEY_D:
-				_d = event.pressed
-			KEY_Q:
-				_q = event.pressed
-			KEY_E:
-				_e = event.pressed
-			KEY_SHIFT:
-				_shift = event.pressed
-			KEY_ALT:
-				_alt = event.pressed
+		# Receives key input
+		if event is InputEventKey:
+			match event.keycode:
+				KEY_W:
+					_w = event.pressed
+				KEY_S:
+					_s = event.pressed
+				KEY_A:
+					_a = event.pressed
+				KEY_D:
+					_d = event.pressed
+				KEY_Q:
+					_q = event.pressed
+				KEY_E:
+					_e = event.pressed
+				KEY_SHIFT:
+					_shift = event.pressed
+				KEY_ALT:
+					_alt = event.pressed
 	
 
 # Updates mouselook and movement every frame
 func _process(delta):
-	_update_mouselook()
-	_update_movement(delta)
+	if current:
+		_update_mouselook()
+		_update_movement(delta)
 
 # Updates camera movement
 func _update_movement(delta):

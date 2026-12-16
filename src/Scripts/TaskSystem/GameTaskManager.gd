@@ -111,15 +111,15 @@ func trigger_event(event_type: SpecialEvent, res: GameTaskResource = null):
 			var audio: AudioStreamPlayer = get_parent().get_node("SoundStreamPlayer")
 			audio.stream = load("res://Sounds/Generic/TaskEvent.ogg")
 			audio.play()
-		if res.time_to_complete > 3.125:
-			var timer: Timer = Timer.new()
-			timer.one_shot = true
-			timer.timeout.connect(_on_time_out)
-			add_child(timer)
-			timer.start(res.time_to_complete)
-			all_tasks[res.internal_name] = GameTaskStruct.new(res, timer.get_path())
-		else:
-			all_tasks[res.internal_name] = GameTaskStruct.new(res, "")
+		#if res.time_to_complete > 3.125:
+		#	var timer: Timer = Timer.new()
+		#	timer.one_shot = true
+		#	timer.timeout.connect(_on_time_out)
+		#	add_child(timer)
+		#	timer.start(res.time_to_complete)
+		#	all_tasks[res.internal_name] = GameTaskStruct.new(res, timer.get_path())
+		#else:
+		all_tasks[res.internal_name] = GameTaskStruct.new(res, "")
 		_special_event_internal_task_name = res.internal_name
 		await get_tree().physics_frame
 		task_done.emit()

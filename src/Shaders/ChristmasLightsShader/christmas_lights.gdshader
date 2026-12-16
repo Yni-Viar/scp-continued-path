@@ -4,11 +4,12 @@
 // License: CC0
 
 shader_type spatial;
-render_mode blend_mix, diffuse_burley, specular_schlick_ggx;
+render_mode blend_mix, vertex_lighting;
 
+uniform bool flicker = true;
 uniform vec3 emission : source_color;
 
 void fragment() {
 	// Emission Operator: Add
-	EMISSION = emission * sin(TIME * 4.0);
+	EMISSION = flicker ? emission * sin(TIME * 4.0) : emission;
 }

@@ -3,6 +3,7 @@ extends RoomPrefab
 class_name S_Cont1_914
 
 func _ready() -> void:
+	super._ready()
 	if get_tree().root.get_node("Game/StoryModeNode").save_data["scp_914_cutscene"] > 0:
 		story_trigger()
 

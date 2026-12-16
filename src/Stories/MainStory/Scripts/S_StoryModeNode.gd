@@ -8,7 +8,7 @@ extends Node
 	"quest_progress": 0,
 	"scp": 10,
 	"current_day": 0,
-	"scp_023": false,
+	"scp_023": true,
 	"hour": 8,
 	"scp_347_sh": false,
 	"scp_914_cutscene": 0,

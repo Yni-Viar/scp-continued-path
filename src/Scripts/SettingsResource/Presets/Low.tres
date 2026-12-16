@@ -5,3 +5,4 @@
 [resource]
 script = ExtResource("1_sdrh5")
 glow = false
+lighting = 0

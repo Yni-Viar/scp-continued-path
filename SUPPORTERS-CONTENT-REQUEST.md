@@ -22,7 +22,7 @@ If you accept, you should:
 After these two steps, author may create your deer in-game, and give you the key.
 
 ## For donators.
-COMING SOON. You cannot donate money to the Author at right moment.
+COMING SOON.
 
 ## Rules for room creation.
 

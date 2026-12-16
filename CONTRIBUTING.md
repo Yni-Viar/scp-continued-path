@@ -20,7 +20,7 @@ Godot 4.4 is no longer supported anymore since 6.0 - Cleanlight update.
 ### Feature flags
 #### Building lite version (for Web)
 **In Lite version, some components are missing:**
-There are no SCP-080, SCP-178 (item exists, but has no effect), *SCP: Unity* SCP-173 and SCP-131 models, SCP-791, SCP-914, Stories module + related SCPs.
+There are no SCP-080, SCP-178 (item exists, but has no effect), *SCP: Unity* SCP-173 and SCP-131 models, SCP-791, SCP-914, Stories module + related SCPs, SCP-2075.
 1. Project->Export
 2. Choose your platform (e.g. Web)
 3. Navigate to Resource tab and type in "Filter to exclude files/folders": `*.glb, *.gltf, Assets/*.bin, */Optional/*, res://Stories/*`. You may also want to add `, *.ico` to that filter, if you are not building for Windows.

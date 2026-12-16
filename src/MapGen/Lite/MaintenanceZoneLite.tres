@@ -9,7 +9,6 @@
 [ext_resource type="Resource" uid="uid://d0so8w0byu3rf" path="res://MapGen/Resources/MaintenanceZone/room4.tres" id="6_1fk1t"]
 [ext_resource type="Resource" uid="uid://d0en6563qst02" path="res://MapGen/Resources/MaintenanceZone/room1.tres" id="7_uwkbe"]
 [ext_resource type="Resource" uid="uid://bgvcokfa5iie5" path="res://MapGen/Resources/MaintenanceZone/exit1_gateb.tres" id="8_vht2k"]
-[ext_resource type="Resource" uid="uid://bw58osyjan7h8" path="res://MapGen/Resources/MaintenanceZone/cont1_023.tres" id="10_dos3h"]
 [ext_resource type="Resource" uid="uid://0kdbhka5yv2n" path="res://MapGen/Resources/MaintenanceZone/Lite/cont1_812.tres" id="11_nnytr"]
 [ext_resource type="Resource" uid="uid://i7dv4g0tnkdn" path="res://MapGen/Resources/MaintenanceZone/cont1_testroom.tres" id="13_goky7"]
 [ext_resource type="Resource" uid="uid://c0ohfy6nbwkv3" path="res://MapGen/Resources/MaintenanceZone/room2_middle.tres" id="13_nkg10"]
@@ -23,7 +22,7 @@
 [resource]
 script = ExtResource("18_qqobd")
 endrooms = Array[ExtResource("2_sh8pc")]([ExtResource("7_uwkbe")])
-endrooms_single = Array[ExtResource("2_sh8pc")]([ExtResource("8_vht2k"), ExtResource("10_dos3h"), ExtResource("13_goky7")])
+endrooms_single = Array[ExtResource("2_sh8pc")]([ExtResource("8_vht2k"), ExtResource("13_goky7")])
 endrooms_single_large = Array[ExtResource("2_sh8pc")]([ExtResource("11_nnytr")])
 hallways = Array[ExtResource("2_sh8pc")]([ExtResource("13_nkg10"), ExtResource("14_pn8dw")])
 hallways_single = Array[ExtResource("2_sh8pc")]([ExtResource("15_8bbsw"), ExtResource("17_ps2nh"), ExtResource("18_v2mi3")])

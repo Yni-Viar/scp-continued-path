@@ -119,6 +119,7 @@ func _on_facility_generator_generated() -> void:
 	
 	$SZ.set_time(8, 0)
 	
+	
 	spawn_offices("res://Assets/Rooms/ScientistsRooms/Default.tscn", "OfficeSpawn")
 	
 	spawn_puppets()

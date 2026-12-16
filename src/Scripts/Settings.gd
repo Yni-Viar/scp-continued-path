@@ -69,7 +69,7 @@ func _init():
 			features[req] = true
 
 func _input(event: InputEvent) -> void:
-	if Input.is_action_just_pressed("take_screenshot") && OS.get_name() != "Android":
+	if Input.is_action_just_pressed("take_screenshot") && OS.get_name() != "Android" && OS.get_name() != "Web":
 		# Retrieve the captured image. Used from Godot Demos
 		var img: Image = get_viewport().get_texture().get_image()
 		
@@ -110,7 +110,7 @@ func load_resource():
 func load_default_settings():
 	match OS.get_name():
 		"Web":
-			var res = load("res://Scripts/SettingsResource/Presets/Lowest.tres")
+			var res = load("res://Scripts/SettingsResource/Presets/Low.tres")
 			save_resource(res)
 			setting_res = res
 		"Android":

@@ -26,7 +26,7 @@ func _physics_process(delta: float) -> void:
 		if is_opened && $ColdArea/CollisionShape3D.shape.radius < 100.0:
 			$ColdArea/CollisionShape3D.shape.radius += delta * speed
 			speed += delta * 0.125
-		elif $ColdArea/CollisionShape3D.shape.radius > 0.0625:
+		elif $ColdArea/CollisionShape3D.shape.radius > 0.0625 && !is_opened:
 			$ColdArea/CollisionShape3D.shape.radius -= delta * speed
 			if speed < 2.0:
 				speed += delta * 0.125

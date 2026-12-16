@@ -66,7 +66,6 @@ More gestures you can see in the in-game settings.
 |------|------|------------------|---------------|
 |🟢SCP-005|❓, > 6.0.0/7.0.4|✅, > 6.0.0/7.0.4|📃 Task/specific usage only, since there is no locked doors. **Available only in Casual mode!**|
 |🟡SCP-018|✅, > 7.0.0|✅, > 7.0.0|✅ Full|
-|🟡SCP-023|✅, > 3.0.0|✅, > 5.7.0|✅ Full|
 |🟢SCP-067|✅, > 5.2.0|✅, > 5.7.0|✅ Full|
 |🟡SCP-079|✅, > 10.0.0|✅, > 10.0.0|❌ None|
 |🟡SCP-080|✅, > 9.0.0|❌|✅ Full|
@@ -123,9 +122,11 @@ More gestures you can see in the in-game settings.
 ##### Removed SCPs
 | SCP# | Full | Lite/Web version | Functionality |
 |------|------|------------------|---------------|
+|🟡SCP-023|❌, 3.0.0-10.7.0|❌, 5.7.0-10.7.0|❌ Awaiting bug fixing|
 |🟡SCP-266|❌, 1.0.0-9.1.3|❌, 5.7.x only|❌ Awaiting re-implementation|
 |🟢SCP-446\*|❌, 5.3.0-9.1.3|❌, 5.7.0-9.1.3|❌ Cameo / simple ragdoll. Awaiting re-implementation only for Full version|
 |🔴SCP-938|❌, 5.0.0-9.1.3|❌|❌ Awaiting reimplementation as environment SCP|
+
 
 ##### Object class
 🟢 - Safe
@@ -145,8 +146,8 @@ More gestures you can see in the in-game settings.
 <!-- ❄️ - Spawns only in January and February -->
 <!-- 🌿 - Spawns only in Spring -->
 <!-- ☀️ - Spawns only in Summer -->
-🍁 - Spawns only in September and November
-🎃 - Spawns only in October
+<!-- 🍁 - Spawns only in September and November -->
+<!-- 🎃 - Spawns only in October -->
 ⛄ - Spawns only in December.
 🧑 - Spawns only if specified `name` entered.
 <!-- ⛔ - Deprecated for Lite version only, and will be removed, if 200 MB limit (for Web version) is exceeded. -->
