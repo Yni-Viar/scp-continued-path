@@ -650,6 +650,12 @@ msgstr ""
 msgid "NAME"
 msgstr "Name"
 
+msgid "FOV"
+msgstr "Field of view (in degrees): "
+
+msgid "MOUSE_SENSITIVITY"
+msgstr "Mouse sensitivity"
+
 #~ msgid "STORY_MAIN"
 #~ msgstr ""
 #~ "Main Story\n"

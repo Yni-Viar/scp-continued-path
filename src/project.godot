@@ -14,7 +14,7 @@ config/name="SCP: Continued Path"
 config/description="Play the game about Janusz Krzystofski...
 Choose your story path!
 Or do your daily job at Site-19."
-config/version="10.7.1"
+config/version="10.7.2"
 config/tags=PackedStringArray("game", "scp_foundation", "singleplayer", "story")
 run/main_scene="uid://b25hrjnoos5me"
 config/use_custom_user_dir=true
@@ -90,6 +90,7 @@ window/size/mode.release=3
 
 [editor]
 
+movie_writer/movie_file="D:/Data/DeveloperData/Repositories/scp-containmentprocedures/builds/output.avi"
 run/main_run_args="-l en"
 naming/script_name_casing=1
 

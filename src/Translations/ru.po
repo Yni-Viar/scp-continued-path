@@ -695,6 +695,12 @@ msgstr ""
 msgid "NAME"
 msgstr "Прозвище"
 
+msgid "FOV"
+msgstr "Поле зрения (в градусах): "
+
+msgid "MOUSE_SENSITIVITY"
+msgstr "Чувствительность мыши"
+
 #~ msgid "STORY_MAIN"
 #~ msgstr ""
 #~ "Основная история\n"

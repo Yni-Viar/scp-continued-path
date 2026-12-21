@@ -21,6 +21,9 @@ func _ready() -> void:
 	$Tonemapper.selected = Settings.setting_res.tonemapper
 	$AdvancedSky.button_pressed = Settings.setting_res.enable_advanced_sky
 	$HalfResolution.button_pressed = Settings.setting_res.half_resolution
+	$FOV.value = Settings.setting_res.fov
+	$FOVLabel.text = tr("FOV") + str(int(Settings.setting_res.fov))
+	$MouseSensitivity.value = Settings.setting_res.mouse_sensitivity
 	if OS.get_name() == "Web":
 		# Disable advanced tonemappers and non-WebGL renderers
 		$Tonemapper.set_item_disabled(2, true)
@@ -124,3 +127,16 @@ func _on_half_resolution_toggled(toggled_on: bool) -> void:
 	get_tree().root.scaling_3d_scale = 0.5 if toggled_on else 1.0
 	Settings.setting_res.half_resolution = toggled_on
 	Settings.save_resource(Settings.setting_res)
+
+
+func _on_fov_drag_ended(value_changed: bool) -> void:
+	if value_changed:
+		Settings.setting_res.fov = $FOV.value
+		$FOVLabel.text = tr("FOV") + str(int(Settings.setting_res.fov))
+		Settings.save_resource(Settings.setting_res)
+
+
+func _on_mouse_sensitivity_drag_ended(value_changed: bool) -> void:
+	if value_changed:
+		Settings.setting_res.mouse_sensitivity = $MouseSensitivity.value
+		Settings.save_resource(Settings.setting_res)

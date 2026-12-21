@@ -138,6 +138,7 @@ func _on_playing_area_gui_input(event: InputEvent) -> void:
 							get_tree().root.get_node("Game/StaticPlayer/Freecam/FreeCamera3D")._w = touchscreen_photomode_toggle_key
 						else:
 							get_tree().root.get_node("Game/StaticPlayer").interact("Point")
+							get_tree().root.get_node("Game/StaticPlayer").interact("Interact")
 # BEGIN https://github.com/godotengine/godot-demo-projects/blob/master/mobile/multitouch_cubes/GestureArea.gd
 # Copyright (c) 2014-present Godot Engine contributors.
 # Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
@@ -150,9 +151,12 @@ func _on_playing_area_gui_input(event: InputEvent) -> void:
 # END https://github.com/godotengine/godot-demo-projects/blob/master/mobile/multitouch_cubes/GestureArea.gd
 					dragged = true
 					get_tree().root.get_node("Game/StaticPlayer").rotate_player(event)
-	elif Input.is_action_pressed("click"):
-		get_tree().root.get_node("Game/StaticPlayer").interact("Point")
-		#Input.action_release("click")
+	else:
+		if Input.is_action_pressed("click"):
+			get_tree().root.get_node("Game/StaticPlayer").interact("Point")
+			#Input.action_release("click")
+		if Input.is_action_just_pressed("click"):
+			get_tree().root.get_node("Game/StaticPlayer").interact("Interact")
 
 
 func _on_call_mtf_button_pressed() -> void:

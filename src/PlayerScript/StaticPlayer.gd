@@ -40,6 +40,8 @@ const RAY_LENGTH = 512
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$Head/Camera3D.current = true
+	$Head/Camera3D.fov = Settings.setting_res.fov
+	$Freecam/FreeCamera3D.fov = Settings.setting_res.fov
 	# OpenGL Compatibility renderer supports SSAO since Godot 4.6
 	#if Settings.setting_res.ssao && RenderingServer.get_current_rendering_method() == "mobile":
 		#$Head/Camera3D/Overlays/OverlayCompositor.apply_shader(1)
@@ -140,6 +142,15 @@ func interact(value: String) -> void:
 				var result: PhysicsIntersectRayResult3D = intersect()
 				if result != null:
 					if result.collider != null:
+						# ray cast for moving
+						if get_node_or_null(target_puppet_path) == null:
+							get_tree().root.get_node("Game").finish_game(false, "GAME_OVER_DIE")
+						else:
+							get_node(target_puppet_path).set_target_position(result.position)
+			"Interact":
+				var result: PhysicsIntersectRayResult3D = intersect()
+				if result != null:
+					if result.collider != null:
 						# Shape cast for items
 						var shape_result: PhysicsIntersectShapeResult3D = intersect_shape(result.position)
 						if shape_result != null:
@@ -182,11 +193,6 @@ func interact(value: String) -> void:
 													if shape_result.get_collider(i).get_node_or_null("PlayerModel/Puppet") != null:
 														if shape_result.get_collider(i).get_node("PlayerModel/Puppet") is BasePuppetScript:
 															shape_result.get_collider(i).get_node("PlayerModel/Puppet").special_action()
-						# ray cast for moving
-						if get_node_or_null(target_puppet_path) == null:
-							get_tree().root.get_node("Game").finish_game(false, "GAME_OVER_DIE")
-						else:
-							get_node(target_puppet_path).set_target_position(result.position)
 			"InputMove":
 				if walk_timer == walk_cooldown:
 					if get_node_or_null(target_puppet_path) == null:
@@ -200,9 +206,9 @@ func interact(value: String) -> void:
 func rotate_player(event: InputEvent):
 	# Yni: Necessary to fix annoying bug on Android, when if you rotate screen, player began to move.
 	# https://kidscancode.org/godot_recipes/3.x/3d/camera_gimbal/index.html
-	rotate_object_local(Vector3.UP, event.relative.x * mouse_sensitivity * 0.05)
+	rotate_object_local(Vector3.UP, event.relative.x * Settings.setting_res.mouse_sensitivity * 0.05)
 	var y_rotation = clamp(event.relative.y, -30, 30)
-	$Head.rotate_object_local(Vector3.RIGHT, y_rotation * mouse_sensitivity * 0.05)
+	$Head.rotate_object_local(Vector3.RIGHT, y_rotation * Settings.setting_res.mouse_sensitivity * 0.05)
 	$Head.rotation_degrees.x = clamp($Head.rotation_degrees.x, -90, 0)
 	$Waypoint.rotation = $Head.rotation
 	#rotation.y -= event.relative.x * mouse_sensitivity * 0.05

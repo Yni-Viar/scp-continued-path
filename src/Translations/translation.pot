@@ -521,3 +521,9 @@ msgstr ""
 
 msgid "NAME"
 msgstr ""
+
+msgid "FOV"
+msgstr ""
+
+msgid "MOUSE_SENSITIVITY"
+msgstr ""

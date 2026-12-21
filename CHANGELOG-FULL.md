@@ -2,6 +2,12 @@
 
 This list contains all features, added in the game, or will be added in upcoming version, that is in development.
 
+## v10.7.2 (Winter solstice 2026 update, 2026.12.21)
+
+- Separate interacting event (interacting by click or tap) and pointing event (interacting by hold click or tap)
+- Added FOV and mouse sensitivity settings.
+- \[Christmas\] Fixed error spam because of a wrong parameter being used on garland material
+
 ## v10.7.1 (Emergency fix, 2026.12.16)
 
 - Fix "Inverted photo mode" bug

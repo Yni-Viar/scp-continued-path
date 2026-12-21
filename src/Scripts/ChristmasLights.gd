@@ -12,7 +12,7 @@ func _ready() -> void:
 			if OS.get_name() == "Android" || OS.has_feature("Lite"):
 				var mat: StandardMaterial3D = StandardMaterial3D.new()
 				mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-				mat.albedo = Color(rng.randf_range(0.5, 1.0), rng.randf_range(0.5, 1.0), rng.randf_range(0.5, 1.0))
+				mat.albedo_color = Color(rng.randf_range(0.5, 1.0), rng.randf_range(0.5, 1.0), rng.randf_range(0.5, 1.0))
 				$MultiMeshInstance3D.multimesh.mesh.surface_set_material(1, mat)
 			else:
 				var mat: ShaderMaterial = $MultiMeshInstance3D.multimesh.mesh.surface_get_material(1)
