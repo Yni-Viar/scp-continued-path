@@ -176,7 +176,7 @@ The game is based on SCP Foundation community.
 
 [SCP Foundation community content are licensed under CC-BY-SA 3.0](https://scp-wiki.wikidot.com/licensing-guide)
 
-The game is made in 2025-2026 by Yni Viar.
+Code and original assets - copyright (c) Yni Viar, 2025-2026.
 
 This project, as a whole is dual-licensed.
 
@@ -189,3 +189,5 @@ The parts of the project can be used under license, mentioned in header (as of c
 as for assets, check corresponding to assets `readme.*`, `license.*` or check the folder naming for CC license.
 
 [Full list of authors can be accessed here](./src/CreditList.json)
+
+The project also has CC0 assets, authors of which are saved in source code file names.
