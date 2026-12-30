@@ -2,6 +2,11 @@
 
 This list contains all features, added in the game, or will be added in upcoming version, that is in development.
 
+## v10.7.3 (2026.12.30)
+
+- Add my new game's easter egg.
+- Fixed possibility to teleport via SCP-249 into prop in minigame room. (😁)
+
 ## v10.7.2 (Winter solstice 2026 update, 2026.12.21)
 
 - Separate interacting event (interacting by click or tap) and pointing event (interacting by hold click or tap)

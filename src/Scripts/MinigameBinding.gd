@@ -156,3 +156,10 @@ func _on_area_3d_mouse_exited() -> void:
 	# Notify the viewport that the mouse is no longer hovering it.
 	node_viewport.notification(NOTIFICATION_VP_MOUSE_EXIT)
 	is_mouse_inside = false
+
+
+func _on_settings_completed() -> void:
+	var npc: MovableNpc = load("res://PlayerScript/NPCBase.tscn").instantiate()
+	npc.puppet_class = load("res://PlayerScript/PlayerClassResources/RRHEasterEgg.tres")
+	npc.position = get_parent().get_node("RRH").global_position
+	get_tree().root.get_node("Game/NPCs").add_child(npc)

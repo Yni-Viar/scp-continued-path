@@ -32,6 +32,7 @@ func _on_dialogue_box_dialogue_signal(value: String) -> void:
 	match value:
 		"end":
 			$CanvasLayer/Control/AnimationPlayer.play("end_game")
+			get_node(game_settings).completed.emit()
 		"wolf_appear":
 			var wolf: Node2D = load("res://Minigames/RedRidingHood/Assets/Wolf.tscn").instantiate()
 			wolf.get_node("BigBadWolf").modulate = Color(0.0, 0.0, 0.0, 0.0)

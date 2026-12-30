@@ -58,7 +58,7 @@ nodes = {
 "text": "It should not matter you."
 }
 },
-"size": Vector2(300, 340),
+"size": Vector2(300.00003, 340),
 "speaker": 1
 },
 &"1_10": {
@@ -71,7 +71,7 @@ nodes = {
 "text": "Why do you have big teeth."
 }
 },
-"size": Vector2(300.00037, 271.0003),
+"size": Vector2(300.0003, 271.00024),
 "speaker": 3
 },
 &"1_11": {
@@ -84,7 +84,7 @@ nodes = {
 "text": ""
 }
 },
-"size": Vector2(300.0003, 240.0003),
+"size": Vector2(300.00024, 240.00024),
 "speaker": 3
 },
 &"1_12": {
@@ -97,7 +97,7 @@ nodes = {
 "text": "I brought some pies to you"
 }
 },
-"size": Vector2(300, 270.99994),
+"size": Vector2(300, 271.00006),
 "speaker": 2
 },
 &"1_13": {
@@ -110,7 +110,7 @@ nodes = {
 "text": ""
 }
 },
-"size": Vector2(300.00043, 240),
+"size": Vector2(300.00043, 240.00006),
 "speaker": 2
 },
 &"1_14": {
@@ -123,7 +123,7 @@ nodes = {
 "text": ""
 }
 },
-"size": Vector2(300.00012, 240),
+"size": Vector2(300.0001, 240),
 "speaker": 2
 },
 &"1_15": {
@@ -136,7 +136,7 @@ nodes = {
 "text": ""
 }
 },
-"size": Vector2(300.0001, 240),
+"size": Vector2(300.00018, 240),
 "speaker": 1
 },
 &"1_16": {
@@ -149,7 +149,7 @@ nodes = {
 "text": ""
 }
 },
-"size": Vector2(300.00034, 240),
+"size": Vector2(300.0004, 240),
 "speaker": ""
 },
 &"1_17": {
@@ -162,7 +162,7 @@ nodes = {
 "text": "I brought some pies to you"
 }
 },
-"size": Vector2(300, 271),
+"size": Vector2(300, 271.00006),
 "speaker": 2
 },
 &"1_18": {
@@ -175,7 +175,7 @@ nodes = {
 "text": ""
 }
 },
-"size": Vector2(300.00043, 240.00024),
+"size": Vector2(300.00043, 240.0003),
 "speaker": 2
 },
 &"1_2": {
@@ -193,7 +193,7 @@ nodes = {
 "text": "Yes, please."
 }
 },
-"size": Vector2(300, 304.00003),
+"size": Vector2(300.00003, 304.00006),
 "speaker": 1
 },
 &"1_3": {
@@ -207,7 +207,7 @@ I can carry your basket very quickly!",
 "text": "To the grandmother's house."
 }
 },
-"size": Vector2(319.99933, 320),
+"size": Vector2(319.9993, 320),
 "speaker": 1
 },
 &"1_4": {
@@ -248,7 +248,7 @@ I can carry your basket very quickly!",
 "text": "Okay."
 }
 },
-"size": Vector2(300, 304.00037),
+"size": Vector2(300.00012, 304.00034),
 "speaker": 1
 },
 &"1_6": {
@@ -266,7 +266,7 @@ I can carry your basket very quickly!",
 "text": "Maybe... you could help me a bit."
 }
 },
-"size": Vector2(300, 304),
+"size": Vector2(300.00006, 304.00003),
 "speaker": 1
 },
 &"1_7": {
@@ -292,7 +292,7 @@ I can carry your basket very quickly!",
 "text": "I brought some pies to you"
 }
 },
-"size": Vector2(300, 271.0003),
+"size": Vector2(300, 271.00024),
 "speaker": 3
 },
 &"1_9": {
@@ -305,7 +305,7 @@ I can carry your basket very quickly!",
 "text": "Why do you have big ears?"
 }
 },
-"size": Vector2(300.00043, 271.0003),
+"size": Vector2(300.00043, 271.00024),
 "speaker": 3
 },
 &"2_1": {

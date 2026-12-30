@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ba7lorl6u1igw"]
+
+[ext_resource type="Script" uid="uid://b2afn2ox8mroe" path="res://PlayerScript/PlayerClassScript/SkinnableHumanPuppetScript.gd" id="1_ms6ya"]
+
+[node name="Puppet" type="Node3D" unique_id=2021053751]
+script = ExtResource("1_ms6ya")
+resistance_scp178 = true
+resistance_scp686 = true
+available_puppets = Dictionary[String, int]({
+"res://PlayerScript/PlayerClassPrefab/Variations/StylizedWoman_OWN/woman.tscn": 0
+})
+vision_class_detect = Array[int]([2, 3])
