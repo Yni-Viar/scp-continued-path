@@ -2,6 +2,11 @@
 
 This list contains all features, added in the game, or will be added in upcoming version, that is in development.
 
+## v10.7.4 (2027.01.01)
+
+- Update copyrights to 2027.
+- Fix easter egg model.
+
 ## v10.7.3 (2026.12.30)
 
 - Add my new game's easter egg.

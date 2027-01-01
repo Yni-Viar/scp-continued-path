@@ -176,7 +176,7 @@ The game is based on SCP Foundation community.
 
 [SCP Foundation community content are licensed under CC-BY-SA 3.0](https://scp-wiki.wikidot.com/licensing-guide)
 
-Code and original assets - copyright (c) Yni Viar, 2025-2026.
+Code and original assets - copyright (c) Yni Viar, 2025-2027.
 
 This project, as a whole is dual-licensed.
 

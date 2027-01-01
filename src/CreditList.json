@@ -11,7 +11,7 @@
 		"Programming, music (except elevator music), some SFX, some assets, most rooms": [
 			{
 				"author": "Yni Viar",
-				"copyright year": "2025-2026",
+				"copyright year": "2025-2027",
 				"license": "GPL3 / MIT License / CC-BY-SA 3.0-4.0 (see individual files)"
 			}
 		],
@@ -431,5 +431,5 @@
 		"---",
 		"SCP-181 by cyrus013, pooryoric"
 	],
-	"Epilogue": "More public-domain third-party assets can be found in https://github.com/Yni-Viar/scp-continued-path\nJanusz Krzystofski was inspired from Pan Janusz from early SCP: Secret Lab days."
+	"Epilogue": "More public-domain third-party assets can be found in https://github.com/Yni-Viar/scp-continued-path \nJanusz Krzystofski was inspired from Pan Janusz from early SCP: Secret Lab days."
 }
